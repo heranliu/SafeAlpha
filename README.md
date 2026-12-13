@@ -75,4 +75,8 @@ The example reviews all 40 eligible formulas in registration order before displa
 }
 ```
 
-[Machine-readable citation](CITATION.cff) · [Licenses for code, results and figures](LICENSE)
+[Machine-readable citation](CITATION.cff)
+
+## License
+
+The code and accompanying documentation are released under the [MIT License](LICENSE). The paper and its figures are subject to AAAI’s publication terms. Third-party materials retain their respective licenses.
