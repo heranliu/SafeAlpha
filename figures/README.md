@@ -6,13 +6,13 @@ The three PDFs are the figures used in the camera-ready paper. The tables below 
 
 ## Figure 1
 
-[Paper PDF](figure1.pdf) · [Editable SVG](figure1.svg) · [Theory and proofs](../appendix/theory.tex)
+[Figure PDF](figure1.pdf) · [Editable SVG](figure1.svg) · [Theory and proofs](../appendix/theory.tex)
 
 Figure 1 follows two claims evaluated in parallel. The [router](../code/experiments/market_replay_revision.py#L124) divides the error budget among claims. The [scheduler](../code/experiments/market_replay_revision.py#L163) selects claims for the next block. The editable SVG uses Times New Roman with a serif fallback.
 
 ## Figure 2
 
-[Paper PDF](figure2.pdf) · [Simulation commands](../REPRODUCING.md#paired-benchmark) · [Summary](../results/paired/revision_summary.csv) · [28 plotted rows](../code/figures/fig2_synthetic_plotted_values.csv)
+[Figure PDF](figure2.pdf) · [Simulation commands](../REPRODUCING.md#paired-benchmark) · [Summary](../results/paired/revision_summary.csv) · [28 plotted rows](../code/figures/fig2_synthetic_plotted_values.csv)
 
 | Panel | Comparison | Appendix |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ The [run records](../results/paired/revision_runs.csv) preserve the individual r
 
 ## Figure 3
 
-[Paper PDF](figure3.pdf) · [Market replay](../REPRODUCING.md#market-replay) · [Source data](../data/DATA_MANIFEST.md) · [Audit metrics for Table 2](../results/market/market_audit_metrics.csv)
+[Figure PDF](figure3.pdf) · [Market replay](../REPRODUCING.md#market-replay) · [Source data](../data/DATA_MANIFEST.md) · [Audit metrics for Table 2](../results/market/market_audit_metrics.csv)
 
 | Panel | Input | Plotted values | Appendix |
 | --- | --- | --- | --- |
