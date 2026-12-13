@@ -1,0 +1,69 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.84in,top=0.84in,bottom=0.82in,headheight=23pt,headsep=8pt,footskip=27pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage[scaled=0.93]{sourcesanspro}
+\usepackage{amsmath,amssymb,amsthm,mathtools,newtxmath,microtype}
+\usepackage[svgnames]{xcolor}
+\usepackage{booktabs,tabularx,array,enumitem,titlesec,fancyhdr,caption}
+\usepackage{hyperref}
+\definecolor{petrol}{HTML}{06645F}
+\definecolor{navy}{HTML}{163550}
+\definecolor{slate}{HTML}{465967}
+\hypersetup{pdfauthor={Heran Liu},pdftitle={SafeAlpha | Technical Appendix},
+ colorlinks=true,linkcolor=petrol,urlcolor=petrol,citecolor=petrol,bookmarksopen=true}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\bfseries\color{petrol}SafeAlpha}
+\fancyhead[R]{\small\sffamily\color{slate}Technical Appendix}
+\fancyfoot[L]{\sffamily\small\color{slate}Heran Liu\enspace\textperiodcentered\enspace Peking University}
+\fancyfoot[R]{\sffamily\bfseries\color{navy}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{petrol}\leaders\hrule height \headrulewidth\hfill}}
+\titleformat{\section}{\Large\sffamily\bfseries\color{navy}}{\textcolor{petrol}{\thesection}}{0.65em}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{navy}}{\thesubsection}{0.55em}{}
+\titleformat{\paragraph}[runin]{\bfseries\color{navy}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\titlespacing*{\paragraph}{0pt}{4pt}{0.5em}
+\renewcommand{\theequation}{A\arabic{equation}}
+\usepackage{xurl}
+\urlstyle{tt}
+\setlist[itemize]{leftmargin=1.55em,topsep=2pt,parsep=0pt,itemsep=1pt}
+\setlength{\emergencystretch}{1.4em}
+\clubpenalty=9500
+\widowpenalty=9500
+\displaywidowpenalty=9500
+\newcommand{\loc}[1]{\label{src:#1}}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt plus 0.6pt minus 0.5pt}
+\setlength{\tabcolsep}{5pt}
+\captionsetup{font={small,sf},labelfont={bf,color=petrol},labelsep=quad,
+ justification=raggedright,singlelinecheck=false,position=top,skip=4pt,hypcap=false}
+\newenvironment{panel}[1]{\par\smallskip\begin{minipage}{\linewidth}%
+ \captionof{table}{#1}\centering\small}{\par\end{minipage}\par\smallskip}
+\newcommand{\note}[1]{\par\vspace{2pt}\raggedright\footnotesize\sffamily\color{slate}#1\par}
+\newcommand{\file}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\repo}{\href{https://github.com/heranliu/SafeAlpha}{github.com/heranliu/SafeAlpha}}
+\newcommand{\E}{\mathbb{E}}
+\raggedbottom
+\input{tables}
+\begin{document}
+\setlength{\abovedisplayskip}{5pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{5pt plus 1pt minus 1pt}
+{\sffamily\bfseries\color{petrol}\loc{a01}Supplementary Material for\par}
+{\sffamily\bfseries\color{navy}\fontsize{20}{22}\selectfont\loc{a02}
+SafeAlpha: Always-Valid Statistical Governance\\for Autonomous Factor Discovery\par}
+{\sffamily\color{slate}\loc{a03}\textbf{Heran Liu}\enspace\textperiodcentered\enspace Peking University, Beijing, China\hfill\repo\par}
+\begingroup
+\small\setlength{\parskip}{3pt}
+\smallskip
+{\sffamily\color{navy}\bfseries\loc{a05}Abstract\par}
+\loc{a06}This supplement gives the complete agent-state filtration, exposure certificates, weighted SupFDR proof, alpha-routing construction, evidence-UCB analysis, autonomous-agent protocol, paired simulation specification, complete ablations, market-replay ledger, audit metrics, and artifact map. Tables are generated from the submitted run-level records.\par
+\endgroup
+\fontsize{10.5}{12.5}\selectfont
+\input{theory}
+\fontsize{10.5}{12.5}\selectfont
+\input{experiments}
+\end{document}

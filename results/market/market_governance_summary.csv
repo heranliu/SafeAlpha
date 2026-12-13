@@ -1,0 +1,3 @@
+scheduler,searched_candidates,legal_candidates,discoveries,evaluations,selected_candidates
+evidence-ucb,42,40,6,4148,mom12+lowvol12|mom3+lowvol6|mom3|riskadj9|riskadj12|mom6+lowvol12
+uniform,42,40,0,4148,

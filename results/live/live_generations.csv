@@ -1,0 +1,3937 @@
+episode,wave,generation_seed,prompt_sha256,prompt,raw_output,requested,parsed,audit_pass,novelty_pass
+0,0,8675309,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+0,1,8675310,a89b7aa2fa539a80e38330a1ecb11f8be57a3cd9103b8b8c7ae13aeb5ad2ba33,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=+3.548, discoveries=1
+VALUE: tested=1, mean_evidence_score=-5.161, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-3.212, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-0.793, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.060, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=+6.085, discoveries=1
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+Return six AVAILABLE lines now.","LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|6
+REVERSAL|neg_mean|ret|6
+VALUE|rank_level|btm|6
+LIQUIDITY|z_neglevel|turnover|6
+MOM|z_mean|ret|6",6,6,6,6
+0,2,8675311,7d201de5d78087b041c903e80781f426f2b8661497dde8498b0eec3c8bd51338,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=3, mean_evidence_score=-1.071, discoveries=1
+VALUE: tested=2, mean_evidence_score=-4.153, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-3.212, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-0.793, discoveries=0
+REVERSAL: tested=2, mean_evidence_score=-4.312, discoveries=0
+LIQUIDITY: tested=3, mean_evidence_score=-0.860, discoveries=1
+AVAILABLE; copy only lines from this list:
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|12
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|12
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+Return six AVAILABLE lines now.","LOWVOL|neg_level|vol|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|12
+REVERSAL|neg_mean|ret|12
+VALUE|rank_level|btm|12
+LIQUIDITY|z_neglevel|turnover|12",6,6,6,6
+0,3,8675312,1d480b33a55c3bdfbd83ea940277b5654c987be5feab09448cac11b0b0170b82,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=4, mean_evidence_score=-1.912, discoveries=1
+VALUE: tested=3, mean_evidence_score=-4.143, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-3.212, discoveries=0
+LOWVOL: tested=2, mean_evidence_score=-2.960, discoveries=0
+REVERSAL: tested=3, mean_evidence_score=-4.265, discoveries=0
+LIQUIDITY: tested=5, mean_evidence_score=-0.233, discoveries=2
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|24
+LIQUIDITY|neg_mean|turnover|3
+MOM|rank_mean|ret|3
+MOM|z_mean|ret|3
+MOM|z_mean|ret|12
+MOM|z_mean|ret|24
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|12
+Return six AVAILABLE lines now.","LIQUIDITY|neg_level|turnover|3
+MOM|z_mean|ret|24
+LIQUIDITY|z_neglevel|turnover|24
+REVERSAL|neg_delta|ret|12
+MOM|z_mean|ret|12
+LIQUIDITY|neg_mean|turnover|3",6,6,6,6
+1,0,8675313,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+1,1,8675314,578c7517e1d20dbc06c2d27d2bb85bcf261f6f0de6dfdf2be7c2f69c8cc5c528,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-0.037, discoveries=0
+VALUE: tested=1, mean_evidence_score=-4.132, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.072, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=+5.562, discoveries=1
+REVERSAL: tested=1, mean_evidence_score=-4.499, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.174, discoveries=0
+AVAILABLE; copy only lines from this list:
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+Return six AVAILABLE lines now.","LOWVOL|neg_level|vol|12
+MOM|rank_mean|ret|6
+QUALITY|rank_level|roe|6
+VALUE|rank_level|btm|6
+REVERSAL|neg_mean|ret|6
+LOWVOL|z_neglevel|vol|3",6,6,6,6
+1,2,8675315,8c6c4682f5ae2b66977a6dcde69ed8e7f3005732a1e01d6aca6eaf54402db012,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-2.020, discoveries=0
+VALUE: tested=2, mean_evidence_score=-4.076, discoveries=0
+QUALITY: tested=2, mean_evidence_score=-4.421, discoveries=0
+LOWVOL: tested=3, mean_evidence_score=-1.095, discoveries=1
+REVERSAL: tested=2, mean_evidence_score=-4.796, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.174, discoveries=0
+AVAILABLE; copy only lines from this list:
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|z_neglevel|vol|6
+LOWVOL|z_neglevel|vol|12
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+Return six AVAILABLE lines now.","LOWVOL|neg_level|vol|6
+MOM|rank_mean|ret|6
+VALUE|rank_level|cfp|6
+LIQUIDITY|neg_level|turnover|6
+QUALITY|rank_level|gpa|6
+REVERSAL|neg_mean|ret|6",6,6,6,4
+1,3,8675316,555940cf23bde76470f45c340970b444d0ebea7b06e437e929be9553070dd8e9,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-2.020, discoveries=0
+VALUE: tested=3, mean_evidence_score=-4.382, discoveries=0
+QUALITY: tested=3, mean_evidence_score=-4.468, discoveries=0
+LOWVOL: tested=4, mean_evidence_score=-2.101, discoveries=1
+REVERSAL: tested=2, mean_evidence_score=-4.796, discoveries=0
+LIQUIDITY: tested=2, mean_evidence_score=-4.288, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+LOWVOL|neg_level|vol|3
+LOWVOL|z_neglevel|vol|6
+LOWVOL|z_neglevel|vol|12
+LOWVOL|z_neglevel|vol|24
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|6
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|12
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|12
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+LOWVOL|z_neglevel|vol|6
+LOWVOL|z_neglevel|vol|12
+REVERSAL|neg_mean|ret|3
+REVERSAL|z_negdelta|ret|6",6,6,5,5
+2,0,8675317,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+2,1,8675318,457cb21b607c94f667ee214dbebc2568e254212e78f7983a8bd703565d600618,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=+3.871, discoveries=1
+VALUE: tested=1, mean_evidence_score=-4.034, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.084, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-5.077, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.256, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.744, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|6
+MOM|z_mean|ret|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|cfp|3
+QUALITY|rank_level|roe|6
+REVERSAL|neg_mean|ret|6",6,6,6,6
+2,2,8675319,5ff8a3f5d72c3110d6a41f56602e5509b3e17c2b8ab646cab7d15c418d005230,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=3, mean_evidence_score=-1.549, discoveries=1
+VALUE: tested=3, mean_evidence_score=-2.803, discoveries=0
+QUALITY: tested=2, mean_evidence_score=-4.336, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-5.077, discoveries=0
+REVERSAL: tested=2, mean_evidence_score=-4.631, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.744, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|6
+MOM|z_mean|ret|12
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|6
+MOM|z_mean|ret|12
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+QUALITY|rank_level|gpa|6
+REVERSAL|neg_delta|ret|6",6,6,6,5
+2,3,8675320,770fa4da3e27a3af83dd2f73772cad8021ded03806fc5dfeebd63cee7ce8528d,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=4, mean_evidence_score=+0.549, discoveries=2
+VALUE: tested=5, mean_evidence_score=-3.756, discoveries=0
+QUALITY: tested=3, mean_evidence_score=-4.954, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-5.077, discoveries=0
+REVERSAL: tested=3, mean_evidence_score=-4.457, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.744, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|6
+MOM|z_mean|ret|24
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|24
+VALUE|z_level|btm|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|12
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|12
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|12
+MOM|z_mean|ret|24
+VALUE|rank_level|btm|12
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|12
+VALUE|z_level|btm|24",6,6,6,6
+3,0,8675321,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+3,1,8675322,1dd44c958abbac467d3ddeb58c5c4a4d87ff3284e98a375edd83d0aa3d197261,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-5.733, discoveries=0
+VALUE: tested=1, mean_evidence_score=+4.477, discoveries=1
+QUALITY: tested=1, mean_evidence_score=+5.390, discoveries=1
+LOWVOL: tested=1, mean_evidence_score=-4.547, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=+5.896, discoveries=1
+LIQUIDITY: tested=1, mean_evidence_score=-4.446, discoveries=0
+AVAILABLE; copy only lines from this list:
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+Return six AVAILABLE lines now.","REVERSAL|neg_mean|ret|6
+QUALITY|rank_level|roe|12
+VALUE|rank_level|btm|12
+REVERSAL|neg_delta|ret|3
+QUALITY|rank_level|gpa|12
+REVERSAL|neg_mean|ret|3",6,6,6,6
+3,2,8675323,655fdb95ea1c35f5ffe829871955eae32d5dd99dea5e18242cbb93845b0b53d5,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-5.733, discoveries=0
+VALUE: tested=2, mean_evidence_score=-0.110, discoveries=1
+QUALITY: tested=3, mean_evidence_score=+2.386, discoveries=2
+LOWVOL: tested=1, mean_evidence_score=-4.547, discoveries=0
+REVERSAL: tested=4, mean_evidence_score=+1.393, discoveries=2
+LIQUIDITY: tested=1, mean_evidence_score=-4.446, discoveries=0
+AVAILABLE; copy only lines from this list:
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|12
+REVERSAL|neg_delta|ret|24
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+Return six AVAILABLE lines now.","QUALITY|rank_level|roe|6
+QUALITY|rank_level|gpa|6
+REVERSAL|neg_delta|ret|12
+REVERSAL|neg_delta|ret|24
+VALUE|rank_level|cfp|6
+VALUE|rank_level|btm|6",6,6,6,6
+3,3,8675324,527bdcd18a70559023b23e77f71cc0317577f09c100343bc758402324194d6f2,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-5.733, discoveries=0
+VALUE: tested=4, mean_evidence_score=-2.107, discoveries=1
+QUALITY: tested=5, mean_evidence_score=+1.812, discoveries=3
+LOWVOL: tested=1, mean_evidence_score=-4.547, discoveries=0
+REVERSAL: tested=6, mean_evidence_score=-0.419, discoveries=2
+LIQUIDITY: tested=1, mean_evidence_score=-4.446, discoveries=0
+AVAILABLE; copy only lines from this list:
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|24
+QUALITY|z_level|roe|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|6
+REVERSAL|z_negmean|ret|3
+REVERSAL|z_negmean|ret|6
+VALUE|rank_level|btm|3
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|12
+VALUE|rank_level|cfp|24
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+Return six AVAILABLE lines now.","QUALITY|rank_level|gpa|24
+QUALITY|z_level|roe|3
+REVERSAL|z_negmean|ret|6
+VALUE|rank_level|cfp|24
+QUALITY|rank_level|gpa|3
+REVERSAL|neg_delta|ret|6",6,6,6,6
+4,0,8675325,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+4,1,8675326,923052fa4d9f6f5c122e2b682ea0a581064d0b1fadc56dfcc29c65b1ba2c839d,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.278, discoveries=0
+VALUE: tested=1, mean_evidence_score=-6.796, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-5.076, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.553, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=+5.926, discoveries=1
+LIQUIDITY: tested=1, mean_evidence_score=+6.847, discoveries=1
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+Return six AVAILABLE lines now.","LIQUIDITY|neg_level|turnover|12
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|12
+MOM|z_mean|ret|12
+QUALITY|rank_level|roe|12
+VALUE|rank_level|btm|12",6,6,6,6
+4,2,8675327,2d48f4b2660f388ac8bc29f38716abe9b421315a8f2ec335dfdb3f93462e2ac7,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-4.291, discoveries=0
+VALUE: tested=2, mean_evidence_score=-5.442, discoveries=0
+QUALITY: tested=2, mean_evidence_score=-4.783, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.553, discoveries=0
+REVERSAL: tested=3, mean_evidence_score=+2.463, discoveries=2
+LIQUIDITY: tested=2, mean_evidence_score=+6.231, discoveries=2
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+Return six AVAILABLE lines now.","LIQUIDITY|neg_level|turnover|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|z_neglevel|turnover|6
+REVERSAL|neg_delta|ret|6
+LIQUIDITY|neg_level|turnover|3
+REVERSAL|neg_mean|ret|3",6,6,6,6
+4,3,8675328,e70d7dc1c16699a4df923418f9d6b1a190f8dfa4c5ae735185e17a5678c911a9,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-4.291, discoveries=0
+VALUE: tested=2, mean_evidence_score=-5.442, discoveries=0
+QUALITY: tested=2, mean_evidence_score=-4.783, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.553, discoveries=0
+REVERSAL: tested=6, mean_evidence_score=+2.169, discoveries=3
+LIQUIDITY: tested=5, mean_evidence_score=+6.310, discoveries=5
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|12
+LIQUIDITY|z_neglevel|turnover|24
+LIQUIDITY|neg_mean|turnover|3
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|24
+REVERSAL|z_negmean|ret|3
+REVERSAL|z_negmean|ret|6
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+Return six AVAILABLE lines now.","LIQUIDITY|z_neglevel|turnover|24
+REVERSAL|z_negmean|ret|6
+REVERSAL|neg_delta|ret|24
+LIQUIDITY|neg_mean|turnover|12
+REVERSAL|neg_delta|ret|3
+LIQUIDITY|z_neglevel|turnover|3",6,6,6,6
+5,0,8675329,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+5,1,8675330,d0717ec4cf1da2b47b18a97b1eb3215a42b4a199d4f4f2cf240fe378e2bb6165,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.140, discoveries=0
+VALUE: tested=1, mean_evidence_score=+4.403, discoveries=1
+QUALITY: tested=1, mean_evidence_score=-4.131, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-5.541, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.672, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.018, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+Return six AVAILABLE lines now.","VALUE|rank_level|btm|6
+VALUE|rank_level|cfp|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|z_neglevel|turnover|3
+QUALITY|rank_level|roe|6
+MOM|rank_mean|ret|6",6,6,6,6
+5,2,8675331,b2bd62f59686fe5dcd265f8e6e699d168f47dfcfb2eba45b40ca12c07258f5e4,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-4.649, discoveries=0
+VALUE: tested=3, mean_evidence_score=-1.678, discoveries=1
+QUALITY: tested=2, mean_evidence_score=-4.187, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-5.541, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.672, discoveries=0
+LIQUIDITY: tested=3, mean_evidence_score=-4.348, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|6
+LIQUIDITY|z_neglevel|turnover|12
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+Return six AVAILABLE lines now.","VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6",6,6,6,6
+5,3,8675332,e38569dfbfa468b3415c66186440617e0523419f3271b74108ee15be0610fa99,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-4.649, discoveries=0
+VALUE: tested=7, mean_evidence_score=-3.267, discoveries=1
+QUALITY: tested=4, mean_evidence_score=-1.353, discoveries=1
+LOWVOL: tested=1, mean_evidence_score=-5.541, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.672, discoveries=0
+LIQUIDITY: tested=3, mean_evidence_score=-4.348, discoveries=0
+AVAILABLE; copy only lines from this list:
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|12
+QUALITY|rank_level|gpa|24
+VALUE|rank_level|cfp|24
+VALUE|z_level|btm|3
+VALUE|z_level|btm|6
+VALUE|z_level|btm|12
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|6
+LIQUIDITY|z_neglevel|turnover|12
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+Return six AVAILABLE lines now.","QUALITY|rank_level|gpa|24
+VALUE|rank_level|cfp|24
+QUALITY|rank_level|roe|3
+REVERSAL|neg_mean|ret|6
+VALUE|z_level|btm|6
+LIQUIDITY|z_neglevel|turnover|12",6,6,6,6
+6,0,8675333,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+6,1,8675334,667fee4fe199a44ed0ed7fa3053f6ce0c5b89e9eb409af353e204be6115b4af0,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.651, discoveries=0
+VALUE: tested=1, mean_evidence_score=-4.252, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.270, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.440, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.250, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.051, discoveries=0
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+Return six AVAILABLE lines now.","LIQUIDITY|neg_level|turnover|6
+REVERSAL|neg_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|12",6,6,6,6
+6,2,8675335,735e42f2032eff77c3bce097c8d945509bf9cf6f3b2fb4fd6ca4d0a62cdc4041,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.651, discoveries=0
+VALUE: tested=2, mean_evidence_score=-4.179, discoveries=0
+QUALITY: tested=2, mean_evidence_score=-4.373, discoveries=0
+LOWVOL: tested=2, mean_evidence_score=-4.287, discoveries=0
+REVERSAL: tested=3, mean_evidence_score=-4.486, discoveries=0
+LIQUIDITY: tested=2, mean_evidence_score=-4.211, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|6
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|12
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+Return six AVAILABLE lines now.","VALUE|rank_level|btm|3
+VALUE|rank_level|cfp|6
+LIQUIDITY|z_neglevel|turnover|6
+LOWVOL|z_neglevel|vol|6
+QUALITY|rank_level|gpa|6
+REVERSAL|neg_delta|ret|6",6,6,6,6
+6,3,8675336,cba98937197856604e949d254aab5c51a30da66341c5f0d15dd9eae3dd3fa785,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.651, discoveries=0
+VALUE: tested=4, mean_evidence_score=-4.419, discoveries=0
+QUALITY: tested=3, mean_evidence_score=-4.705, discoveries=0
+LOWVOL: tested=3, mean_evidence_score=-4.331, discoveries=0
+REVERSAL: tested=4, mean_evidence_score=-4.633, discoveries=0
+LIQUIDITY: tested=3, mean_evidence_score=-4.229, discoveries=0
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|12
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|12
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|12
+VALUE|rank_level|cfp|24
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|12
+REVERSAL|neg_delta|ret|24
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|12
+Return six AVAILABLE lines now.","LIQUIDITY|neg_level|turnover|12
+REVERSAL|neg_delta|ret|24
+MOM|rank_mean|ret|12
+VALUE|rank_level|cfp|24
+QUALITY|rank_level|gpa|12
+REVERSAL|neg_mean|ret|3",6,6,6,6
+7,0,8675337,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+7,1,8675338,d186dd812b9715e7d5168523c7f8338995eacc500491f2cddfd4b7c29c70bbeb,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-3.754, discoveries=0
+VALUE: tested=1, mean_evidence_score=-4.260, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.878, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.299, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.094, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=+6.267, discoveries=1
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+Return six AVAILABLE lines now.","LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|6
+REVERSAL|neg_mean|ret|6
+VALUE|rank_level|btm|6
+LOWVOL|neg_level|vol|6
+LIQUIDITY|z_neglevel|turnover|6",6,6,6,6
+7,2,8675339,bfc16748b80d9a224594626fb69e439e67f38ab96c90f32c84dd10ea9dc3f54d,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-3.883, discoveries=0
+VALUE: tested=2, mean_evidence_score=-5.538, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.878, discoveries=0
+LOWVOL: tested=2, mean_evidence_score=+1.141, discoveries=1
+REVERSAL: tested=2, mean_evidence_score=-4.985, discoveries=0
+LIQUIDITY: tested=3, mean_evidence_score=+2.545, discoveries=2
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|12
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|6
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+Return six AVAILABLE lines now.","LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|12
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|12",6,6,6,6
+7,3,8675340,7b22af403249daef2c5bf8f3666784ae61a1ad045e35dfcfa43a794865428cae,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-3.883, discoveries=0
+VALUE: tested=2, mean_evidence_score=-5.538, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.878, discoveries=0
+LOWVOL: tested=4, mean_evidence_score=-1.519, discoveries=1
+REVERSAL: tested=2, mean_evidence_score=-4.985, discoveries=0
+LIQUIDITY: tested=7, mean_evidence_score=+0.028, discoveries=3
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|z_neglevel|turnover|24
+LIQUIDITY|neg_mean|turnover|3
+LIQUIDITY|neg_mean|turnover|6
+LIQUIDITY|neg_mean|turnover|12
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|6
+LOWVOL|z_neglevel|vol|12
+LOWVOL|z_neglevel|vol|24
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+Return six AVAILABLE lines now.","LIQUIDITY|z_neglevel|turnover|24
+LIQUIDITY|neg_mean|turnover|12
+LOWVOL|z_neglevel|vol|12
+LOWVOL|z_neglevel|vol|6
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_delta|ret|6",6,6,6,5
+8,0,8675341,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+8,1,8675342,36ae1140d0015dc8e63881388fc6e1ccecb465177454a0868a31bb46c6937269,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.707, discoveries=0
+VALUE: tested=1, mean_evidence_score=-4.333, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.384, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.695, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.205, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.525, discoveries=0
+AVAILABLE; copy only lines from this list:
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+Return six AVAILABLE lines now.","REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|6
+LIQUIDITY|neg_level|turnover|6",6,6,6,6
+8,2,8675343,50f11762794782b16f126fb930edd7cef8174f5464f5e9c99eafc5955c655fe4,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.707, discoveries=0
+VALUE: tested=3, mean_evidence_score=-4.285, discoveries=0
+QUALITY: tested=2, mean_evidence_score=-4.528, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.695, discoveries=0
+REVERSAL: tested=3, mean_evidence_score=-4.843, discoveries=0
+LIQUIDITY: tested=2, mean_evidence_score=-4.469, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|12
+Return six AVAILABLE lines now.","VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+QUALITY|rank_level|gpa|6
+REVERSAL|neg_delta|ret|12",6,6,6,6
+8,3,8675344,856b7cf88f34f7e315c77aa189ccd061a6d961cfe0ef0a8911c0d2b2715049c3,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.707, discoveries=0
+VALUE: tested=5, mean_evidence_score=-4.320, discoveries=0
+QUALITY: tested=3, mean_evidence_score=-4.523, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.695, discoveries=0
+REVERSAL: tested=4, mean_evidence_score=-1.671, discoveries=1
+LIQUIDITY: tested=4, mean_evidence_score=-1.528, discoveries=1
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|6
+LIQUIDITY|z_neglevel|turnover|12
+LIQUIDITY|z_neglevel|turnover|24
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|24
+VALUE|rank_level|btm|3
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|24
+VALUE|z_level|btm|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|12
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+Return six AVAILABLE lines now.","LIQUIDITY|z_neglevel|turnover|24
+REVERSAL|neg_delta|ret|24
+VALUE|z_level|btm|24
+QUALITY|rank_level|roe|12
+MOM|z_mean|ret|12
+REVERSAL|neg_delta|ret|6",6,6,6,6
+9,0,8675345,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+9,1,8675346,44ac02b41ad916e1890372cc9c8b13c96b1d65db9181e8d71fcf7005d9d6a22e,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=+0.353, discoveries=0
+VALUE: tested=1, mean_evidence_score=-4.732, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.177, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.370, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.259, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.832, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|6
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|gpa|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_delta|ret|3
+VALUE|rank_level|btm|6",6,6,6,6
+9,2,8675347,3e6f57ca30555d66ab44996e5b1ae4bcdd6cc59f5606775aa01faddf40857073,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-1.857, discoveries=0
+VALUE: tested=2, mean_evidence_score=+1.284, discoveries=1
+QUALITY: tested=3, mean_evidence_score=-4.878, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.370, discoveries=0
+REVERSAL: tested=3, mean_evidence_score=-5.160, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.832, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|6
+QUALITY|rank_level|gpa|12
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|12
+Return six AVAILABLE lines now.","VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12",6,6,6,6
+9,3,8675348,1dc492a75d540ed65170d8a85b3e75cabeafe36b1935be2944d5668c612e2107,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=4, mean_evidence_score=-2.618, discoveries=0
+VALUE: tested=6, mean_evidence_score=+4.238, discoveries=4
+QUALITY: tested=3, mean_evidence_score=-4.878, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.370, discoveries=0
+REVERSAL: tested=3, mean_evidence_score=-5.160, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.832, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|24
+VALUE|z_level|btm|3
+VALUE|z_level|btm|6
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+MOM|z_mean|ret|12
+MOM|z_mean|ret|24
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|6
+QUALITY|rank_level|gpa|12
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|12
+Return six AVAILABLE lines now.","VALUE|rank_level|cfp|24
+VALUE|z_level|btm|6
+VALUE|z_level|btm|3
+VALUE|rank_level|cfp|3
+VALUE|z_level|btm|6
+VALUE|z_level|btm|3",6,6,6,4
+10,0,8675349,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+10,1,8675350,3e5992c402b51da1be86a4392f26a0604fd524511b7fefe00e9a03bdc3dab965,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.008, discoveries=0
+VALUE: tested=1, mean_evidence_score=+4.450, discoveries=1
+QUALITY: tested=1, mean_evidence_score=-4.147, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.004, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.164, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.384, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+Return six AVAILABLE lines now.","VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+LOWVOL|neg_level|vol|6",6,6,6,6
+10,2,8675351,34348f906a97d46450d69b47125f6e3e6cabf4f4664cc496a4a866a2ebf4fe46,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.008, discoveries=0
+VALUE: tested=6, mean_evidence_score=-0.368, discoveries=2
+QUALITY: tested=1, mean_evidence_score=-4.147, discoveries=0
+LOWVOL: tested=2, mean_evidence_score=-4.068, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.164, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.384, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|cfp|24
+VALUE|z_level|btm|3
+VALUE|z_level|btm|6
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+Return six AVAILABLE lines now.","VALUE|rank_level|btm|3
+VALUE|rank_level|cfp|24
+MOM|rank_mean|ret|6
+MOM|z_mean|ret|3
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6",6,6,6,5
+10,3,8675352,d5dbd26c93c4ee24daf7e3216295a325ab31ae2857c33339856f31e62acf4b60,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=3, mean_evidence_score=-4.051, discoveries=0
+VALUE: tested=8, mean_evidence_score=-1.386, discoveries=2
+QUALITY: tested=1, mean_evidence_score=-4.147, discoveries=0
+LOWVOL: tested=2, mean_evidence_score=-4.068, discoveries=0
+REVERSAL: tested=2, mean_evidence_score=-4.372, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.384, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|z_level|btm|3
+VALUE|z_level|btm|6
+VALUE|z_level|btm|12
+VALUE|z_level|btm|24
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|6
+MOM|z_mean|ret|12
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+Return six AVAILABLE lines now.","VALUE|z_level|btm|12
+MOM|z_mean|ret|6
+VALUE|z_level|btm|24
+MOM|rank_mean|ret|12
+LOWVOL|z_neglevel|vol|6
+REVERSAL|neg_delta|ret|6",6,6,6,6
+11,0,8675353,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+11,1,8675354,d64984ea6bce146166dd85fb922ec40d0549fa480fd7b90da24cd070eb771ca9,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.171, discoveries=0
+VALUE: tested=1, mean_evidence_score=-5.851, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-7.131, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.515, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.192, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.973, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|6
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|12
+LOWVOL|neg_level|vol|6
+VALUE|rank_level|btm|6",6,6,6,6
+11,2,8675355,046cc611284ebb81bea0db0b165e8ac8289624049a1893c65169e0a216676568,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-4.682, discoveries=0
+VALUE: tested=2, mean_evidence_score=-5.120, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-7.131, discoveries=0
+LOWVOL: tested=2, mean_evidence_score=-4.714, discoveries=0
+REVERSAL: tested=4, mean_evidence_score=-4.219, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.973, discoveries=0
+AVAILABLE; copy only lines from this list:
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|24
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|6
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+Return six AVAILABLE lines now.","REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|24
+MOM|z_mean|ret|6
+MOM|z_mean|ret|12
+LOWVOL|z_neglevel|vol|6
+VALUE|rank_level|cfp|6",6,6,6,6
+11,3,8675356,bdb4201270c2bc0245be934afafa0976cb031dec91b15bbbcb6e25abd4e53340,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=4, mean_evidence_score=-1.527, discoveries=1
+VALUE: tested=3, mean_evidence_score=-4.747, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-7.131, discoveries=0
+LOWVOL: tested=3, mean_evidence_score=-4.574, discoveries=0
+REVERSAL: tested=6, mean_evidence_score=-4.109, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.973, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|24
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_delta|ret|3
+REVERSAL|z_negmean|ret|3
+REVERSAL|z_negmean|ret|6
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|12
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|12
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|12
+MOM|z_mean|ret|24
+REVERSAL|neg_mean|ret|6
+REVERSAL|z_negmean|ret|6
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_delta|ret|3",6,6,6,5
+12,0,8675357,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+MOM|rank_mean|ret|12",6,6,6,6
+12,1,8675358,d81988477073a7c885fe2d6bcc99c31a7195d2768178859fd14c9991e92d6575,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-0.934, discoveries=1
+VALUE: tested=1, mean_evidence_score=+4.386, discoveries=1
+QUALITY: tested=1, mean_evidence_score=-4.576, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.601, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=+6.204, discoveries=1
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|neg_level|vol|24
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+Return six AVAILABLE lines now.","LIQUIDITY|neg_level|turnover|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LOWVOL|neg_level|vol|12
+MOM|z_mean|ret|6
+LIQUIDITY|z_neglevel|turnover|3",6,6,6,6
+12,2,8675359,c93a12a9f195f027d3613006f6e3c7a3f5afa6c0bfe24ee698923c81fecc8c0a,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=3, mean_evidence_score=-1.984, discoveries=1
+VALUE: tested=3, mean_evidence_score=+3.475, discoveries=2
+QUALITY: tested=1, mean_evidence_score=-4.576, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=+5.544, discoveries=1
+REVERSAL: tested=1, mean_evidence_score=-4.601, discoveries=0
+LIQUIDITY: tested=3, mean_evidence_score=+2.917, discoveries=2
+AVAILABLE; copy only lines from this list:
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|24
+LOWVOL|z_neglevel|vol|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|6
+LIQUIDITY|z_neglevel|turnover|12
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|z_mean|ret|3
+MOM|z_mean|ret|12
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+Return six AVAILABLE lines now.","LOWVOL|neg_level|vol|24
+VALUE|rank_level|cfp|12
+LIQUIDITY|z_neglevel|turnover|12
+MOM|z_mean|ret|12
+QUALITY|rank_level|roe|12
+REVERSAL|neg_mean|ret|12",6,6,6,6
+12,3,8675360,9521ef91222655767de837e3ea7e3ae9d8a7b7d6d95b7f6eeabff0c1b40b472e,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=4, mean_evidence_score=-2.553, discoveries=1
+VALUE: tested=4, mean_evidence_score=+1.305, discoveries=2
+QUALITY: tested=2, mean_evidence_score=+0.714, discoveries=1
+LOWVOL: tested=2, mean_evidence_score=+0.517, discoveries=1
+REVERSAL: tested=2, mean_evidence_score=-4.708, discoveries=0
+LIQUIDITY: tested=4, mean_evidence_score=+1.078, discoveries=2
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|24
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|6
+LIQUIDITY|z_neglevel|turnover|24
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|6
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|z_mean|ret|3
+MOM|z_mean|ret|24
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+Return six AVAILABLE lines now.","VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|24
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12",6,6,6,6
+13,0,8675361,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+13,1,8675362,4933cc000fa15ccedc084cc504d92acc0abf5483d1d48c013312d11c2bf61a82,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-2.586, discoveries=0
+VALUE: tested=1, mean_evidence_score=+4.506, discoveries=1
+QUALITY: tested=1, mean_evidence_score=-2.851, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.449, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.046, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.421, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+Return six AVAILABLE lines now.","VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+REVERSAL|neg_mean|ret|6",6,6,6,6
+13,2,8675363,15bf45028d00744fed7a76ef1834d3ead8c7fbc65fba29bc0b90055997564231,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=3, mean_evidence_score=-0.131, discoveries=1
+VALUE: tested=4, mean_evidence_score=-2.365, discoveries=1
+QUALITY: tested=1, mean_evidence_score=-2.851, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.449, discoveries=0
+REVERSAL: tested=2, mean_evidence_score=-4.599, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.421, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+MOM|z_mean|ret|12
+VALUE|rank_level|btm|3
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+VALUE|rank_level|cfp|24
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+Return six AVAILABLE lines now.","MOM|z_mean|ret|6
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+VALUE|rank_level|cfp|24
+QUALITY|rank_level|roe|6
+REVERSAL|neg_mean|ret|12",6,6,6,6
+13,3,8675364,fd1e236526f6dac3d0fe5f7d0834903be5fbea782561962e28f4af353fd2a9de,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=4, mean_evidence_score=-1.186, discoveries=1
+VALUE: tested=7, mean_evidence_score=-1.709, discoveries=2
+QUALITY: tested=2, mean_evidence_score=-4.451, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.449, discoveries=0
+REVERSAL: tested=3, mean_evidence_score=-0.692, discoveries=1
+LIQUIDITY: tested=1, mean_evidence_score=-4.421, discoveries=0
+AVAILABLE; copy only lines from this list:
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|12
+MOM|rank_mean|ret|3
+MOM|z_mean|ret|3
+MOM|z_mean|ret|12
+MOM|z_mean|ret|24
+VALUE|rank_level|btm|3
+VALUE|z_level|btm|3
+VALUE|z_level|btm|6
+VALUE|z_level|btm|12
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+Return six AVAILABLE lines now.","REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|12
+MOM|z_mean|ret|24
+VALUE|z_level|btm|12
+REVERSAL|neg_mean|ret|3
+VALUE|z_level|btm|6",6,6,6,6
+14,0,8675365,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+14,1,8675366,8b7193c9747de21b8f5de1fd5c46d42172a0cc64a428905434ee2d24b3d92ba8,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.163, discoveries=0
+VALUE: tested=1, mean_evidence_score=+4.445, discoveries=1
+QUALITY: tested=1, mean_evidence_score=-5.075, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.134, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.555, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.107, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+Return six AVAILABLE lines now.","VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3",6,6,6,6
+14,2,8675367,a94c9c1d282de8ab4a8308340c2957d58bf06d73a2c07efa4023748e7e1fe64a,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.163, discoveries=0
+VALUE: tested=4, mean_evidence_score=+0.630, discoveries=2
+QUALITY: tested=1, mean_evidence_score=-5.075, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.134, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.555, discoveries=0
+LIQUIDITY: tested=4, mean_evidence_score=-4.281, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+VALUE|rank_level|cfp|24
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|z_neglevel|turnover|6
+LIQUIDITY|z_neglevel|turnover|12
+LIQUIDITY|z_neglevel|turnover|24
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+Return six AVAILABLE lines now.","VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+VALUE|rank_level|cfp|24
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_mean|ret|24",6,6,6,5
+14,3,8675368,275bc4cbcd7111fe8e41b119e13d48f9be2848041bad00a1efa5f49aa835075d,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.163, discoveries=0
+VALUE: tested=7, mean_evidence_score=-0.612, discoveries=2
+QUALITY: tested=1, mean_evidence_score=-5.075, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.134, discoveries=0
+REVERSAL: tested=3, mean_evidence_score=-4.714, discoveries=0
+LIQUIDITY: tested=4, mean_evidence_score=-4.281, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|z_level|btm|3
+VALUE|z_level|btm|6
+VALUE|z_level|btm|12
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|z_neglevel|turnover|6
+LIQUIDITY|z_neglevel|turnover|12
+LIQUIDITY|z_neglevel|turnover|24
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|12
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+Return six AVAILABLE lines now.","VALUE|z_level|btm|6
+VALUE|z_level|btm|12
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+MOM|rank_mean|ret|6
+MOM|z_mean|ret|12",6,6,6,6
+15,0,8675369,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+15,1,8675370,fb6d97874def70f89cb0549968c8d704b9d7fdb93a80286ecdc719675eed635f,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.987, discoveries=0
+VALUE: tested=1, mean_evidence_score=-4.164, discoveries=0
+QUALITY: tested=1, mean_evidence_score=+5.495, discoveries=1
+LOWVOL: tested=1, mean_evidence_score=-4.114, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.169, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.086, discoveries=0
+AVAILABLE; copy only lines from this list:
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+Return six AVAILABLE lines now.","QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|3
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|neg_level|turnover|6",6,6,6,6
+15,2,8675371,f3860f8327c4be0d5f74b798690f23051bd4126366590a5cd913ccadd09cb4c7,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.987, discoveries=0
+VALUE: tested=1, mean_evidence_score=-4.164, discoveries=0
+QUALITY: tested=5, mean_evidence_score=-2.222, discoveries=1
+LOWVOL: tested=1, mean_evidence_score=-4.114, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.169, discoveries=0
+LIQUIDITY: tested=3, mean_evidence_score=-4.290, discoveries=0
+AVAILABLE; copy only lines from this list:
+QUALITY|rank_level|gpa|6
+QUALITY|rank_level|gpa|12
+QUALITY|rank_level|gpa|24
+QUALITY|z_level|roe|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|6
+LIQUIDITY|z_neglevel|turnover|12
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+Return six AVAILABLE lines now.","QUALITY|rank_level|gpa|24
+QUALITY|z_level|roe|3
+QUALITY|z_level|roe|6
+QUALITY|z_level|roe|12
+QUALITY|rank_level|gpa|12
+QUALITY|rank_level|gpa|6",6,6,6,6
+15,3,8675372,e7c1fb32a43758f234d55e00bd659ef17ce154ebc8052afb0aaf48efcc28445b,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.987, discoveries=0
+VALUE: tested=1, mean_evidence_score=-4.164, discoveries=0
+QUALITY: tested=11, mean_evidence_score=-2.430, discoveries=2
+LOWVOL: tested=1, mean_evidence_score=-4.114, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.169, discoveries=0
+LIQUIDITY: tested=3, mean_evidence_score=-4.290, discoveries=0
+AVAILABLE; copy only lines from this list:
+QUALITY|z_level|roe|24
+QUALITY|z_level|gpa|3
+QUALITY|z_level|gpa|6
+QUALITY|z_level|gpa|12
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|6
+LIQUIDITY|z_neglevel|turnover|12
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+Return six AVAILABLE lines now.","QUALITY|z_level|gpa|6
+QUALITY|z_level|gpa|12
+QUALITY|z_level|roe|24
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|6
+REVERSAL|neg_mean|ret|12",6,6,6,6
+16,0,8675373,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+16,1,8675374,92c219175682e50aab730b2b9c5c3291c9ca8f1b703a8853e3f6237e32a5aeb0,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=+3.812, discoveries=1
+VALUE: tested=1, mean_evidence_score=-4.447, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.337, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.342, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.171, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-5.639, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|6
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+QUALITY|rank_level|roe|6
+VALUE|rank_level|btm|6",6,6,6,6
+16,2,8675375,d6b98bc17853cf3fa4162dd602de214d4f1a8bd21a367afb37b84550a942b3d7,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=+1.227, discoveries=1
+VALUE: tested=2, mean_evidence_score=-2.912, discoveries=0
+QUALITY: tested=2, mean_evidence_score=-4.173, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.342, discoveries=0
+REVERSAL: tested=4, mean_evidence_score=-1.045, discoveries=1
+LIQUIDITY: tested=1, mean_evidence_score=-5.639, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|12
+REVERSAL|neg_delta|ret|24
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|3
+MOM|z_mean|ret|6
+REVERSAL|neg_delta|ret|12
+REVERSAL|neg_delta|ret|24
+VALUE|rank_level|btm|6
+VALUE|rank_level|cfp|12",6,6,6,5
+16,3,8675376,a51c81da92e1e8f27528ce4d4d5d9c098abfb8121c308da748a337bf1a075f0d,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=4, mean_evidence_score=+1.193, discoveries=2
+VALUE: tested=3, mean_evidence_score=-3.375, discoveries=0
+QUALITY: tested=2, mean_evidence_score=-4.173, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.342, discoveries=0
+REVERSAL: tested=6, mean_evidence_score=-1.583, discoveries=1
+LIQUIDITY: tested=1, mean_evidence_score=-5.639, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|12
+MOM|z_mean|ret|24
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_delta|ret|6
+REVERSAL|z_negmean|ret|3
+REVERSAL|z_negmean|ret|6
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+Return six AVAILABLE lines now.","MOM|z_mean|ret|24
+REVERSAL|z_negmean|ret|6
+REVERSAL|z_negmean|ret|3
+VALUE|rank_level|cfp|6
+QUALITY|rank_level|gpa|6
+REVERSAL|neg_delta|ret|6",6,6,6,6
+17,0,8675377,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+17,1,8675378,daf6309829cc9f0ac98293594dad86fe3186e8d0f3408c723d89059c746dc7f3,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.997, discoveries=0
+VALUE: tested=1, mean_evidence_score=-5.551, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.116, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.241, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.063, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-5.141, discoveries=0
+AVAILABLE; copy only lines from this list:
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+Return six AVAILABLE lines now.","REVERSAL|neg_mean|ret|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|12
+LOWVOL|neg_level|vol|12
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12",6,6,6,6
+17,2,8675379,015919d66852fdbdfa32a09e8d67873be9aa31319b973ef0665d79e457efa02f,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-3.951, discoveries=0
+VALUE: tested=2, mean_evidence_score=+1.010, discoveries=1
+QUALITY: tested=3, mean_evidence_score=-3.646, discoveries=0
+LOWVOL: tested=2, mean_evidence_score=-3.070, discoveries=0
+REVERSAL: tested=2, mean_evidence_score=-4.534, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-5.141, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+Return six AVAILABLE lines now.","VALUE|rank_level|btm|3
+VALUE|rank_level|cfp|6
+VALUE|rank_level|gpa|6
+QUALITY|rank_level|roe|6
+MOM|rank_mean|ret|6
+REVERSAL|neg_mean|ret|6",6,6,5,4
+17,3,8675380,a3a9be3a2ed6876d97339f0281004a155efc73c65231af9af1bd09eaf6e934d3,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=3, mean_evidence_score=-0.262, discoveries=1
+VALUE: tested=4, mean_evidence_score=+1.170, discoveries=2
+QUALITY: tested=4, mean_evidence_score=-3.843, discoveries=0
+LOWVOL: tested=2, mean_evidence_score=-3.070, discoveries=0
+REVERSAL: tested=2, mean_evidence_score=-4.534, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-5.141, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|6
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|12
+VALUE|rank_level|cfp|24
+MOM|rank_mean|ret|3
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+MOM|z_mean|ret|12
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+QUALITY|rank_level|gpa|24
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+Return six AVAILABLE lines now.","VALUE|rank_level|cfp|24
+VALUE|rank_level|cfp|12
+VALUE|rank_level|cfp|3
+MOM|z_mean|ret|12
+MOM|z_mean|ret|6",6,5,5,5
+18,0,8675381,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+18,1,8675382,e38260dc27cfa4d57c5f76ce069c3bd45ac8a442f9da9b820577856d89ab2c43,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.017, discoveries=0
+VALUE: tested=1, mean_evidence_score=-4.082, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.437, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.020, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=+5.848, discoveries=1
+LIQUIDITY: tested=1, mean_evidence_score=-4.116, discoveries=0
+AVAILABLE; copy only lines from this list:
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+Return six AVAILABLE lines now.","REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+REVERSAL|neg_mean|ret|3",6,6,6,6
+18,2,8675383,164a0cf10b94970f2c1b31c747683853653a61ef643929904e37d41ce76cac53,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=3, mean_evidence_score=-4.218, discoveries=0
+VALUE: tested=1, mean_evidence_score=-4.082, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.437, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.020, discoveries=0
+REVERSAL: tested=5, mean_evidence_score=-0.144, discoveries=2
+LIQUIDITY: tested=1, mean_evidence_score=-4.116, discoveries=0
+AVAILABLE; copy only lines from this list:
+REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|12
+REVERSAL|neg_delta|ret|24
+REVERSAL|z_negmean|ret|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+MOM|rank_mean|ret|3
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+MOM|z_mean|ret|12
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+Return six AVAILABLE lines now.","REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|12
+REVERSAL|neg_delta|ret|24
+REVERSAL|z_negmean|ret|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6",6,6,6,6
+18,3,8675384,f4d55571849d44ac8baa4feaffcf6af319603d3ddb46645eda1ee3f50562a66b,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=3, mean_evidence_score=-4.218, discoveries=0
+VALUE: tested=1, mean_evidence_score=-4.082, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.437, discoveries=0
+LOWVOL: tested=3, mean_evidence_score=-4.345, discoveries=0
+REVERSAL: tested=9, mean_evidence_score=+0.266, discoveries=4
+LIQUIDITY: tested=1, mean_evidence_score=-4.116, discoveries=0
+AVAILABLE; copy only lines from this list:
+REVERSAL|z_negmean|ret|6
+REVERSAL|z_negmean|ret|12
+REVERSAL|z_negmean|ret|24
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+MOM|rank_mean|ret|3
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+MOM|z_mean|ret|12
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|6
+LOWVOL|z_neglevel|vol|12
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+Return six AVAILABLE lines now.","REVERSAL|z_negmean|ret|6
+REVERSAL|z_negmean|ret|12
+REVERSAL|z_negmean|ret|24
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+REVERSAL|z_negmean|ret|12",6,6,6,6
+19,0,8675385,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+19,1,8675386,fa9dbc4ded3df8498739734e2e7031af8f7f0e81e72a0bb27bb860a6e9e04876,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.464, discoveries=0
+VALUE: tested=1, mean_evidence_score=-1.543, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.001, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-3.118, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.108, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.462, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+Return six AVAILABLE lines now.","VALUE|rank_level|btm|6
+VALUE|rank_level|cfp|3
+LOWVOL|neg_level|vol|6
+QUALITY|rank_level|roe|6
+REVERSAL|neg_mean|ret|6
+MOM|rank_mean|ret|6",6,6,6,6
+19,2,8675387,e99d9405c50e41207ad3de1531283260fbd084d491fc868923e6c628f8ca2149,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=+1.378, discoveries=1
+VALUE: tested=3, mean_evidence_score=+2.521, discoveries=0
+QUALITY: tested=2, mean_evidence_score=-4.421, discoveries=0
+LOWVOL: tested=2, mean_evidence_score=+1.853, discoveries=1
+REVERSAL: tested=2, mean_evidence_score=-4.206, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.462, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|6
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+Return six AVAILABLE lines now.","VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|6",6,6,6,6
+19,3,8675388,fa7f00e9ccdd6cdd3b82ba2a398b512d589af3b7e4f8a49b4ad797baf510da78,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=+1.378, discoveries=1
+VALUE: tested=6, mean_evidence_score=+3.589, discoveries=2
+QUALITY: tested=2, mean_evidence_score=-4.421, discoveries=0
+LOWVOL: tested=5, mean_evidence_score=+4.686, discoveries=3
+REVERSAL: tested=2, mean_evidence_score=-4.206, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.462, discoveries=0
+AVAILABLE; copy only lines from this list:
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|12
+LOWVOL|z_neglevel|vol|24
+LOWVOL|neg_mean|vol|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|cfp|24
+VALUE|z_level|btm|3
+VALUE|z_level|btm|6
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+Return six AVAILABLE lines now.","LOWVOL|z_neglevel|vol|24
+VALUE|rank_level|cfp|24
+VALUE|z_level|btm|6
+MOM|z_mean|ret|6
+LOWVOL|neg_mean|vol|3
+VALUE|rank_level|btm|3",6,6,6,6
+20,0,8675389,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+20,1,8675390,fc100e76fe0c49bed68d98920417040703ec56157bf6eaa25e2446a037d9f0cb,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.124, discoveries=0
+VALUE: tested=1, mean_evidence_score=-4.085, discoveries=0
+QUALITY: tested=1, mean_evidence_score=+5.160, discoveries=1
+LOWVOL: tested=1, mean_evidence_score=-4.309, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.309, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.169, discoveries=0
+AVAILABLE; copy only lines from this list:
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+Return six AVAILABLE lines now.","QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|roe|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+MOM|rank_mean|ret|12",6,6,6,6
+20,2,8675391,ca794d0afe0fc1c434ae960d9e46b0b8c8a442aa063ad23ec938caf9de5ee44f,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-3.263, discoveries=0
+VALUE: tested=3, mean_evidence_score=-3.962, discoveries=0
+QUALITY: tested=4, mean_evidence_score=+3.464, discoveries=3
+LOWVOL: tested=1, mean_evidence_score=-4.309, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.309, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.169, discoveries=0
+AVAILABLE; copy only lines from this list:
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|gpa|6
+QUALITY|rank_level|gpa|12
+QUALITY|rank_level|gpa|24
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|cfp|6
+VALUE|rank_level|cfp|12
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+Return six AVAILABLE lines now.","QUALITY|rank_level|gpa|12
+QUALITY|rank_level|gpa|24
+VALUE|rank_level|cfp|12
+VALUE|rank_level|cfp|24
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|gpa|6",6,6,6,6
+20,3,8675392,f18b8f8cfdcb4775f72ad4fa35db930f8ff454b499d8e1f2814d281a851a3d62,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-3.263, discoveries=0
+VALUE: tested=5, mean_evidence_score=-3.218, discoveries=0
+QUALITY: tested=8, mean_evidence_score=+2.506, discoveries=5
+LOWVOL: tested=1, mean_evidence_score=-4.309, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.309, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.169, discoveries=0
+AVAILABLE; copy only lines from this list:
+QUALITY|z_level|roe|3
+QUALITY|z_level|roe|6
+QUALITY|z_level|roe|12
+QUALITY|z_level|roe|24
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|cfp|6
+VALUE|z_level|btm|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+Return six AVAILABLE lines now.","QUALITY|z_level|roe|24
+VALUE|rank_level|cfp|6
+QUALITY|z_level|roe|12
+VALUE|z_level|btm|3
+MOM|z_mean|ret|6
+QUALITY|z_level|roe|6",6,6,6,6
+21,0,8675393,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+21,1,8675394,f1d09a5d707f0c7179472c537e740ae7d747641ed43c065a766f292ce95208b0,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.893, discoveries=0
+VALUE: tested=1, mean_evidence_score=-5.106, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-6.031, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.086, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.974, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.273, discoveries=0
+AVAILABLE; copy only lines from this list:
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+Return six AVAILABLE lines now.","LOWVOL|neg_level|vol|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|6
+REVERSAL|neg_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6",6,6,6,6
+21,2,8675395,509e48479f395d7c6d06f76136a2293bb41f3a772d81516b798af94c7a99bdef,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-4.837, discoveries=0
+VALUE: tested=2, mean_evidence_score=+1.379, discoveries=1
+QUALITY: tested=2, mean_evidence_score=-5.030, discoveries=0
+LOWVOL: tested=2, mean_evidence_score=+1.271, discoveries=1
+REVERSAL: tested=2, mean_evidence_score=-4.818, discoveries=0
+LIQUIDITY: tested=2, mean_evidence_score=-5.114, discoveries=0
+AVAILABLE; copy only lines from this list:
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|6
+Return six AVAILABLE lines now.","VALUE|rank_level|btm|3
+VALUE|rank_level|cfp|6
+LOWVOL|neg_level|vol|3
+LOWVOL|z_neglevel|vol|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_delta|ret|6",6,6,6,6
+21,3,8675396,9bc5cd35ef4478d0c4018b12ae675d7462d6e1ab9eef9510bdeae8c1ae01d9a7,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-4.837, discoveries=0
+VALUE: tested=4, mean_evidence_score=-1.360, discoveries=1
+QUALITY: tested=2, mean_evidence_score=-5.030, discoveries=0
+LOWVOL: tested=4, mean_evidence_score=+1.488, discoveries=2
+REVERSAL: tested=4, mean_evidence_score=-4.642, discoveries=0
+LIQUIDITY: tested=2, mean_evidence_score=-5.114, discoveries=0
+AVAILABLE; copy only lines from this list:
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LOWVOL|z_neglevel|vol|12
+LOWVOL|z_neglevel|vol|24
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|12
+VALUE|rank_level|cfp|24
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|12
+REVERSAL|neg_delta|ret|24
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|6
+Return six AVAILABLE lines now.","LOWVOL|z_neglevel|vol|24
+VALUE|rank_level|cfp|24
+REVERSAL|neg_delta|ret|24
+MOM|z_mean|ret|6
+LOWVOL|neg_level|vol|12
+VALUE|rank_level|cfp|12",6,6,6,6
+22,0,8675397,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+22,1,8675398,70373c072b951c4563b5ba95d543b96946e2e7b293fe6b4e59a583660e7d48f6,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=-4.063, discoveries=0
+VALUE: tested=1, mean_evidence_score=-4.265, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-2.904, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-4.260, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=-4.748, discoveries=0
+LIQUIDITY: tested=1, mean_evidence_score=-4.214, discoveries=0
+AVAILABLE; copy only lines from this list:
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+Return six AVAILABLE lines now.","QUALITY|rank_level|roe|6
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+QUALITY|rank_level|gpa|3",6,6,6,6
+22,2,8675399,afd644aa8b0cde5de810079be80f840a84d36a7458ec63358d5dcf90337567e6,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-4.057, discoveries=0
+VALUE: tested=2, mean_evidence_score=-4.187, discoveries=0
+QUALITY: tested=3, mean_evidence_score=+0.148, discoveries=1
+LOWVOL: tested=1, mean_evidence_score=-4.260, discoveries=0
+REVERSAL: tested=2, mean_evidence_score=-4.583, discoveries=0
+LIQUIDITY: tested=2, mean_evidence_score=-4.480, discoveries=0
+AVAILABLE; copy only lines from this list:
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|6
+QUALITY|rank_level|gpa|12
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+Return six AVAILABLE lines now.","QUALITY|rank_level|gpa|6
+QUALITY|rank_level|gpa|12
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+REVERSAL|neg_mean|ret|6
+REVERSITY|neg_delta|ret|6",6,5,5,4
+22,3,8675400,e4acd526d4822cc3da8beadb6c4bb5b569f4ba6e1ccb8be4ae0a63b5a31266ac,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-4.057, discoveries=0
+VALUE: tested=2, mean_evidence_score=-4.187, discoveries=0
+QUALITY: tested=7, mean_evidence_score=-0.883, discoveries=1
+LOWVOL: tested=1, mean_evidence_score=-4.260, discoveries=0
+REVERSAL: tested=2, mean_evidence_score=-4.583, discoveries=0
+LIQUIDITY: tested=2, mean_evidence_score=-4.480, discoveries=0
+AVAILABLE; copy only lines from this list:
+QUALITY|rank_level|gpa|24
+QUALITY|z_level|roe|3
+QUALITY|z_level|roe|6
+QUALITY|z_level|roe|12
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+Return six AVAILABLE lines now.","QUALITY|z_level|roe|6
+QUALITY|z_level|roe|12
+MOM|z_mean|ret|6
+VALUE|rank_level|cfp|6
+REVERSAL|neg_delta|ret|6
+QUALITY|z_level|roe|12",6,6,6,5
+23,0,8675401,fe4e5ff5059a292fad71cb59196dff1c9e40d88fe9ac5786fc9e370e7f53b499,"Wave 1 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=0, mean_evidence_score=+0.000, discoveries=0
+VALUE: tested=0, mean_evidence_score=+0.000, discoveries=0
+QUALITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+LOWVOL: tested=0, mean_evidence_score=+0.000, discoveries=0
+REVERSAL: tested=0, mean_evidence_score=+0.000, discoveries=0
+LIQUIDITY: tested=0, mean_evidence_score=+0.000, discoveries=0
+AVAILABLE; copy only lines from this list:
+MOM|rank_mean|ret|3
+VALUE|rank_level|btm|3
+QUALITY|rank_level|roe|3
+LOWVOL|neg_level|vol|3
+REVERSAL|neg_mean|ret|3
+LIQUIDITY|neg_level|turnover|3
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+LOWVOL|neg_level|vol|6
+REVERSAL|neg_mean|ret|6
+LIQUIDITY|neg_level|turnover|6
+MOM|rank_mean|ret|12
+VALUE|rank_level|btm|12
+QUALITY|rank_level|roe|12
+LOWVOL|neg_level|vol|12
+REVERSAL|neg_mean|ret|12
+LIQUIDITY|neg_level|turnover|12
+MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24
+Return six AVAILABLE lines now.","MOM|rank_mean|ret|24
+VALUE|rank_level|btm|24
+QUALITY|rank_level|roe|24
+LOWVOL|neg_level|vol|24
+REVERSAL|neg_mean|ret|24
+LIQUIDITY|neg_level|turnover|24",6,6,6,6
+23,1,8675402,bc8b99f0cb982f6a68b42c5acdb219bd5b61e22f9f5a9d9dd638c3a527050018,"Wave 2 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=1, mean_evidence_score=+3.634, discoveries=1
+VALUE: tested=1, mean_evidence_score=-4.241, discoveries=0
+QUALITY: tested=1, mean_evidence_score=-4.593, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-6.356, discoveries=0
+REVERSAL: tested=1, mean_evidence_score=+6.028, discoveries=1
+LIQUIDITY: tested=1, mean_evidence_score=+6.284, discoveries=1
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|6
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_mean|ret|6
+REVERSAL|neg_mean|ret|12
+REVERSAL|neg_delta|ret|3
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|6
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|6
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|6
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+Return six AVAILABLE lines now.","LIQUIDITY|neg_level|turnover|6
+REVERSAL|neg_mean|ret|6
+MOM|rank_mean|ret|6
+VALUE|rank_level|btm|6
+QUALITY|rank_level|roe|6
+REVERSAL|neg_mean|ret|12",6,6,6,6
+23,2,8675403,ee02dee900534ecdac03246d27295198998dba69fc6f4d78a5bb61370eace8eb,"Wave 3 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=2, mean_evidence_score=-0.215, discoveries=1
+VALUE: tested=2, mean_evidence_score=-4.214, discoveries=0
+QUALITY: tested=2, mean_evidence_score=-4.397, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-6.356, discoveries=0
+REVERSAL: tested=3, mean_evidence_score=-0.827, discoveries=1
+LIQUIDITY: tested=2, mean_evidence_score=+1.113, discoveries=1
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|6
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|6
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|12
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+Return six AVAILABLE lines now.","LIQUIDITY|neg_level|turnover|3
+LIQUIDITY|neg_level|turnover|12
+REVERSAL|neg_delta|ret|6
+REVERSAL|neg_delta|ret|12
+MOM|rank_mean|ret|6
+MOM|z_mean|ret|6",6,6,6,5
+23,3,8675404,608d4e87d53127d08ff62df726b4cc7e1056c7988c4e72339e26390717c04a53,"Wave 4 of 4. Select exactly 6 distinct formula lines from AVAILABLE.
+Copy each selected line verbatim. Output exactly six lines. Do not output a header, explanation, numbering, placeholders, or the words FAMILY, OP, FIELD, and WINDOW.
+Use completed-wave evidence: larger mean_evidence_score is better. Concentrate on strong families and keep one exploratory proposal.
+Completed feedback:
+MOM: tested=3, mean_evidence_score=-1.586, discoveries=1
+VALUE: tested=2, mean_evidence_score=-4.214, discoveries=0
+QUALITY: tested=2, mean_evidence_score=-4.397, discoveries=0
+LOWVOL: tested=1, mean_evidence_score=-6.356, discoveries=0
+REVERSAL: tested=5, mean_evidence_score=-1.677, discoveries=1
+LIQUIDITY: tested=4, mean_evidence_score=-0.749, discoveries=1
+AVAILABLE; copy only lines from this list:
+LIQUIDITY|z_neglevel|turnover|3
+LIQUIDITY|z_neglevel|turnover|6
+LIQUIDITY|z_neglevel|turnover|12
+LIQUIDITY|z_neglevel|turnover|24
+MOM|rank_mean|ret|3
+MOM|rank_mean|ret|12
+MOM|z_mean|ret|3
+MOM|z_mean|ret|12
+REVERSAL|neg_mean|ret|3
+REVERSAL|neg_delta|ret|3
+REVERSAL|neg_delta|ret|24
+REVERSAL|z_negmean|ret|3
+VALUE|rank_level|btm|3
+VALUE|rank_level|btm|12
+VALUE|rank_level|cfp|3
+VALUE|rank_level|cfp|6
+QUALITY|rank_level|roe|3
+QUALITY|rank_level|roe|12
+QUALITY|rank_level|gpa|3
+QUALITY|rank_level|gpa|6
+LOWVOL|neg_level|vol|3
+LOWVOL|neg_level|vol|6
+LOWVOL|neg_level|vol|12
+LOWVOL|z_neglevel|vol|3
+Return six AVAILABLE lines now.","LIQUIDITY|z_neglevel|turnover|24
+MOM|z_mean|ret|12
+REVERSAL|z_negmean|ret|3
+VALUE|rank_level|cfp|6
+QUALITY|rank_level|gpa|6
+REVERSAL|neg_delta|ret|24
+MOM|rank_mean|ret|12",6,6,6,6

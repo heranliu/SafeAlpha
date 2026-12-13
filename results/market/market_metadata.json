@@ -1,0 +1,56 @@
+{
+  "formal_claim": "positive conditional means for equally weighted four-region RankIC and bounded cost-adjusted long-short utility",
+  "net_return_scale": 0.05,
+  "net_return_stake": 0.5,
+  "alpha": 0.1,
+  "wave_dates": [
+    "1992-01",
+    "1997-01",
+    "2002-01",
+    "2007-01",
+    "2012-01"
+  ],
+  "wave_mass": [
+    0.3,
+    0.25,
+    0.2,
+    0.15,
+    0.1
+  ],
+  "router": {
+    "rankic_calendar_cap_months": 60,
+    "first_wave_calendar_prefix": [
+      "1990-07",
+      "1991-12"
+    ],
+    "first_wave_calendar_months": 18,
+    "rankic_aggregation": "mean of finite observations within the capped window",
+    "turnover_window": "expanding prefix through the proposal-month signal",
+    "proposal_month_signal_cutoff": "returns through t-1",
+    "softmax_temperature": 8.0,
+    "turnover_penalty": 0.01,
+    "complexity_penalty": 0.0015
+  },
+  "alpha_weight_sum": 1.0,
+  "selected_candidates": [
+    "mom12+lowvol12",
+    "mom3+lowvol6",
+    "mom3",
+    "riskadj9",
+    "riskadj12",
+    "mom6+lowvol12"
+  ],
+  "data_range": [
+    "1990-07",
+    "2026-05"
+  ],
+  "discovery_end": "2018-12",
+  "audit_start": "2019-01",
+  "source": "Kenneth R. French Data Library, May 2026 vintage",
+  "sha256": {
+    "North_America_25_Portfolios_ME_BE-ME.csv": "08839319ea97fd73427ed4d9fe2fad00138184de3b3f936b7788e81af5933318",
+    "Europe_25_Portfolios_ME_BE-ME.csv": "d53dd4e9e940a40567bc1e42c1f64fdba981dde91ebfb8d8d87232137cb7b7f1",
+    "Japan_25_Portfolios_ME_BE-ME.csv": "2533d60028a03dfcda11e8b90d6d25618bbaf0599c3f4664e8165897cad7f1b9",
+    "Asia_Pacific_ex_Japan_25_Portfolios_ME_BE-ME.csv": "49befae4e0ed37c5bbe8c6b66793834238d5c8ab83f5043791307c746267bff6"
+  }
+}

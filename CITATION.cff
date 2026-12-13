@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these experiments or the accompanying appendix, please cite the SafeAlpha paper."
+type: software
+title: "SafeAlpha: Always-Valid Statistical Governance for Autonomous Factor Discovery"
+authors:
+  - family-names: Liu
+    given-names: Heran
+    affiliation: "Peking University, Beijing, China"
+repository-code: "https://github.com/heranliu/SafeAlpha"
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: Liu
+      given-names: Heran
+  title: "SafeAlpha: Always-Valid Statistical Governance for Autonomous Factor Discovery"
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "AAAI-27"
+  year: 2027

@@ -1,0 +1,16 @@
+{
+  "rows_expected": 30240,
+  "rows_observed": 30240,
+  "row_count_exact": true,
+  "audited_clean_contaminated_pairing_exact": true,
+  "all_metric_bounds_valid": true,
+  "maximum_audited_core_empirical_fdr": 0.003182936507936508,
+  "audited_core_fdr_below_alpha": true,
+  "no_audit_contamination_detected": true,
+  "scale_1000_present": true,
+  "scale_5000_present": true,
+  "telescoping_gamma_sum_5000": 0.9998000399920014,
+  "log_tail_gamma_sum_5000": 0.9186217078590926,
+  "capped_harmonic_gamma_sum_5000": 1.0,
+  "all_required_checks_pass": true
+}

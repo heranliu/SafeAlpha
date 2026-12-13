@@ -1,0 +1,29 @@
+# Local environments and working files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+# External inputs, local weights, new outputs
+data/french/
+models/
+*.safetensors
+*.gguf
+build/
+reproduced/
+# LaTeX intermediates
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk

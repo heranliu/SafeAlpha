@@ -1,0 +1,1711 @@
+episode,wave,proposer,slot,dsl,family,kind,is_true,discovered,stopped_loge,evidence_blocks,registration_sequence,future_sequence,future_seed
+0,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,robust,True,True,3.5477124305671066,20,1,2,18675309
+0,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,null,False,False,-5.160627682514606,18,1,2,18675309
+0,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-3.21199277817856,48,1,2,18675309
+0,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,correlated-null,False,False,-0.793132426378369,55,1,2,18675309
+0,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,null,False,False,-4.059802418857959,18,1,2,18675309
+0,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,robust,True,True,6.08534039774831,33,1,2,18675309
+0,0,Genetic programming,0,QUALITY|rank_mean|gpa|6,QUALITY,robust,True,True,3.4580548499395145,20,1,2,18675309
+0,0,Genetic programming,1,QUALITY|rank_mean|roe|24,QUALITY,null,False,False,-4.3522527188923785,18,1,2,18675309
+0,0,Genetic programming,2,REVERSAL|neg_delta|ret|3,REVERSAL,correlated-null,False,False,-4.241848489381311,44,1,2,18675309
+0,0,Genetic programming,3,VALUE|rank_delta|cfp|24,VALUE,correlated-null,False,False,-1.247261342307712,59,1,2,18675309
+0,0,Genetic programming,4,LOWVOL|neg_level|vol|6,LOWVOL,null,False,False,-4.753502751534633,35,1,2,18675309
+0,0,Genetic programming,5,LOWVOL|neg_mean|vol|12,LOWVOL,correlated-null,False,False,-4.89690547843517,16,1,2,18675309
+0,0,Random,0,VALUE|rank_delta|btm|12,VALUE,robust,True,True,3.781114767611216,22,1,2,18675309
+0,0,Random,1,MOM|rank_delta|ret|6,MOM,null,False,False,-4.168621238359114,26,1,2,18675309
+0,0,Random,2,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,null,False,False,-4.016748301041026,18,1,2,18675309
+0,0,Random,3,QUALITY|z_level|gpa|12,QUALITY,correlated-null,False,False,-2.171708637313464,60,1,2,18675309
+0,0,Random,4,QUALITY|rank_level|gpa|6,QUALITY,null,False,False,-4.039957874201452,22,1,2,18675309
+0,0,Random,5,MOM|rank_mean|ret|3,MOM,correlated-null,False,False,-6.135386462606394,18,1,2,18675309
+0,1,Live LLM,0,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,null,False,False,-4.231579590633754,23,3,4,18675310
+0,1,Live LLM,1,MOM|rank_mean|ret|6,MOM,correlated-null,False,False,-2.5364522445744795,58,3,4,18675310
+0,1,Live LLM,2,REVERSAL|neg_mean|ret|6,REVERSAL,correlated-null,False,False,-4.564383893056397,18,3,4,18675310
+0,1,Live LLM,3,VALUE|rank_level|btm|6,VALUE,correlated-null,False,False,-3.1455991891685415,38,3,4,18675310
+0,1,Live LLM,4,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,null,False,False,-4.432316221206236,35,3,4,18675310
+0,1,Live LLM,5,MOM|z_mean|ret|6,MOM,null,False,False,-4.22528743028096,20,3,4,18675310
+0,1,Genetic programming,0,QUALITY|rank_level|gpa|24,QUALITY,null,False,False,-4.111308959751054,27,3,4,18675310
+0,1,Genetic programming,1,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,robust,True,True,6.227574617257456,28,3,4,18675310
+0,1,Genetic programming,2,QUALITY|rank_mean|roe|6,QUALITY,null,False,False,-4.31289024908555,20,3,4,18675310
+0,1,Genetic programming,3,VALUE|z_level|btm|6,VALUE,correlated-null,False,False,-3.4856941579557716,39,3,4,18675310
+0,1,Genetic programming,4,VALUE|rank_delta|btm|24,VALUE,null,False,False,-4.253306402885467,19,3,4,18675310
+0,1,Genetic programming,5,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,correlated-null,False,False,-4.288923449145653,36,3,4,18675310
+0,1,Random,0,VALUE|rank_delta|cfp|24,VALUE,null,False,False,-4.683149447554129,41,3,4,18675310
+0,1,Random,1,REVERSAL|neg_delta|ret|12,REVERSAL,robust,True,True,6.095162515435527,33,3,4,18675310
+0,1,Random,2,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,null,False,False,-6.496486895168056,18,3,4,18675310
+0,1,Random,3,LOWVOL|neg_mean|vol|6,LOWVOL,correlated-null,False,False,-4.248434649730152,31,3,4,18675310
+0,1,Random,4,QUALITY|z_level|gpa|3,QUALITY,null,False,False,-4.472909052495697,21,3,4,18675310
+0,1,Random,5,LOWVOL|neg_mean|vol|12,LOWVOL,null,False,False,-4.358057283447401,21,3,4,18675310
+0,2,Live LLM,0,LOWVOL|neg_level|vol|12,LOWVOL,null,False,False,-5.127152961681994,50,5,6,18675311
+0,2,Live LLM,1,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,robust,True,True,7.230010763384122,27,5,6,18675311
+0,2,Live LLM,2,MOM|rank_mean|ret|12,MOM,correlated-null,False,False,-4.43477228203712,18,5,6,18675311
+0,2,Live LLM,3,REVERSAL|neg_mean|ret|12,REVERSAL,correlated-null,False,False,-4.172118114375507,25,5,6,18675311
+0,2,Live LLM,4,VALUE|rank_level|btm|12,VALUE,null,False,False,-4.123125535913755,18,5,6,18675311
+0,2,Live LLM,5,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,null,False,False,-5.817245116781269,18,5,6,18675311
+0,2,Genetic programming,0,REVERSAL|z_negmean|ret|24,REVERSAL,robust,True,True,6.258874096250329,28,5,6,18675311
+0,2,Genetic programming,1,MOM|rank_mean|ret|3,MOM,correlated-null,False,False,-4.144802038699505,20,5,6,18675311
+0,2,Genetic programming,2,MOM|rank_delta|ret|24,MOM,correlated-null,False,False,-4.601463778360068,22,5,6,18675311
+0,2,Genetic programming,3,MOM|z_mean|ret|6,MOM,null,False,False,-6.66652902632327,18,5,6,18675311
+0,2,Genetic programming,4,MOM|rank_delta|ret|3,MOM,null,False,False,-4.286671445249875,20,5,6,18675311
+0,2,Genetic programming,5,LOWVOL|neg_mean|vol|3,LOWVOL,null,False,False,-4.194869838810957,24,5,6,18675311
+0,2,Random,0,VALUE|rank_delta|btm|3,VALUE,null,False,False,-4.347705807201338,19,5,6,18675311
+0,2,Random,1,VALUE|z_level|cfp|24,VALUE,correlated-null,False,False,-4.06404862771053,37,5,6,18675311
+0,2,Random,2,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-4.875581611211048,18,5,6,18675311
+0,2,Random,3,QUALITY|rank_mean|gpa|24,QUALITY,null,False,False,-4.7045701582847546,18,5,6,18675311
+0,2,Random,4,VALUE|z_level|btm|24,VALUE,null,False,False,-4.123125535913755,18,5,6,18675311
+0,2,Random,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,null,False,False,-4.230089053546114,18,5,6,18675311
+0,3,Live LLM,0,LIQUIDITY|neg_level|turnover|3,LIQUIDITY,robust,True,True,6.661518923578729,37,7,8,18675312
+0,3,Live LLM,1,MOM|z_mean|ret|24,MOM,null,False,False,-4.094934934090112,19,7,8,18675312
+0,3,Live LLM,2,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,null,False,False,-4.4371399908722085,18,7,8,18675312
+0,3,Live LLM,3,REVERSAL|neg_delta|ret|12,REVERSAL,robust,True,True,6.8450447126525535,52,7,8,18675312
+0,3,Live LLM,4,MOM|z_mean|ret|12,MOM,regime,False,False,-4.321497553756377,21,7,8,18675312
+0,3,Live LLM,5,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,null,False,False,-4.167393095251542,28,7,8,18675312
+0,3,Genetic programming,0,LOWVOL|z_neglevel|vol|24,LOWVOL,correlated-null,False,False,-4.181081337925676,26,7,8,18675312
+0,3,Genetic programming,1,REVERSAL|neg_mean|ret|3,REVERSAL,correlated-null,False,False,-4.721341341938254,30,7,8,18675312
+0,3,Genetic programming,2,REVERSAL|neg_delta|ret|24,REVERSAL,correlated-null,False,False,-4.9373664794332415,35,7,8,18675312
+0,3,Genetic programming,3,VALUE|rank_level|btm|3,VALUE,correlated-null,False,False,-5.517039521683865,18,7,8,18675312
+0,3,Genetic programming,4,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,robust,True,True,7.118397758569296,35,7,8,18675312
+0,3,Genetic programming,5,QUALITY|rank_mean|gpa|24,QUALITY,null,False,False,-6.410729054857412,18,7,8,18675312
+0,3,Random,0,QUALITY|rank_level|gpa|3,QUALITY,correlated-null,False,False,-4.181081337925676,26,7,8,18675312
+0,3,Random,1,QUALITY|z_level|gpa|6,QUALITY,null,False,False,-4.10317939127815,21,7,8,18675312
+0,3,Random,2,QUALITY|rank_level|gpa|12,QUALITY,null,False,False,-4.083175748909183,35,7,8,18675312
+0,3,Random,3,VALUE|rank_delta|cfp|3,VALUE,correlated-null,False,False,-6.113325544777589,18,7,8,18675312
+0,3,Random,4,VALUE|rank_level|btm|12,VALUE,regime,False,False,-5.101005684775838,18,7,8,18675312
+0,3,Random,5,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,null,False,False,-5.687820334011033,18,7,8,18675312
+1,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,regime,False,False,-0.03704311552944756,39,9,10,18675313
+1,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,null,False,False,-4.132277151835421,48,9,10,18675313
+1,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-4.071811165117403,18,9,10,18675313
+1,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,robust,True,True,5.562178877179926,25,9,10,18675313
+1,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,null,False,False,-4.498819695844267,18,9,10,18675313
+1,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,regime,False,False,-4.1735135817392415,27,9,10,18675313
+1,0,Genetic programming,0,QUALITY|rank_mean|roe|3,QUALITY,correlated-null,False,False,-2.7296102358963585,27,9,10,18675313
+1,0,Genetic programming,1,LOWVOL|neg_mean|vol|12,LOWVOL,null,False,False,-4.653585843861462,41,9,10,18675313
+1,0,Genetic programming,2,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,robust,True,True,5.24922151982368,46,9,10,18675313
+1,0,Genetic programming,3,MOM|rank_delta|ret|3,MOM,robust,True,True,5.693414823330408,23,9,10,18675313
+1,0,Genetic programming,4,VALUE|rank_level|cfp|24,VALUE,null,False,False,-4.335933698714797,19,9,10,18675313
+1,0,Genetic programming,5,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-4.068069726510459,21,9,10,18675313
+1,0,Random,0,MOM|rank_delta|ret|24,MOM,regime,False,False,1.4610159815534947,59,9,10,18675313
+1,0,Random,1,LOWVOL|z_neglevel|vol|6,LOWVOL,null,False,False,-4.277669595168624,38,9,10,18675313
+1,0,Random,2,QUALITY|z_level|roe|24,QUALITY,null,False,False,-4.068641290642928,18,9,10,18675313
+1,0,Random,3,REVERSAL|z_negmean|ret|12,REVERSAL,robust,True,True,5.772152135600121,23,9,10,18675313
+1,0,Random,4,LOWVOL|z_neglevel|vol|3,LOWVOL,null,False,False,-4.290534879188835,21,9,10,18675313
+1,0,Random,5,QUALITY|z_level|roe|6,QUALITY,null,False,False,-4.32204846425193,22,9,10,18675313
+1,1,Live LLM,0,LOWVOL|neg_level|vol|12,LOWVOL,correlated-null,False,False,-4.7894075348361875,48,11,12,18675314
+1,1,Live LLM,1,MOM|rank_mean|ret|6,MOM,null,False,False,-4.003403710942745,18,11,12,18675314
+1,1,Live LLM,2,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-4.76973946040761,20,11,12,18675314
+1,1,Live LLM,3,VALUE|rank_level|btm|6,VALUE,correlated-null,False,False,-4.019502547424076,19,11,12,18675314
+1,1,Live LLM,4,REVERSAL|neg_mean|ret|6,REVERSAL,regime,False,False,-5.093907868853473,18,11,12,18675314
+1,1,Live LLM,5,LOWVOL|z_neglevel|vol|3,LOWVOL,null,False,False,-4.058812502488139,25,11,12,18675314
+1,1,Genetic programming,0,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-2.4068199557822467,49,11,12,18675314
+1,1,Genetic programming,1,MOM|rank_mean|ret|12,MOM,null,False,False,-2.8942305279038347,18,11,12,18675314
+1,1,Genetic programming,2,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,robust,True,True,5.842223561958594,45,11,12,18675314
+1,1,Genetic programming,3,QUALITY|z_level|roe|6,QUALITY,correlated-null,False,False,-5.57975072780392,18,11,12,18675314
+1,1,Genetic programming,4,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,robust,True,True,6.300977220189893,51,11,12,18675314
+1,1,Genetic programming,5,REVERSAL|neg_mean|ret|3,REVERSAL,null,False,False,-3.02866115127456,11,11,12,18675314
+1,1,Random,0,REVERSAL|z_negmean|ret|24,REVERSAL,correlated-null,False,False,-4.123700863545231,18,11,12,18675314
+1,1,Random,1,QUALITY|rank_mean|roe|3,QUALITY,null,False,False,-4.736735854588303,18,11,12,18675314
+1,1,Random,2,VALUE|rank_delta|cfp|24,VALUE,correlated-null,False,False,-4.616425825172998,21,11,12,18675314
+1,1,Random,3,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-4.123875944427334,26,11,12,18675314
+1,1,Random,4,MOM|rank_mean|ret|3,MOM,robust,True,True,6.714803301247708,43,11,12,18675314
+1,1,Random,5,VALUE|rank_delta|btm|24,VALUE,null,False,False,-5.041704230978485,18,11,12,18675314
+1,2,Live LLM,0,LOWVOL|neg_level|vol|6,LOWVOL,null,False,False,-5.117858601979035,18,13,14,18675315
+1,2,Live LLM,1,VALUE|rank_level|cfp|6,VALUE,null,False,False,-4.995327198463173,18,13,14,18675315
+1,2,Live LLM,2,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,regime,False,False,-4.402865242632498,55,13,14,18675315
+1,2,Live LLM,3,QUALITY|rank_level|gpa|6,QUALITY,null,False,False,-4.5627963815317605,19,13,14,18675315
+1,2,Genetic programming,0,QUALITY|z_level|roe|12,QUALITY,null,False,False,-4.122113818288993,25,13,14,18675315
+1,2,Genetic programming,1,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,regime,False,False,-4.166674674074121,54,13,14,18675315
+1,2,Genetic programming,2,QUALITY|z_level|gpa|12,QUALITY,null,False,False,-3.2798018070713684,48,13,14,18675315
+1,2,Genetic programming,3,QUALITY|rank_mean|roe|6,QUALITY,null,False,False,-4.07090056266921,18,13,14,18675315
+1,2,Genetic programming,4,QUALITY|rank_level|gpa|3,QUALITY,null,False,False,-4.176759689737832,29,13,14,18675315
+1,2,Genetic programming,5,QUALITY|rank_level|roe|12,QUALITY,null,False,False,-4.014164932046645,18,13,14,18675315
+1,2,Random,0,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,null,False,False,-4.35196278289494,18,13,14,18675315
+1,2,Random,1,MOM|rank_mean|ret|12,MOM,correlated-null,False,False,-4.8454623103031915,18,13,14,18675315
+1,2,Random,2,VALUE|rank_delta|btm|6,VALUE,null,False,False,-4.668705830235053,25,13,14,18675315
+1,2,Random,3,QUALITY|z_level|roe|12,QUALITY,null,False,False,-4.34631677206471,20,13,14,18675315
+1,2,Random,4,QUALITY|rank_mean|gpa|12,QUALITY,null,False,False,-4.176759689737832,29,13,14,18675315
+1,2,Random,5,REVERSAL|neg_delta|ret|12,REVERSAL,null,False,False,-4.322773616221275,25,13,14,18675315
+1,3,Live LLM,0,MOM|rank_mean|ret|3,MOM,null,False,False,-3.590568774031013,60,15,16,18675316
+1,3,Live LLM,1,MOM|rank_mean|ret|12,MOM,null,False,False,-4.3446728910424515,22,15,16,18675316
+1,3,Live LLM,2,LOWVOL|z_neglevel|vol|6,LOWVOL,null,False,False,-4.115928145885737,33,15,16,18675316
+1,3,Live LLM,3,LOWVOL|z_neglevel|vol|12,LOWVOL,regime,False,False,-5.554711186961912,18,15,16,18675316
+1,3,Live LLM,4,REVERSAL|neg_mean|ret|3,REVERSAL,null,False,False,-4.174089195315137,21,15,16,18675316
+1,3,Genetic programming,0,REVERSAL|neg_delta|ret|3,REVERSAL,null,False,False,-2.5411865599522763,60,15,16,18675316
+1,3,Genetic programming,1,LIQUIDITY|neg_level|turnover|3,LIQUIDITY,correlated-null,False,False,-4.1071614579932225,22,15,16,18675316
+1,3,Genetic programming,2,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,null,False,False,-4.43559632928125,24,15,16,18675316
+1,3,Genetic programming,3,REVERSAL|neg_mean|ret|12,REVERSAL,regime,False,False,-4.644659251671246,23,15,16,18675316
+1,3,Genetic programming,4,REVERSAL|z_negmean|ret|12,REVERSAL,null,False,False,-4.332795671786323,21,15,16,18675316
+1,3,Genetic programming,5,MOM|z_mean|ret|3,MOM,correlated-null,False,False,-4.09123418755835,41,15,16,18675316
+1,3,Random,0,QUALITY|rank_level|roe|12,QUALITY,null,False,False,-4.303665304422907,29,15,16,18675316
+1,3,Random,1,LOWVOL|neg_mean|vol|24,LOWVOL,null,False,False,-4.026060845243562,29,15,16,18675316
+1,3,Random,2,REVERSAL|z_negmean|ret|6,REVERSAL,null,False,False,-7.747604830245282,18,15,16,18675316
+1,3,Random,3,VALUE|z_level|btm|12,VALUE,regime,False,False,-5.659024760007959,18,15,16,18675316
+1,3,Random,4,QUALITY|rank_level|gpa|12,QUALITY,null,False,False,-4.181231321215446,20,15,16,18675316
+1,3,Random,5,LOWVOL|neg_level|vol|6,LOWVOL,null,False,False,-4.1735537928135065,44,15,16,18675316
+2,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,robust,True,True,3.8712718565174695,12,17,18,18675317
+2,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,correlated-null,False,False,-4.033605281732785,22,17,18,18675317
+2,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-4.083770072511382,19,17,18,18675317
+2,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,regime,False,False,-5.076730431560462,18,17,18,18675317
+2,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,null,False,False,-4.256319645210105,31,17,18,18675317
+2,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,correlated-null,False,False,-4.744386975000366,38,17,18,18675317
+2,0,Genetic programming,0,VALUE|z_level|btm|24,VALUE,null,False,False,-5.764631520130104,18,17,18,18675317
+2,0,Genetic programming,1,QUALITY|rank_mean|gpa|12,QUALITY,correlated-null,False,False,-4.269810536577956,27,17,18,18675317
+2,0,Genetic programming,2,QUALITY|rank_mean|gpa|6,QUALITY,null,False,False,-5.707847432851266,18,17,18,18675317
+2,0,Genetic programming,3,QUALITY|z_level|roe|24,QUALITY,regime,False,False,-4.465443472593394,37,17,18,18675317
+2,0,Genetic programming,4,MOM|rank_mean|ret|12,MOM,correlated-null,False,False,-4.4010939509903135,30,17,18,18675317
+2,0,Genetic programming,5,QUALITY|rank_mean|gpa|3,QUALITY,null,False,False,-4.997790941507233,18,17,18,18675317
+2,0,Random,0,VALUE|rank_delta|cfp|3,VALUE,null,False,False,-6.172576888837112,18,17,18,18675317
+2,0,Random,1,QUALITY|rank_level|roe|12,QUALITY,correlated-null,False,False,-5.1748667172569665,18,17,18,18675317
+2,0,Random,2,LOWVOL|neg_mean|vol|12,LOWVOL,null,False,False,-4.342066660193723,23,17,18,18675317
+2,0,Random,3,QUALITY|z_level|roe|12,QUALITY,regime,False,False,-4.465443472593394,37,17,18,18675317
+2,0,Random,4,QUALITY|z_level|gpa|3,QUALITY,null,False,False,-4.030883455289766,26,17,18,18675317
+2,0,Random,5,MOM|rank_delta|ret|24,MOM,correlated-null,False,False,-4.744386975000366,38,17,18,18675317
+2,1,Live LLM,0,MOM|rank_mean|ret|6,MOM,null,False,False,-4.007156269437044,21,19,20,18675318
+2,1,Live LLM,1,MOM|z_mean|ret|3,MOM,correlated-null,False,False,-4.51247664495631,29,19,20,18675318
+2,1,Live LLM,2,VALUE|rank_level|btm|6,VALUE,correlated-null,False,False,-0.19948885128517824,60,19,20,18675318
+2,1,Live LLM,3,VALUE|rank_level|cfp|3,VALUE,regime,False,False,-4.176593609500539,25,19,20,18675318
+2,1,Live LLM,4,QUALITY|rank_level|roe|6,QUALITY,regime,False,False,-4.58830367074274,20,19,20,18675318
+2,1,Live LLM,5,REVERSAL|neg_mean|ret|6,REVERSAL,regime,False,False,-5.005090024218855,18,19,20,18675318
+2,1,Genetic programming,0,LOWVOL|z_neglevel|vol|24,LOWVOL,null,False,False,-4.0572746460136235,18,19,20,18675318
+2,1,Genetic programming,1,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,null,False,False,-4.626256114450411,18,19,20,18675318
+2,1,Genetic programming,2,QUALITY|rank_mean|roe|3,QUALITY,correlated-null,False,False,-1.4038569127605083,40,19,20,18675318
+2,1,Genetic programming,3,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,robust,True,True,6.905088880918222,28,19,20,18675318
+2,1,Genetic programming,4,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,robust,True,True,7.368912464423393,27,19,20,18675318
+2,1,Genetic programming,5,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,robust,True,True,8.341632349031222,42,19,20,18675318
+2,1,Random,0,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,null,False,False,-4.3628877696535575,38,19,20,18675318
+2,1,Random,1,LOWVOL|z_neglevel|vol|12,LOWVOL,null,False,False,-5.380655166244468,18,19,20,18675318
+2,1,Random,2,VALUE|rank_level|cfp|24,VALUE,correlated-null,False,False,-0.19948885128517824,60,19,20,18675318
+2,1,Random,3,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,robust,True,True,6.905088880918222,28,19,20,18675318
+2,1,Random,4,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,robust,True,True,7.368912464423393,27,19,20,18675318
+2,1,Random,5,REVERSAL|neg_mean|ret|6,REVERSAL,regime,False,False,-4.2993022135421946,20,19,20,18675318
+2,2,Live LLM,0,MOM|z_mean|ret|12,MOM,robust,True,True,6.84314155507089,57,21,22,18675319
+2,2,Live LLM,1,VALUE|rank_level|cfp|6,VALUE,null,False,False,-4.472258001968169,19,21,22,18675319
+2,2,Live LLM,2,VALUE|rank_level|cfp|12,VALUE,null,False,False,-5.900388533511952,18,21,22,18675319
+2,2,Live LLM,3,QUALITY|rank_level|gpa|6,QUALITY,regime,False,False,-6.189470495766898,18,21,22,18675319
+2,2,Live LLM,4,REVERSAL|neg_delta|ret|6,REVERSAL,null,False,False,-4.108681712957783,24,21,22,18675319
+2,2,Genetic programming,0,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,robust,True,True,6.337282812100674,42,21,22,18675319
+2,2,Genetic programming,1,REVERSAL|z_negmean|ret|12,REVERSAL,null,False,False,-4.625581791038022,28,21,22,18675319
+2,2,Genetic programming,2,REVERSAL|neg_mean|ret|24,REVERSAL,null,False,False,-2.7304861455816187,25,21,22,18675319
+2,2,Genetic programming,3,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,robust,True,True,6.989644697221438,41,21,22,18675319
+2,2,Genetic programming,4,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-4.400489073687779,23,21,22,18675319
+2,2,Genetic programming,5,VALUE|rank_level|cfp|6,VALUE,null,False,False,-4.318570842449099,26,21,22,18675319
+2,2,Random,0,MOM|rank_delta|ret|12,MOM,robust,True,True,6.252808754521641,56,21,22,18675319
+2,2,Random,1,VALUE|rank_level|cfp|12,VALUE,null,False,False,-4.165922113978315,25,21,22,18675319
+2,2,Random,2,VALUE|rank_delta|btm|24,VALUE,null,False,False,-1.9483846708999517,33,21,22,18675319
+2,2,Random,3,REVERSAL|neg_mean|ret|24,REVERSAL,regime,False,False,-6.8141393839701605,18,21,22,18675319
+2,2,Random,4,QUALITY|z_level|gpa|12,QUALITY,null,False,False,-4.297385487386272,18,21,22,18675319
+2,2,Random,5,REVERSAL|z_negmean|ret|6,REVERSAL,null,False,False,-4.104616012727149,26,21,22,18675319
+2,3,Live LLM,0,MOM|rank_mean|ret|12,MOM,correlated-null,False,False,-4.808214272660692,18,23,24,18675320
+2,3,Live LLM,1,MOM|z_mean|ret|24,MOM,robust,True,True,6.951293136140695,36,23,24,18675320
+2,3,Live LLM,2,VALUE|rank_level|btm|12,VALUE,null,False,False,-4.058382873397535,21,23,24,18675320
+2,3,Live LLM,3,REVERSAL|neg_mean|ret|12,REVERSAL,null,False,False,-4.4892568003440285,29,23,24,18675320
+2,3,Live LLM,4,REVERSAL|neg_delta|ret|12,REVERSAL,regime,False,False,-4.040024615250908,32,23,24,18675320
+2,3,Live LLM,5,VALUE|z_level|btm|24,VALUE,correlated-null,False,False,-4.094702914670175,38,23,24,18675320
+2,3,Genetic programming,0,QUALITY|z_level|roe|3,QUALITY,null,False,False,-4.57007798504771,23,23,24,18675320
+2,3,Genetic programming,1,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,robust,True,True,6.495485742746443,26,23,24,18675320
+2,3,Genetic programming,2,REVERSAL|z_negmean|ret|3,REVERSAL,null,False,False,-4.246653298166325,22,23,24,18675320
+2,3,Genetic programming,3,REVERSAL|neg_delta|ret|24,REVERSAL,null,False,False,-4.725438351082752,23,23,24,18675320
+2,3,Genetic programming,4,QUALITY|rank_level|roe|6,QUALITY,regime,False,False,-4.480985262752082,39,23,24,18675320
+2,3,Genetic programming,5,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,robust,True,True,6.517785934081342,28,23,24,18675320
+2,3,Random,0,QUALITY|rank_level|gpa|12,QUALITY,null,False,False,-4.478060809698501,18,23,24,18675320
+2,3,Random,1,QUALITY|rank_mean|gpa|24,QUALITY,regime,False,False,-4.123885359037908,33,23,24,18675320
+2,3,Random,2,LOWVOL|z_neglevel|vol|6,LOWVOL,null,False,False,-4.193920195619768,22,23,24,18675320
+2,3,Random,3,QUALITY|rank_level|gpa|24,QUALITY,null,False,False,-4.397267624939788,27,23,24,18675320
+2,3,Random,4,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,robust,True,True,7.479805779841584,23,23,24,18675320
+2,3,Random,5,VALUE|rank_delta|cfp|24,VALUE,correlated-null,False,False,-4.312648546359219,19,23,24,18675320
+3,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,regime,False,False,-5.7330631121271285,18,25,26,18675321
+3,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,robust,True,True,4.47689934484188,19,25,26,18675321
+3,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,robust,True,True,5.389798641067099,25,25,26,18675321
+3,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-4.546707896106972,24,25,26,18675321
+3,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,robust,True,True,5.895726075984958,24,25,26,18675321
+3,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,regime,False,False,-4.445947514616167,18,25,26,18675321
+3,0,Genetic programming,0,QUALITY|rank_level|roe|3,QUALITY,robust,True,True,3.841292683711396,21,25,26,18675321
+3,0,Genetic programming,1,QUALITY|rank_level|gpa|3,QUALITY,robust,True,True,4.619635290108417,33,25,26,18675321
+3,0,Genetic programming,2,MOM|rank_delta|ret|3,MOM,robust,True,True,5.117273299690926,48,25,26,18675321
+3,0,Genetic programming,3,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,null,False,False,-4.225224782600284,32,25,26,18675321
+3,0,Genetic programming,4,VALUE|rank_level|btm|6,VALUE,robust,True,True,6.074044382125187,23,25,26,18675321
+3,0,Genetic programming,5,LOWVOL|neg_level|vol|6,LOWVOL,regime,False,False,-4.031992381664976,22,25,26,18675321
+3,0,Random,0,REVERSAL|z_negmean|ret|3,REVERSAL,robust,True,True,3.4140475524990017,18,25,26,18675321
+3,0,Random,1,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,robust,True,True,5.226763646247525,26,25,26,18675321
+3,0,Random,2,REVERSAL|z_negmean|ret|24,REVERSAL,robust,True,True,5.027423736723519,42,25,26,18675321
+3,0,Random,3,MOM|rank_mean|ret|6,MOM,null,False,False,-4.306600447119955,23,25,26,18675321
+3,0,Random,4,VALUE|rank_level|btm|24,VALUE,robust,True,True,6.074044382125187,23,25,26,18675321
+3,0,Random,5,LOWVOL|neg_mean|vol|12,LOWVOL,regime,False,False,-5.12104770650352,18,25,26,18675321
+3,1,Live LLM,0,REVERSAL|neg_mean|ret|6,REVERSAL,correlated-null,False,False,-1.206774547451868,41,27,28,18675322
+3,1,Live LLM,1,QUALITY|rank_level|roe|12,QUALITY,correlated-null,False,False,-4.267149957720806,29,27,28,18675322
+3,1,Live LLM,2,VALUE|rank_level|btm|12,VALUE,null,False,False,-4.695909563269609,14,27,28,18675322
+3,1,Live LLM,3,REVERSAL|neg_delta|ret|3,REVERSAL,null,False,False,-4.973170728262289,21,27,28,18675322
+3,1,Live LLM,4,QUALITY|rank_level|gpa|12,QUALITY,robust,True,True,6.0343306783628226,52,27,28,18675322
+3,1,Live LLM,5,REVERSAL|neg_mean|ret|3,REVERSAL,robust,True,True,5.856318872981967,34,27,28,18675322
+3,1,Genetic programming,0,VALUE|rank_delta|btm|3,VALUE,null,False,False,-5.675681015530735,18,27,28,18675322
+3,1,Genetic programming,1,LOWVOL|z_neglevel|vol|3,LOWVOL,null,False,False,-4.2964139020264325,21,27,28,18675322
+3,1,Genetic programming,2,LOWVOL|neg_mean|vol|12,LOWVOL,null,False,False,-4.103773640767438,34,27,28,18675322
+3,1,Genetic programming,3,VALUE|rank_level|cfp|3,VALUE,null,False,False,-4.712441967104359,18,27,28,18675322
+3,1,Genetic programming,4,MOM|z_mean|ret|3,MOM,correlated-null,False,False,-4.07190058835839,29,27,28,18675322
+3,1,Genetic programming,5,VALUE|rank_delta|btm|6,VALUE,correlated-null,False,False,-4.874159471380729,18,27,28,18675322
+3,1,Random,0,QUALITY|rank_mean|roe|24,QUALITY,robust,True,True,4.84484004073135,34,27,28,18675322
+3,1,Random,1,QUALITY|rank_level|gpa|12,QUALITY,correlated-null,False,False,-4.50622140577648,25,27,28,18675322
+3,1,Random,2,VALUE|rank_delta|cfp|6,VALUE,null,False,False,-5.469926662978278,18,27,28,18675322
+3,1,Random,3,VALUE|rank_delta|cfp|3,VALUE,null,False,False,-5.169127666587978,18,27,28,18675322
+3,1,Random,4,LOWVOL|neg_mean|vol|3,LOWVOL,correlated-null,False,False,-4.07190058835839,29,27,28,18675322
+3,1,Random,5,LIQUIDITY|neg_level|turnover|3,LIQUIDITY,correlated-null,False,False,-4.492659305230589,20,27,28,18675322
+3,2,Live LLM,0,QUALITY|rank_level|roe|6,QUALITY,robust,True,True,5.975818794035471,28,29,30,18675323
+3,2,Live LLM,1,QUALITY|rank_level|gpa|6,QUALITY,correlated-null,False,False,-4.073601650558606,34,29,30,18675323
+3,2,Live LLM,2,REVERSAL|neg_delta|ret|12,REVERSAL,correlated-null,False,False,-4.026620424967751,56,29,30,18675323
+3,2,Live LLM,3,REVERSAL|neg_delta|ret|24,REVERSAL,null,False,False,-4.057543328471076,20,29,30,18675323
+3,2,Live LLM,4,VALUE|rank_level|cfp|6,VALUE,null,False,False,-4.174216841118836,24,29,30,18675323
+3,2,Live LLM,5,VALUE|rank_level|btm|6,VALUE,regime,False,False,-4.035996736506866,24,29,30,18675323
+3,2,Genetic programming,0,QUALITY|z_level|roe|6,QUALITY,robust,True,True,5.975818794035471,28,29,30,18675323
+3,2,Genetic programming,1,VALUE|rank_level|btm|3,VALUE,null,False,False,-4.548752704813097,18,29,30,18675323
+3,2,Genetic programming,2,MOM|rank_delta|ret|6,MOM,null,False,False,-4.360443390820049,35,29,30,18675323
+3,2,Genetic programming,3,VALUE|z_level|btm|3,VALUE,null,False,False,-1.8587082965568769,31,29,30,18675323
+3,2,Genetic programming,4,QUALITY|rank_mean|roe|12,QUALITY,regime,False,False,-6.384685269195808,18,29,30,18675323
+3,2,Genetic programming,5,QUALITY|rank_mean|gpa|24,QUALITY,robust,True,True,6.966387447744116,33,29,30,18675323
+3,2,Random,0,QUALITY|z_level|roe|24,QUALITY,robust,True,True,5.975818794035471,28,29,30,18675323
+3,2,Random,1,VALUE|z_level|cfp|6,VALUE,null,False,False,-4.382722204661938,18,29,30,18675323
+3,2,Random,2,MOM|rank_mean|ret|12,MOM,null,False,False,-4.360443390820049,35,29,30,18675323
+3,2,Random,3,MOM|rank_mean|ret|3,MOM,null,False,False,-4.389290319306067,21,29,30,18675323
+3,2,Random,4,REVERSAL|neg_delta|ret|6,REVERSAL,correlated-null,False,False,-3.105931720775052,31,29,30,18675323
+3,2,Random,5,VALUE|rank_delta|btm|3,VALUE,regime,False,False,-4.453718603563344,27,29,30,18675323
+3,3,Live LLM,0,QUALITY|rank_level|gpa|24,QUALITY,null,False,False,-4.8207205778653535,16,31,32,18675324
+3,3,Live LLM,1,QUALITY|z_level|roe|3,QUALITY,correlated-null,False,False,-1.881427333883695,52,31,32,18675324
+3,3,Live LLM,2,REVERSAL|z_negmean|ret|6,REVERSAL,correlated-null,False,False,-3.6533176010825827,19,31,32,18675324
+3,3,Live LLM,3,VALUE|rank_level|cfp|24,VALUE,null,False,False,-4.054777948272062,28,31,32,18675324
+3,3,Live LLM,4,QUALITY|rank_level|gpa|3,QUALITY,robust,True,True,6.5982211008213145,48,31,32,18675324
+3,3,Live LLM,5,REVERSAL|neg_delta|ret|6,REVERSAL,robust,True,True,7.0077257297068005,29,31,32,18675324
+3,3,Genetic programming,0,REVERSAL|z_negmean|ret|3,REVERSAL,null,False,False,-4.014745852373744,18,31,32,18675324
+3,3,Genetic programming,1,QUALITY|rank_mean|gpa|3,QUALITY,correlated-null,False,False,-4.001207099401286,30,31,32,18675324
+3,3,Genetic programming,2,LOWVOL|neg_level|vol|3,LOWVOL,null,False,False,-4.3254407385633895,34,31,32,18675324
+3,3,Genetic programming,3,VALUE|z_level|btm|6,VALUE,null,False,False,-4.99653238036919,18,31,32,18675324
+3,3,Genetic programming,4,QUALITY|z_level|gpa|24,QUALITY,robust,True,True,6.5982211008213145,48,31,32,18675324
+3,3,Genetic programming,5,REVERSAL|neg_delta|ret|12,REVERSAL,robust,True,True,7.0077257297068005,29,31,32,18675324
+3,3,Random,0,VALUE|rank_level|btm|3,VALUE,null,False,False,-4.587720823143818,36,31,32,18675324
+3,3,Random,1,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,null,False,False,-3.839915860187006,19,31,32,18675324
+3,3,Random,2,QUALITY|rank_level|roe|3,QUALITY,robust,True,True,6.409812368807103,38,31,32,18675324
+3,3,Random,3,MOM|z_mean|ret|3,MOM,null,False,False,-4.620842932063469,21,31,32,18675324
+3,3,Random,4,QUALITY|rank_mean|gpa|12,QUALITY,robust,True,True,6.5982211008213145,48,31,32,18675324
+3,3,Random,5,MOM|rank_delta|ret|3,MOM,regime,False,False,-4.321830873524141,18,31,32,18675324
+4,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,null,False,False,-4.278346536443023,18,33,34,18675325
+4,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,null,False,False,-6.795979959600426,18,33,34,18675325
+4,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-5.0759599195613045,20,33,34,18675325
+4,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-4.553302665243459,18,33,34,18675325
+4,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,robust,True,True,5.926301994209927,28,33,34,18675325
+4,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,robust,True,True,6.846772898729449,45,33,34,18675325
+4,0,Genetic programming,0,REVERSAL|neg_delta|ret|12,REVERSAL,correlated-null,False,False,-4.233574188916426,19,33,34,18675325
+4,0,Genetic programming,1,VALUE|z_level|cfp|6,VALUE,null,False,False,-4.465334766877407,24,33,34,18675325
+4,0,Genetic programming,2,LOWVOL|neg_mean|vol|12,LOWVOL,null,False,False,-2.704218215795086,36,33,34,18675325
+4,0,Genetic programming,3,QUALITY|rank_mean|roe|12,QUALITY,null,False,False,-5.1425330487134735,18,33,34,18675325
+4,0,Genetic programming,4,VALUE|rank_level|btm|12,VALUE,regime,False,False,-4.103199752934771,38,33,34,18675325
+4,0,Genetic programming,5,REVERSAL|z_negmean|ret|6,REVERSAL,regime,False,False,-4.850884807186812,18,33,34,18675325
+4,0,Random,0,VALUE|rank_level|cfp|3,VALUE,null,False,False,-4.025791236774877,26,33,34,18675325
+4,0,Random,1,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,null,False,False,-4.80446196454933,18,33,34,18675325
+4,0,Random,2,VALUE|rank_delta|cfp|6,VALUE,null,False,False,-4.329847944264187,32,33,34,18675325
+4,0,Random,3,VALUE|z_level|cfp|3,VALUE,null,False,False,-5.057154390270183,18,33,34,18675325
+4,0,Random,4,QUALITY|rank_mean|roe|24,QUALITY,regime,False,False,-4.034492024680508,18,33,34,18675325
+4,0,Random,5,LOWVOL|z_neglevel|vol|12,LOWVOL,correlated-null,False,False,-4.054035207567785,31,33,34,18675325
+4,1,Live LLM,0,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,robust,True,True,5.6142372965807485,30,35,36,18675326
+4,1,Live LLM,1,REVERSAL|neg_mean|ret|12,REVERSAL,robust,True,True,5.5867876943806,23,35,36,18675326
+4,1,Live LLM,2,REVERSAL|neg_delta|ret|12,REVERSAL,correlated-null,False,False,-4.125266127890555,20,35,36,18675326
+4,1,Live LLM,3,MOM|z_mean|ret|12,MOM,correlated-null,False,False,-4.302741274471142,35,35,36,18675326
+4,1,Live LLM,4,QUALITY|rank_level|roe|12,QUALITY,null,False,False,-4.490896820345548,32,35,36,18675326
+4,1,Live LLM,5,VALUE|rank_level|btm|12,VALUE,null,False,False,-4.088405123668808,30,35,36,18675326
+4,1,Genetic programming,0,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,robust,True,True,6.652946668426404,34,35,36,18675326
+4,1,Genetic programming,1,MOM|z_mean|ret|12,MOM,robust,True,True,6.685638141618825,29,35,36,18675326
+4,1,Genetic programming,2,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,regime,False,False,-4.140558146623517,28,35,36,18675326
+4,1,Genetic programming,3,MOM|rank_delta|ret|12,MOM,correlated-null,False,False,-4.099543742845656,20,35,36,18675326
+4,1,Genetic programming,4,MOM|rank_mean|ret|12,MOM,null,False,False,-4.691909188979475,18,35,36,18675326
+4,1,Genetic programming,5,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,regime,False,False,-4.340906203627607,30,35,36,18675326
+4,1,Random,0,MOM|rank_mean|ret|6,MOM,correlated-null,False,False,-4.430983115856508,20,35,36,18675326
+4,1,Random,1,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,robust,True,True,7.078732356514196,31,35,36,18675326
+4,1,Random,2,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-4.435818374622865,20,35,36,18675326
+4,1,Random,3,VALUE|rank_level|cfp|6,VALUE,correlated-null,False,False,-4.899582063291769,18,35,36,18675326
+4,1,Random,4,QUALITY|rank_level|roe|12,QUALITY,null,False,False,-4.490896820345548,32,35,36,18675326
+4,1,Random,5,LOWVOL|z_neglevel|vol|3,LOWVOL,null,False,False,-4.1302566256227475,29,35,36,18675326
+4,2,Live LLM,0,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,robust,True,True,6.204942058389987,30,37,38,18675327
+4,2,Live LLM,1,REVERSAL|neg_mean|ret|6,REVERSAL,robust,True,False,0.8949429877202806,13,37,38,18675327
+4,2,Live LLM,2,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,robust,True,True,6.4172408539920465,43,37,38,18675327
+4,2,Live LLM,3,REVERSAL|neg_delta|ret|6,REVERSAL,correlated-null,False,False,-1.520583414116097,11,37,38,18675327
+4,2,Live LLM,4,LIQUIDITY|neg_level|turnover|3,LIQUIDITY,robust,True,True,6.4668805068744355,52,37,38,18675327
+4,2,Live LLM,5,REVERSAL|neg_mean|ret|3,REVERSAL,robust,True,True,6.254700037558079,43,37,38,18675327
+4,2,Genetic programming,0,MOM|rank_mean|ret|24,MOM,robust,True,True,6.7865003465875855,31,37,38,18675327
+4,2,Genetic programming,1,REVERSAL|z_negmean|ret|3,REVERSAL,robust,True,True,6.460008443636694,38,37,38,18675327
+4,2,Genetic programming,2,LOWVOL|z_neglevel|vol|6,LOWVOL,null,False,False,-4.127617794637192,20,37,38,18675327
+4,2,Genetic programming,3,LIQUIDITY|neg_level|turnover|3,LIQUIDITY,robust,True,True,7.145599727067205,35,37,38,18675327
+4,2,Genetic programming,4,VALUE|rank_level|cfp|12,VALUE,regime,False,False,-4.599235428927413,18,37,38,18675327
+4,2,Genetic programming,5,LOWVOL|neg_level|vol|24,LOWVOL,correlated-null,False,False,-4.051262543744462,19,37,38,18675327
+4,2,Random,0,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,robust,True,True,7.543852855212179,31,37,38,18675327
+4,2,Random,1,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-5.724913718012207,18,37,38,18675327
+4,2,Random,2,VALUE|rank_delta|btm|12,VALUE,null,False,False,-4.122617314134106,26,37,38,18675327
+4,2,Random,3,QUALITY|z_level|gpa|24,QUALITY,null,False,False,-4.013496641317468,18,37,38,18675327
+4,2,Random,4,QUALITY|rank_mean|gpa|24,QUALITY,regime,False,False,-5.611468523218288,18,37,38,18675327
+4,2,Random,5,QUALITY|z_level|gpa|12,QUALITY,correlated-null,False,False,-4.5722364397835875,22,37,38,18675327
+4,3,Live LLM,0,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,robust,True,True,5.822304948928354,40,39,40,18675328
+4,3,Live LLM,1,REVERSAL|z_negmean|ret|6,REVERSAL,null,False,False,-3.020316553388801,29,39,40,18675328
+4,3,Live LLM,2,REVERSAL|neg_delta|ret|24,REVERSAL,null,False,False,-4.012993024859071,24,39,40,18675328
+4,3,Live LLM,3,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,robust,True,True,5.935703922314241,33,39,40,18675328
+4,3,Live LLM,4,REVERSAL|neg_delta|ret|3,REVERSAL,robust,True,True,6.128850506669736,22,39,40,18675328
+4,3,Live LLM,5,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,robust,True,False,5.406074739661587,44,39,40,18675328
+4,3,Genetic programming,0,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,robust,True,True,6.4684209505435,42,39,40,18675328
+4,3,Genetic programming,1,REVERSAL|neg_delta|ret|6,REVERSAL,null,False,False,-1.6269500732257192,31,39,40,18675328
+4,3,Genetic programming,2,REVERSAL|neg_delta|ret|3,REVERSAL,null,False,False,-4.184204992997225,21,39,40,18675328
+4,3,Genetic programming,3,REVERSAL|neg_delta|ret|24,REVERSAL,robust,True,True,6.609056561021938,39,39,40,18675328
+4,3,Genetic programming,4,REVERSAL|neg_mean|ret|12,REVERSAL,robust,True,True,6.405713344687731,25,39,40,18675328
+4,3,Genetic programming,5,LOWVOL|z_neglevel|vol|3,LOWVOL,correlated-null,False,False,-2.573343821298339,34,39,40,18675328
+4,3,Random,0,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,robust,True,True,7.03967231907418,43,39,40,18675328
+4,3,Random,1,VALUE|rank_delta|cfp|3,VALUE,null,False,False,-1.5634425634115987,37,39,40,18675328
+4,3,Random,2,REVERSAL|neg_delta|ret|24,REVERSAL,null,False,False,-3.058194057899773,21,39,40,18675328
+4,3,Random,3,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,robust,True,True,7.263715876485902,39,39,40,18675328
+4,3,Random,4,QUALITY|z_level|roe|24,QUALITY,correlated-null,False,False,-2.562275758063887,6,39,40,18675328
+4,3,Random,5,QUALITY|z_level|gpa|6,QUALITY,correlated-null,False,False,-1.3691671938104975,46,39,40,18675328
+5,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,regime,False,False,-4.13952635634181,20,41,42,18675329
+5,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,robust,True,True,4.402645377171045,21,41,42,18675329
+5,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,correlated-null,False,False,-4.130734167298208,45,41,42,18675329
+5,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,regime,False,False,-5.540705206743591,18,41,42,18675329
+5,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,correlated-null,False,False,-4.672010074260718,46,41,42,18675329
+5,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,null,False,False,-4.018028163855366,27,41,42,18675329
+5,0,Genetic programming,0,QUALITY|rank_mean|gpa|3,QUALITY,null,False,False,-4.286815956604581,20,41,42,18675329
+5,0,Genetic programming,1,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,robust,True,True,4.553571179730356,24,41,42,18675329
+5,0,Genetic programming,2,QUALITY|z_level|roe|6,QUALITY,correlated-null,False,False,-4.4906818041663605,22,41,42,18675329
+5,0,Genetic programming,3,LOWVOL|neg_level|vol|24,LOWVOL,regime,False,False,-4.3434886245653574,20,41,42,18675329
+5,0,Genetic programming,4,QUALITY|rank_level|gpa|12,QUALITY,correlated-null,False,False,-4.292572620790196,40,41,42,18675329
+5,0,Genetic programming,5,LOWVOL|z_neglevel|vol|12,LOWVOL,correlated-null,False,False,-4.409434399789478,27,41,42,18675329
+5,0,Random,0,QUALITY|z_level|gpa|6,QUALITY,null,False,False,-4.538772997102047,18,41,42,18675329
+5,0,Random,1,QUALITY|z_level|gpa|3,QUALITY,robust,True,True,4.442791500105755,23,41,42,18675329
+5,0,Random,2,VALUE|z_level|btm|3,VALUE,correlated-null,False,False,-4.038852419307002,20,41,42,18675329
+5,0,Random,3,VALUE|z_level|cfp|6,VALUE,correlated-null,False,False,-1.9556023642613638,59,41,42,18675329
+5,0,Random,4,REVERSAL|neg_mean|ret|6,REVERSAL,correlated-null,False,False,-4.292572620790196,40,41,42,18675329
+5,0,Random,5,QUALITY|rank_mean|gpa|3,QUALITY,null,False,False,-6.827651205119859,18,41,42,18675329
+5,1,Live LLM,0,VALUE|rank_level|btm|6,VALUE,null,False,False,-4.940113870097655,18,43,44,18675330
+5,1,Live LLM,1,VALUE|rank_level|cfp|3,VALUE,null,False,False,-4.497254496249872,19,43,44,18675330
+5,1,Live LLM,2,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,correlated-null,False,False,-4.9928673151744905,18,43,44,18675330
+5,1,Live LLM,3,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,correlated-null,False,False,-4.031901525508553,31,43,44,18675330
+5,1,Live LLM,4,QUALITY|rank_level|roe|6,QUALITY,null,False,False,-4.243827785105551,18,43,44,18675330
+5,1,Live LLM,5,MOM|rank_mean|ret|6,MOM,correlated-null,False,False,-5.158250723691648,24,43,44,18675330
+5,1,Genetic programming,0,MOM|rank_delta|ret|24,MOM,correlated-null,False,False,-1.9112937340528924,60,43,44,18675330
+5,1,Genetic programming,1,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,null,False,False,-4.241595890442541,18,43,44,18675330
+5,1,Genetic programming,2,QUALITY|rank_mean|roe|3,QUALITY,correlated-null,False,False,-4.501917310168476,18,43,44,18675330
+5,1,Genetic programming,3,VALUE|rank_delta|btm|3,VALUE,correlated-null,False,False,-4.560395177062242,18,43,44,18675330
+5,1,Genetic programming,4,VALUE|rank_level|btm|12,VALUE,null,False,False,-4.199311962573004,30,43,44,18675330
+5,1,Genetic programming,5,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,null,False,False,-4.650552824898158,21,43,44,18675330
+5,1,Random,0,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,null,False,False,-6.715710230209166,18,43,44,18675330
+5,1,Random,1,REVERSAL|neg_delta|ret|3,REVERSAL,null,False,False,-4.476041432764877,38,43,44,18675330
+5,1,Random,2,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,correlated-null,False,False,-4.9928673151744905,18,43,44,18675330
+5,1,Random,3,LIQUIDITY|neg_level|turnover|3,LIQUIDITY,correlated-null,False,False,-4.031901525508553,31,43,44,18675330
+5,1,Random,4,REVERSAL|neg_delta|ret|12,REVERSAL,null,False,False,-4.576436145008291,24,43,44,18675330
+5,1,Random,5,MOM|z_mean|ret|24,MOM,correlated-null,False,False,-4.043382526594037,22,43,44,18675330
+5,2,Live LLM,0,VALUE|rank_level|btm|3,VALUE,null,False,False,-4.14976197961709,19,45,46,18675331
+5,2,Live LLM,1,VALUE|rank_level|btm|12,VALUE,null,False,False,-4.860403261229484,18,45,46,18675331
+5,2,Live LLM,2,VALUE|rank_level|cfp|6,VALUE,correlated-null,False,False,-4.757340944308396,41,45,46,18675331
+5,2,Live LLM,3,VALUE|rank_level|cfp|12,VALUE,null,False,False,-4.069298336107051,25,45,46,18675331
+5,2,Live LLM,4,QUALITY|rank_level|gpa|3,QUALITY,robust,True,True,7.1249261689059145,38,45,46,18675331
+5,2,Live LLM,5,QUALITY|rank_level|gpa|6,QUALITY,null,False,False,-4.162532509874347,18,45,46,18675331
+5,2,Genetic programming,0,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,null,False,False,-4.188158643924844,21,45,46,18675331
+5,2,Genetic programming,1,LOWVOL|neg_mean|vol|3,LOWVOL,null,False,False,-6.109612645492486,18,45,46,18675331
+5,2,Genetic programming,2,MOM|z_mean|ret|3,MOM,robust,True,True,7.086388722156513,25,45,46,18675331
+5,2,Genetic programming,3,REVERSAL|neg_delta|ret|12,REVERSAL,null,False,False,-4.215734254396301,28,45,46,18675331
+5,2,Genetic programming,4,REVERSAL|z_negmean|ret|3,REVERSAL,robust,True,True,7.17864219491652,45,45,46,18675331
+5,2,Genetic programming,5,VALUE|rank_delta|btm|24,VALUE,null,False,False,-4.469804456891287,20,45,46,18675331
+5,2,Random,0,LOWVOL|neg_level|vol|12,LOWVOL,correlated-null,False,False,-4.15298156817466,27,45,46,18675331
+5,2,Random,1,LOWVOL|neg_mean|vol|24,LOWVOL,null,False,False,-5.31859484404749,18,45,46,18675331
+5,2,Random,2,VALUE|rank_delta|cfp|12,VALUE,correlated-null,False,False,-4.757340944308396,41,45,46,18675331
+5,2,Random,3,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,null,False,False,-5.137702193217357,19,45,46,18675331
+5,2,Random,4,QUALITY|rank_level|gpa|6,QUALITY,robust,True,True,7.1249261689059145,38,45,46,18675331
+5,2,Random,5,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,null,False,False,-5.511105457475108,18,45,46,18675331
+5,3,Live LLM,0,QUALITY|rank_level|gpa|24,QUALITY,null,False,False,-4.153334543766253,31,47,48,18675332
+5,3,Live LLM,1,VALUE|rank_level|cfp|24,VALUE,regime,False,False,-4.283409391272679,24,47,48,18675332
+5,3,Live LLM,2,QUALITY|rank_level|roe|3,QUALITY,correlated-null,False,False,-4.3247120622741875,36,47,48,18675332
+5,3,Live LLM,3,REVERSAL|neg_mean|ret|6,REVERSAL,regime,False,False,-6.321181929995734,18,47,48,18675332
+5,3,Live LLM,4,VALUE|z_level|btm|6,VALUE,null,False,False,-4.312008357474215,20,47,48,18675332
+5,3,Live LLM,5,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,null,False,False,-4.533010976980639,18,47,48,18675332
+5,3,Genetic programming,0,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-8.265595883780689,18,47,48,18675332
+5,3,Genetic programming,1,MOM|rank_mean|ret|12,MOM,robust,True,True,6.807045597706568,40,47,48,18675332
+5,3,Genetic programming,2,LOWVOL|z_neglevel|vol|6,LOWVOL,robust,True,True,7.453544749950085,42,47,48,18675332
+5,3,Genetic programming,3,QUALITY|rank_mean|roe|24,QUALITY,regime,False,False,-4.9973976733217285,18,47,48,18675332
+5,3,Genetic programming,4,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,null,False,False,-4.034231331493682,21,47,48,18675332
+5,3,Genetic programming,5,REVERSAL|z_negmean|ret|24,REVERSAL,null,False,False,-4.388639085376043,18,47,48,18675332
+5,3,Random,0,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,null,False,False,-4.3298198965621335,18,47,48,18675332
+5,3,Random,1,MOM|rank_delta|ret|3,MOM,robust,True,True,6.973734582446077,38,47,48,18675332
+5,3,Random,2,LOWVOL|neg_level|vol|3,LOWVOL,robust,True,True,7.453544749950085,42,47,48,18675332
+5,3,Random,3,VALUE|rank_level|cfp|6,VALUE,regime,False,False,-4.810020134201863,18,47,48,18675332
+5,3,Random,4,REVERSAL|neg_delta|ret|6,REVERSAL,null,False,False,-4.131518925590223,20,47,48,18675332
+5,3,Random,5,QUALITY|z_level|roe|12,QUALITY,null,False,False,-4.517722623392397,20,47,48,18675332
+6,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,null,False,False,-4.6509581202847015,30,49,50,18675333
+6,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,null,False,False,-4.252460077799792,18,49,50,18675333
+6,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-4.270373725189864,19,49,50,18675333
+6,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,correlated-null,False,False,-4.439551252988589,23,49,50,18675333
+6,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,regime,False,False,-4.250357638942875,21,49,50,18675333
+6,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,null,False,False,-4.0513911204527595,26,49,50,18675333
+6,0,Genetic programming,0,VALUE|z_level|cfp|24,VALUE,null,False,False,-4.258026085877601,18,49,50,18675333
+6,0,Genetic programming,1,REVERSAL|neg_delta|ret|3,REVERSAL,null,False,False,-4.181902567745336,18,49,50,18675333
+6,0,Genetic programming,2,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,null,False,False,-4.329158232644107,27,49,50,18675333
+6,0,Genetic programming,3,MOM|z_mean|ret|12,MOM,robust,True,True,5.494443061964492,37,49,50,18675333
+6,0,Genetic programming,4,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,regime,False,False,-6.506204966738924,18,49,50,18675333
+6,0,Genetic programming,5,VALUE|rank_level|cfp|6,VALUE,regime,False,False,-5.334135587947306,18,49,50,18675333
+6,0,Random,0,VALUE|rank_delta|cfp|3,VALUE,null,False,False,-4.085117474042528,18,49,50,18675333
+6,0,Random,1,MOM|rank_delta|ret|6,MOM,null,False,False,-5.92008713366632,18,49,50,18675333
+6,0,Random,2,REVERSAL|neg_delta|ret|12,REVERSAL,null,False,False,-4.287470546136064,23,49,50,18675333
+6,0,Random,3,LOWVOL|neg_mean|vol|3,LOWVOL,correlated-null,False,False,-4.0290806358470315,18,49,50,18675333
+6,0,Random,4,QUALITY|z_level|gpa|12,QUALITY,regime,False,False,-5.154119787053882,18,49,50,18675333
+6,0,Random,5,QUALITY|z_level|gpa|24,QUALITY,null,False,False,-4.132924348817421,22,49,50,18675333
+6,1,Live LLM,0,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,null,False,False,-4.370656210025246,18,51,52,18675334
+6,1,Live LLM,1,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-4.711707619900942,18,51,52,18675334
+6,1,Live LLM,2,VALUE|rank_level|btm|6,VALUE,correlated-null,False,False,-4.1064125535066385,32,51,52,18675334
+6,1,Live LLM,3,QUALITY|rank_level|roe|6,QUALITY,regime,False,False,-4.476288994672781,22,51,52,18675334
+6,1,Live LLM,4,LOWVOL|neg_level|vol|6,LOWVOL,correlated-null,False,False,-4.134264870235155,28,51,52,18675334
+6,1,Live LLM,5,REVERSAL|neg_mean|ret|12,REVERSAL,correlated-null,False,False,-4.494812191213609,24,51,52,18675334
+6,1,Genetic programming,0,LOWVOL|neg_level|vol|12,LOWVOL,null,False,False,-4.933823480344097,18,51,52,18675334
+6,1,Genetic programming,1,VALUE|rank_level|btm|3,VALUE,correlated-null,False,False,-4.151720061851574,33,51,52,18675334
+6,1,Genetic programming,2,REVERSAL|z_negmean|ret|3,REVERSAL,null,False,False,-4.94260515863942,19,51,52,18675334
+6,1,Genetic programming,3,LOWVOL|neg_mean|vol|3,LOWVOL,regime,False,False,-4.8412505894587685,34,51,52,18675334
+6,1,Genetic programming,4,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,correlated-null,False,False,-3.119930901335319,43,51,52,18675334
+6,1,Genetic programming,5,VALUE|rank_delta|btm|12,VALUE,robust,True,True,6.978428413039574,34,51,52,18675334
+6,1,Random,0,MOM|rank_mean|ret|24,MOM,null,False,False,-6.024003259188952,18,51,52,18675334
+6,1,Random,1,QUALITY|z_level|roe|24,QUALITY,null,False,False,-4.8510612378233855,18,51,52,18675334
+6,1,Random,2,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-4.226959420791344,23,51,52,18675334
+6,1,Random,3,MOM|z_mean|ret|24,MOM,robust,True,True,7.405829966494608,52,51,52,18675334
+6,1,Random,4,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,correlated-null,False,False,-4.134264870235155,28,51,52,18675334
+6,1,Random,5,QUALITY|rank_mean|roe|12,QUALITY,correlated-null,False,False,-4.028075494383929,31,51,52,18675334
+6,2,Live LLM,0,VALUE|rank_level|btm|3,VALUE,regime,False,False,-4.020813009016124,42,53,54,18675335
+6,2,Live LLM,1,VALUE|rank_level|cfp|6,VALUE,correlated-null,False,False,-5.295609386149344,18,53,54,18675335
+6,2,Live LLM,2,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,correlated-null,False,False,-4.265079635980509,23,53,54,18675335
+6,2,Live LLM,3,LOWVOL|z_neglevel|vol|6,LOWVOL,null,False,False,-4.419539275563492,18,53,54,18675335
+6,2,Live LLM,4,QUALITY|rank_level|gpa|6,QUALITY,regime,False,False,-5.367986098430539,18,53,54,18675335
+6,2,Live LLM,5,REVERSAL|neg_delta|ret|6,REVERSAL,null,False,False,-5.073569050674252,42,53,54,18675335
+6,2,Genetic programming,0,QUALITY|z_level|gpa|6,QUALITY,null,False,False,-4.055108768041585,26,53,54,18675335
+6,2,Genetic programming,1,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,null,False,False,-4.075462070033373,31,53,54,18675335
+6,2,Genetic programming,2,QUALITY|z_level|roe|6,QUALITY,correlated-null,False,False,-4.692983175159727,18,53,54,18675335
+6,2,Genetic programming,3,MOM|rank_delta|ret|24,MOM,null,False,False,-4.672576184399924,24,53,54,18675335
+6,2,Genetic programming,4,VALUE|rank_delta|btm|24,VALUE,robust,True,True,6.691806080768372,34,53,54,18675335
+6,2,Genetic programming,5,MOM|rank_mean|ret|3,MOM,correlated-null,False,False,-4.3963501670418506,51,53,54,18675335
+6,2,Random,0,REVERSAL|z_negmean|ret|12,REVERSAL,null,False,False,-4.458625058617121,28,53,54,18675335
+6,2,Random,1,LOWVOL|z_neglevel|vol|6,LOWVOL,null,False,False,-5.054313010235818,22,53,54,18675335
+6,2,Random,2,VALUE|rank_delta|btm|24,VALUE,robust,True,True,7.310880730632314,49,53,54,18675335
+6,2,Random,3,VALUE|z_level|btm|24,VALUE,correlated-null,False,False,-4.095530496183208,58,53,54,18675335
+6,2,Random,4,QUALITY|z_level|roe|3,QUALITY,regime,False,False,-4.446588017286398,18,53,54,18675335
+6,2,Random,5,LOWVOL|neg_level|vol|6,LOWVOL,null,False,False,-5.596009496677737,17,53,54,18675335
+6,3,Live LLM,0,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,null,False,False,-5.291679912552357,30,55,56,18675336
+6,3,Live LLM,1,REVERSAL|neg_delta|ret|24,REVERSAL,correlated-null,False,False,-2.341208967390816,49,55,56,18675336
+6,3,Live LLM,2,MOM|rank_mean|ret|12,MOM,null,False,False,-4.379192245022893,29,55,56,18675336
+6,3,Live LLM,3,VALUE|rank_level|cfp|24,VALUE,robust,True,True,8.321978669838563,41,55,56,18675336
+6,3,Live LLM,4,QUALITY|rank_level|gpa|12,QUALITY,correlated-null,False,False,-4.527464641809001,19,55,56,18675336
+6,3,Live LLM,5,REVERSAL|neg_mean|ret|3,REVERSAL,null,False,False,-3.3944457607317116,24,55,56,18675336
+6,3,Genetic programming,0,VALUE|rank_level|btm|12,VALUE,correlated-null,False,False,-4.591246995559253,46,55,56,18675336
+6,3,Genetic programming,1,REVERSAL|z_negmean|ret|24,REVERSAL,correlated-null,False,False,-0.8665390332469194,34,55,56,18675336
+6,3,Genetic programming,2,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,null,False,False,-3.7978863088264605,18,55,56,18675336
+6,3,Genetic programming,3,VALUE|rank_level|cfp|24,VALUE,robust,True,True,7.053267690808086,34,55,56,18675336
+6,3,Genetic programming,4,VALUE|z_level|cfp|6,VALUE,robust,True,True,7.073753986523753,30,55,56,18675336
+6,3,Genetic programming,5,VALUE|rank_level|cfp|3,VALUE,regime,False,False,-2.742694880922922,30,55,56,18675336
+6,3,Random,0,QUALITY|rank_mean|roe|6,QUALITY,null,False,False,-3.8197752886131067,10,55,56,18675336
+6,3,Random,1,VALUE|rank_delta|btm|12,VALUE,robust,True,True,6.913619826238976,28,55,56,18675336
+6,3,Random,2,VALUE|rank_delta|cfp|24,VALUE,correlated-null,False,False,0.15132403980707054,43,55,56,18675336
+6,3,Random,3,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,null,False,False,-2.493081794790276,10,55,56,18675336
+6,3,Random,4,QUALITY|rank_level|roe|3,QUALITY,correlated-null,False,False,-3.483169528582696,52,55,56,18675336
+6,3,Random,5,VALUE|z_level|btm|6,VALUE,regime,False,False,-4.054839972235349,49,55,56,18675336
+7,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,null,False,False,-3.754435886314664,13,57,58,18675337
+7,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,null,False,False,-4.260287344974669,20,57,58,18675337
+7,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-4.878127939527193,27,57,58,18675337
+7,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,correlated-null,False,False,-4.299176096045174,58,57,58,18675337
+7,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,correlated-null,False,False,-4.0944813524468,30,57,58,18675337
+7,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,robust,True,True,6.266517364629766,42,57,58,18675337
+7,0,Genetic programming,0,REVERSAL|z_negmean|ret|12,REVERSAL,null,False,False,-4.758527187889587,18,57,58,18675337
+7,0,Genetic programming,1,QUALITY|rank_mean|roe|24,QUALITY,null,False,False,-4.183657764572393,27,57,58,18675337
+7,0,Genetic programming,2,REVERSAL|neg_delta|ret|24,REVERSAL,null,False,False,-4.0580508378001685,28,57,58,18675337
+7,0,Genetic programming,3,QUALITY|z_level|roe|12,QUALITY,null,False,False,-4.2290780461564985,30,57,58,18675337
+7,0,Genetic programming,4,QUALITY|rank_level|roe|3,QUALITY,correlated-null,False,False,-4.102420451691769,18,57,58,18675337
+7,0,Genetic programming,5,MOM|rank_mean|ret|12,MOM,regime,False,False,-4.29346548361524,23,57,58,18675337
+7,0,Random,0,LOWVOL|z_neglevel|vol|12,LOWVOL,correlated-null,False,False,-4.072876874563255,28,57,58,18675337
+7,0,Random,1,VALUE|rank_delta|btm|3,VALUE,null,False,False,-4.809802807629406,24,57,58,18675337
+7,0,Random,2,REVERSAL|z_negmean|ret|12,REVERSAL,null,False,False,-4.768908370471892,23,57,58,18675337
+7,0,Random,3,REVERSAL|neg_delta|ret|12,REVERSAL,null,False,False,-1.8145043386110296,29,57,58,18675337
+7,0,Random,4,QUALITY|z_level|roe|6,QUALITY,correlated-null,False,False,-4.06636434247225,35,57,58,18675337
+7,0,Random,5,VALUE|rank_level|btm|24,VALUE,regime,False,False,-4.586100192060324,19,57,58,18675337
+7,1,Live LLM,0,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,robust,True,True,6.323491109909203,24,59,60,18675338
+7,1,Live LLM,1,MOM|rank_mean|ret|6,MOM,null,False,False,-4.011162378198647,44,59,60,18675338
+7,1,Live LLM,2,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-5.876437476135513,18,59,60,18675338
+7,1,Live LLM,3,VALUE|rank_level|btm|6,VALUE,null,False,False,-6.816230541073301,18,59,60,18675338
+7,1,Live LLM,4,LOWVOL|neg_level|vol|6,LOWVOL,robust,True,True,6.58140708833966,30,59,60,18675338
+7,1,Live LLM,5,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,null,False,False,-4.954883126539418,18,59,60,18675338
+7,1,Genetic programming,0,REVERSAL|z_negmean|ret|24,REVERSAL,correlated-null,False,False,-4.488156435432844,40,59,60,18675338
+7,1,Genetic programming,1,VALUE|rank_level|btm|3,VALUE,null,False,False,-4.093471143822734,39,59,60,18675338
+7,1,Genetic programming,2,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-6.574400566491062,18,59,60,18675338
+7,1,Genetic programming,3,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,correlated-null,False,False,-5.872424292970178,18,59,60,18675338
+7,1,Genetic programming,4,LOWVOL|neg_mean|vol|12,LOWVOL,robust,True,True,7.461266832565328,36,59,60,18675338
+7,1,Genetic programming,5,LOWVOL|neg_level|vol|24,LOWVOL,correlated-null,False,False,-4.062997798350005,26,59,60,18675338
+7,1,Random,0,QUALITY|z_level|gpa|6,QUALITY,correlated-null,False,False,-4.488156435432844,40,59,60,18675338
+7,1,Random,1,VALUE|rank_level|btm|6,VALUE,null,False,False,-4.095474947806906,30,59,60,18675338
+7,1,Random,2,VALUE|z_level|cfp|3,VALUE,null,False,False,-4.553902909369533,26,59,60,18675338
+7,1,Random,3,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-4.417716486142039,20,59,60,18675338
+7,1,Random,4,VALUE|rank_delta|cfp|12,VALUE,correlated-null,False,False,-4.166372977158742,24,59,60,18675338
+7,1,Random,5,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,null,False,False,-4.5669712340311825,19,59,60,18675338
+7,2,Live LLM,0,LIQUIDITY|neg_level|turnover|3,LIQUIDITY,correlated-null,False,False,-4.1052904720867,28,61,62,18675339
+7,2,Live LLM,1,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,null,False,False,-4.852083922552827,23,61,62,18675339
+7,2,Live LLM,2,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,null,False,False,-5.00687095079583,22,61,62,18675339
+7,2,Live LLM,3,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,robust,True,True,6.525472244157963,31,61,62,18675339
+7,2,Live LLM,4,LOWVOL|neg_level|vol|3,LOWVOL,regime,False,False,-4.190261074488224,43,61,62,18675339
+7,2,Live LLM,5,LOWVOL|neg_level|vol|12,LOWVOL,correlated-null,False,False,-4.168582916791408,36,61,62,18675339
+7,2,Genetic programming,0,VALUE|rank_delta|btm|12,VALUE,null,False,False,-4.073805277876455,19,61,62,18675339
+7,2,Genetic programming,1,VALUE|rank_level|btm|6,VALUE,null,False,False,-4.0313128893993575,21,61,62,18675339
+7,2,Genetic programming,2,VALUE|rank_level|btm|12,VALUE,null,False,False,-5.403817582789292,18,61,62,18675339
+7,2,Genetic programming,3,QUALITY|rank_mean|roe|12,QUALITY,correlated-null,False,False,-4.301274712437971,30,61,62,18675339
+7,2,Genetic programming,4,VALUE|z_level|btm|24,VALUE,null,False,False,-6.820403083574273,18,61,62,18675339
+7,2,Genetic programming,5,LOWVOL|z_neglevel|vol|6,LOWVOL,correlated-null,False,False,-4.028999816795427,25,61,62,18675339
+7,2,Random,0,QUALITY|rank_mean|roe|12,QUALITY,null,False,False,-5.55063656130503,18,61,62,18675339
+7,2,Random,1,MOM|rank_delta|ret|3,MOM,null,False,False,-4.46847712979369,22,61,62,18675339
+7,2,Random,2,MOM|z_mean|ret|3,MOM,null,False,False,-4.3832066836180665,20,61,62,18675339
+7,2,Random,3,LOWVOL|neg_mean|vol|6,LOWVOL,robust,True,True,7.836978360079993,37,61,62,18675339
+7,2,Random,4,REVERSAL|z_negmean|ret|6,REVERSAL,null,False,False,-6.125060214499538,18,61,62,18675339
+7,2,Random,5,VALUE|z_level|btm|3,VALUE,null,False,False,-4.444036948151728,18,61,62,18675339
+7,3,Live LLM,0,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,robust,True,True,6.396441957051574,40,63,64,18675340
+7,3,Live LLM,1,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,robust,True,True,6.548431677915257,44,63,64,18675340
+7,3,Live LLM,2,LOWVOL|z_neglevel|vol|12,LOWVOL,robust,True,True,6.70160662862655,36,63,64,18675340
+7,3,Live LLM,3,LOWVOL|z_neglevel|vol|6,LOWVOL,robust,True,False,3.511156731792293,22,63,64,18675340
+7,3,Live LLM,4,REVERSAL|neg_delta|ret|6,REVERSAL,correlated-null,False,False,-5.319852420605595,18,63,64,18675340
+7,3,Genetic programming,0,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,robust,True,True,7.753563642051946,52,63,64,18675340
+7,3,Genetic programming,1,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,robust,True,True,7.823577842702169,46,63,64,18675340
+7,3,Genetic programming,2,REVERSAL|neg_mean|ret|12,REVERSAL,correlated-null,False,False,-4.744323333057464,26,63,64,18675340
+7,3,Genetic programming,3,QUALITY|rank_level|roe|12,QUALITY,correlated-null,False,False,-2.4935753791027864,18,63,64,18675340
+7,3,Genetic programming,4,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-4.163159141925843,37,63,64,18675340
+7,3,Genetic programming,5,QUALITY|z_level|roe|6,QUALITY,null,False,False,-7.70985056247058,13,63,64,18675340
+7,3,Random,0,REVERSAL|neg_mean|ret|3,REVERSAL,correlated-null,False,False,-4.0776409648326455,42,63,64,18675340
+7,3,Random,1,LOWVOL|z_neglevel|vol|6,LOWVOL,robust,True,True,7.838607543541831,41,63,64,18675340
+7,3,Random,2,LOWVOL|neg_level|vol|12,LOWVOL,robust,True,True,7.834629065589902,37,63,64,18675340
+7,3,Random,3,REVERSAL|neg_mean|ret|24,REVERSAL,correlated-null,False,False,-4.152105607294587,18,63,64,18675340
+7,3,Random,4,QUALITY|z_level|gpa|3,QUALITY,correlated-null,False,False,-4.629000244842326,18,63,64,18675340
+7,3,Random,5,VALUE|z_level|btm|12,VALUE,null,False,False,-5.385497744693784,18,63,64,18675340
+8,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,correlated-null,False,False,-4.707408313026375,25,65,66,18675341
+8,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,null,False,False,-4.333200688574287,25,65,66,18675341
+8,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-4.384124748024547,19,65,66,18675341
+8,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,correlated-null,False,False,-4.6952696808353815,22,65,66,18675341
+8,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,null,False,False,-4.204962793519297,32,65,66,18675341
+8,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,correlated-null,False,False,-4.525230816203333,18,65,66,18675341
+8,0,Genetic programming,0,REVERSAL|neg_mean|ret|3,REVERSAL,null,False,False,-4.4239807828465825,32,65,66,18675341
+8,0,Genetic programming,1,LIQUIDITY|neg_level|turnover|3,LIQUIDITY,regime,False,False,-4.035698486082567,20,65,66,18675341
+8,0,Genetic programming,2,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,correlated-null,False,False,-4.186271334467944,29,65,66,18675341
+8,0,Genetic programming,3,VALUE|rank_level|cfp|3,VALUE,correlated-null,False,False,-5.1194174811892115,18,65,66,18675341
+8,0,Genetic programming,4,VALUE|rank_delta|btm|6,VALUE,null,False,False,-4.162147835482813,32,65,66,18675341
+8,0,Genetic programming,5,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,correlated-null,False,False,-1.616075283461552,28,65,66,18675341
+8,0,Random,0,VALUE|z_level|cfp|12,VALUE,null,False,False,-4.631113220155218,31,65,66,18675341
+8,0,Random,1,VALUE|z_level|cfp|24,VALUE,null,False,False,-4.406904964623884,18,65,66,18675341
+8,0,Random,2,VALUE|rank_level|cfp|12,VALUE,null,False,False,-4.017897770870382,20,65,66,18675341
+8,0,Random,3,QUALITY|rank_level|roe|12,QUALITY,correlated-null,False,False,-7.160487806666774,18,65,66,18675341
+8,0,Random,4,QUALITY|rank_mean|gpa|6,QUALITY,null,False,False,-4.1054792776998426,36,65,66,18675341
+8,0,Random,5,LOWVOL|neg_mean|vol|3,LOWVOL,null,False,False,-4.511010310022043,21,65,66,18675341
+8,1,Live LLM,0,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-5.7593729088070535,18,67,68,18675342
+8,1,Live LLM,1,REVERSAL|neg_mean|ret|12,REVERSAL,null,False,False,-4.565834365426694,22,67,68,18675342
+8,1,Live LLM,2,VALUE|rank_level|btm|6,VALUE,correlated-null,False,False,-4.010820676440584,28,67,68,18675342
+8,1,Live LLM,3,VALUE|rank_level|btm|12,VALUE,null,False,False,-4.510508107872732,22,67,68,18675342
+8,1,Live LLM,4,QUALITY|rank_level|roe|6,QUALITY,null,False,False,-4.671019758399308,26,67,68,18675342
+8,1,Live LLM,5,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,correlated-null,False,False,-4.412165660031174,32,67,68,18675342
+8,1,Genetic programming,0,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,regime,False,False,-4.390530596262379,18,67,68,18675342
+8,1,Genetic programming,1,QUALITY|rank_mean|roe|24,QUALITY,null,False,False,-4.005919801097868,24,67,68,18675342
+8,1,Genetic programming,2,LOWVOL|neg_mean|vol|24,LOWVOL,correlated-null,False,False,-4.010820676440584,28,67,68,18675342
+8,1,Genetic programming,3,QUALITY|rank_level|roe|12,QUALITY,null,False,False,-4.076577469484637,31,67,68,18675342
+8,1,Genetic programming,4,QUALITY|rank_level|roe|3,QUALITY,null,False,False,-4.185010843523469,23,67,68,18675342
+8,1,Genetic programming,5,LOWVOL|neg_level|vol|12,LOWVOL,null,False,False,-4.047300282074234,23,67,68,18675342
+8,1,Random,0,REVERSAL|neg_delta|ret|6,REVERSAL,null,False,False,-4.160503242749539,18,67,68,18675342
+8,1,Random,1,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-4.200621121727363,26,67,68,18675342
+8,1,Random,2,LOWVOL|z_neglevel|vol|24,LOWVOL,correlated-null,False,False,-4.010820676440584,28,67,68,18675342
+8,1,Random,3,LOWVOL|neg_mean|vol|6,LOWVOL,null,False,False,-4.016884780191274,20,67,68,18675342
+8,1,Random,4,VALUE|z_level|btm|3,VALUE,null,False,False,-4.08166465655551,27,67,68,18675342
+8,1,Random,5,LOWVOL|neg_level|vol|3,LOWVOL,null,False,False,-4.092014948912545,21,67,68,18675342
+8,2,Live LLM,0,VALUE|rank_level|cfp|6,VALUE,null,False,False,-4.345017075257514,23,69,70,18675343
+8,2,Live LLM,1,VALUE|rank_level|cfp|12,VALUE,null,False,False,-4.398494083770689,26,69,70,18675343
+8,2,Live LLM,2,LIQUIDITY|neg_level|turnover|3,LIQUIDITY,robust,True,True,7.59448100417134,31,69,70,18675343
+8,2,Live LLM,3,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,correlated-null,False,False,-4.768664327079817,26,69,70,18675343
+8,2,Live LLM,4,QUALITY|rank_level|gpa|6,QUALITY,null,False,False,-4.515107852014929,19,69,70,18675343
+8,2,Live LLM,5,REVERSAL|neg_delta|ret|12,REVERSAL,robust,True,True,7.844365457788562,25,69,70,18675343
+8,2,Genetic programming,0,REVERSAL|z_negmean|ret|12,REVERSAL,null,False,False,-5.085192064794799,18,69,70,18675343
+8,2,Genetic programming,1,LOWVOL|neg_level|vol|3,LOWVOL,null,False,False,-4.034061419768813,26,69,70,18675343
+8,2,Genetic programming,2,LOWVOL|neg_mean|vol|12,LOWVOL,correlated-null,False,False,-4.138782371772795,18,69,70,18675343
+8,2,Genetic programming,3,REVERSAL|z_negmean|ret|3,REVERSAL,null,False,False,-5.068370952297124,18,69,70,18675343
+8,2,Genetic programming,4,LOWVOL|z_neglevel|vol|24,LOWVOL,null,False,False,-4.945712619769452,18,69,70,18675343
+8,2,Genetic programming,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,robust,True,True,8.151881658217638,28,69,70,18675343
+8,2,Random,0,QUALITY|rank_level|gpa|6,QUALITY,null,False,False,-4.061117085613461,20,69,70,18675343
+8,2,Random,1,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,regime,False,False,-4.930112875484849,28,69,70,18675343
+8,2,Random,2,MOM|z_mean|ret|12,MOM,robust,True,True,7.714402459238214,33,69,70,18675343
+8,2,Random,3,VALUE|rank_level|btm|6,VALUE,null,False,False,-4.604708002022933,20,69,70,18675343
+8,2,Random,4,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,correlated-null,False,False,-4.189724744491601,35,69,70,18675343
+8,2,Random,5,VALUE|rank_delta|cfp|6,VALUE,robust,True,True,7.9460959170662795,25,69,70,18675343
+8,3,Live LLM,0,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,robust,True,True,7.2880195503621,36,71,72,18675344
+8,3,Live LLM,1,REVERSAL|neg_delta|ret|24,REVERSAL,null,False,False,-4.054145753990529,22,71,72,18675344
+8,3,Live LLM,2,VALUE|z_level|btm|24,VALUE,correlated-null,False,False,-4.253981515663951,18,71,72,18675344
+8,3,Live LLM,3,QUALITY|rank_level|roe|12,QUALITY,null,False,False,-4.401189600028644,22,71,72,18675344
+8,3,Live LLM,4,MOM|z_mean|ret|12,MOM,regime,False,False,-4.781605460118428,26,71,72,18675344
+8,3,Live LLM,5,REVERSAL|neg_delta|ret|6,REVERSAL,null,False,False,-4.270504019999643,18,71,72,18675344
+8,3,Genetic programming,0,MOM|rank_delta|ret|24,MOM,regime,False,False,-4.464516476205372,19,71,72,18675344
+8,3,Genetic programming,1,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,regime,False,False,-4.194234638384606,21,71,72,18675344
+8,3,Genetic programming,2,QUALITY|rank_mean|roe|12,QUALITY,correlated-null,False,False,-4.050162503077736,24,71,72,18675344
+8,3,Genetic programming,3,QUALITY|z_level|gpa|6,QUALITY,null,False,False,-4.703406489441802,23,71,72,18675344
+8,3,Genetic programming,4,QUALITY|z_level|roe|24,QUALITY,correlated-null,False,False,-4.9601246457159185,18,71,72,18675344
+8,3,Genetic programming,5,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,regime,False,False,-4.474880711276326,19,71,72,18675344
+8,3,Random,0,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,robust,True,True,7.2880195503621,36,71,72,18675344
+8,3,Random,1,REVERSAL|z_negmean|ret|12,REVERSAL,null,False,False,-4.179282088219975,32,71,72,18675344
+8,3,Random,2,QUALITY|z_level|roe|6,QUALITY,correlated-null,False,False,-4.00641015047662,26,71,72,18675344
+8,3,Random,3,QUALITY|rank_level|gpa|24,QUALITY,null,False,False,-4.703406489441802,23,71,72,18675344
+8,3,Random,4,VALUE|z_level|btm|12,VALUE,correlated-null,False,False,-6.110911368473094,18,71,72,18675344
+8,3,Random,5,QUALITY|z_level|roe|12,QUALITY,null,False,False,-5.858474032008592,18,71,72,18675344
+9,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,correlated-null,False,False,0.35267233709404144,60,73,74,18675345
+9,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,correlated-null,False,False,-4.731558913971599,34,73,74,18675345
+9,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-4.177340451627409,18,73,74,18675345
+9,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-4.370219026073411,18,73,74,18675345
+9,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,correlated-null,False,False,-4.2592164396137715,29,73,74,18675345
+9,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,regime,False,False,-4.8317243079420615,18,73,74,18675345
+9,0,Genetic programming,0,VALUE|rank_level|btm|3,VALUE,robust,True,True,3.508304476333362,14,73,74,18675345
+9,0,Genetic programming,1,VALUE|rank_level|cfp|12,VALUE,correlated-null,False,False,-4.828470175976912,29,73,74,18675345
+9,0,Genetic programming,2,QUALITY|z_level|gpa|12,QUALITY,null,False,False,-4.587720467821508,18,73,74,18675345
+9,0,Genetic programming,3,QUALITY|rank_mean|roe|3,QUALITY,null,False,False,-4.009618161215569,23,73,74,18675345
+9,0,Genetic programming,4,LOWVOL|neg_mean|vol|12,LOWVOL,correlated-null,False,False,-4.282419974950754,23,73,74,18675345
+9,0,Genetic programming,5,MOM|rank_mean|ret|6,MOM,regime,False,False,-4.61907055030929,35,73,74,18675345
+9,0,Random,0,QUALITY|rank_level|roe|24,QUALITY,robust,True,True,3.432972504095745,21,73,74,18675345
+9,0,Random,1,VALUE|rank_level|cfp|24,VALUE,correlated-null,False,False,-4.731558913971599,34,73,74,18675345
+9,0,Random,2,VALUE|z_level|cfp|24,VALUE,null,False,False,-3.068816481265925,32,73,74,18675345
+9,0,Random,3,QUALITY|rank_level|gpa|6,QUALITY,null,False,False,-4.23711876802127,19,73,74,18675345
+9,0,Random,4,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,correlated-null,False,False,-4.282419974950754,23,73,74,18675345
+9,0,Random,5,REVERSAL|neg_delta|ret|24,REVERSAL,regime,False,False,-4.694608040714339,21,73,74,18675345
+9,1,Live LLM,0,MOM|rank_mean|ret|6,MOM,correlated-null,False,False,-4.06651668237264,41,75,76,18675346
+9,1,Live LLM,1,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-6.388035782943943,18,75,76,18675346
+9,1,Live LLM,2,QUALITY|rank_level|gpa|3,QUALITY,correlated-null,False,False,-4.0691776093096435,22,75,76,18675346
+9,1,Live LLM,3,REVERSAL|neg_mean|ret|6,REVERSAL,correlated-null,False,False,-7.102179579478209,18,75,76,18675346
+9,1,Live LLM,4,REVERSAL|neg_delta|ret|3,REVERSAL,correlated-null,False,False,-4.1190659135996395,20,75,76,18675346
+9,1,Live LLM,5,VALUE|rank_level|btm|6,VALUE,robust,True,True,7.298642186707668,35,75,76,18675346
+9,1,Genetic programming,0,QUALITY|rank_mean|roe|6,QUALITY,regime,False,False,-4.20480932289829,39,75,76,18675346
+9,1,Genetic programming,1,LOWVOL|neg_level|vol|12,LOWVOL,null,False,False,-4.554257370009081,19,75,76,18675346
+9,1,Genetic programming,2,REVERSAL|neg_delta|ret|6,REVERSAL,null,False,False,-5.140725782904502,18,75,76,18675346
+9,1,Genetic programming,3,VALUE|rank_level|btm|6,VALUE,robust,True,True,6.372917090735342,38,75,76,18675346
+9,1,Genetic programming,4,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,correlated-null,False,False,-4.1190659135996395,20,75,76,18675346
+9,1,Genetic programming,5,REVERSAL|neg_mean|ret|3,REVERSAL,null,False,False,-4.1856815544099994,31,75,76,18675346
+9,1,Random,0,LOWVOL|neg_level|vol|12,LOWVOL,correlated-null,False,False,-4.06651668237264,41,75,76,18675346
+9,1,Random,1,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-4.737522653318434,26,75,76,18675346
+9,1,Random,2,REVERSAL|z_negmean|ret|24,REVERSAL,null,False,False,-5.049861902617394,18,75,76,18675346
+9,1,Random,3,MOM|rank_mean|ret|24,MOM,correlated-null,False,False,-5.629561939000256,18,75,76,18675346
+9,1,Random,4,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,correlated-null,False,False,-4.1190659135996395,20,75,76,18675346
+9,1,Random,5,QUALITY|rank_level|roe|3,QUALITY,correlated-null,False,False,-4.287392121539694,55,75,76,18675346
+9,2,Live LLM,0,VALUE|rank_level|btm|3,VALUE,robust,True,True,7.148165862812298,33,77,78,18675347
+9,2,Live LLM,1,VALUE|rank_level|btm|12,VALUE,robust,True,True,6.874991715264378,48,77,78,18675347
+9,2,Live LLM,2,VALUE|rank_level|cfp|6,VALUE,robust,True,False,1.8301522721520727,26,77,78,18675347
+9,2,Live LLM,3,VALUE|rank_level|cfp|12,VALUE,robust,True,True,7.006288579203577,45,77,78,18675347
+9,2,Live LLM,4,MOM|rank_mean|ret|3,MOM,null,False,False,-3.3662389999502684,16,77,78,18675347
+9,2,Live LLM,5,MOM|rank_mean|ret|12,MOM,correlated-null,False,False,-3.3926132826667956,24,77,78,18675347
+9,2,Genetic programming,0,QUALITY|rank_mean|roe|24,QUALITY,robust,True,True,6.83706294809822,42,77,78,18675347
+9,2,Genetic programming,1,QUALITY|rank_level|roe|3,QUALITY,robust,True,True,6.624824372220838,33,77,78,18675347
+9,2,Genetic programming,2,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,correlated-null,False,False,-3.5309878249967466,26,77,78,18675347
+9,2,Genetic programming,3,MOM|rank_mean|ret|24,MOM,null,False,False,-4.710013385069415,18,77,78,18675347
+9,2,Genetic programming,4,MOM|rank_delta|ret|6,MOM,null,False,False,-4.0191756298547965,40,77,78,18675347
+9,2,Genetic programming,5,QUALITY|rank_level|roe|6,QUALITY,regime,False,False,-4.115640000759946,20,77,78,18675347
+9,2,Random,0,LOWVOL|neg_level|vol|3,LOWVOL,correlated-null,False,False,-4.202993023813234,18,77,78,18675347
+9,2,Random,1,QUALITY|rank_level|roe|12,QUALITY,robust,True,True,7.03501953411204,36,77,78,18675347
+9,2,Random,2,VALUE|rank_level|cfp|3,VALUE,robust,True,False,2.5953272428075604,56,77,78,18675347
+9,2,Random,3,REVERSAL|neg_delta|ret|12,REVERSAL,null,False,False,-5.1190771665392285,18,77,78,18675347
+9,2,Random,4,VALUE|z_level|cfp|3,VALUE,regime,False,False,-4.131381276386926,24,77,78,18675347
+9,2,Random,5,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,correlated-null,False,False,-4.112253192272214,18,77,78,18675347
+9,3,Live LLM,0,VALUE|rank_level|cfp|24,VALUE,null,False,False,-5.998602492773275,10,79,80,18675348
+9,3,Live LLM,1,VALUE|z_level|btm|6,VALUE,null,False,False,-5.653872242068729,18,79,80,18675348
+9,3,Live LLM,2,VALUE|z_level|btm|3,VALUE,robust,True,True,6.609117989773386,42,79,80,18675348
+9,3,Live LLM,3,VALUE|rank_level|cfp|3,VALUE,robust,True,False,3.277720018034739,58,79,80,18675348
+9,3,Genetic programming,0,QUALITY|z_level|roe|3,QUALITY,null,False,False,-5.055768327683556,18,79,80,18675348
+9,3,Genetic programming,1,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,null,False,False,-5.2097735403602385,18,79,80,18675348
+9,3,Genetic programming,2,VALUE|rank_delta|btm|6,VALUE,robust,True,True,6.609117989773386,42,79,80,18675348
+9,3,Genetic programming,3,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,null,False,False,-5.367089440168931,18,79,80,18675348
+9,3,Genetic programming,4,VALUE|rank_level|cfp|3,VALUE,robust,True,False,4.412444814795423,60,79,80,18675348
+9,3,Genetic programming,5,QUALITY|rank_level|gpa|12,QUALITY,correlated-null,False,False,-4.207787243065376,32,79,80,18675348
+9,3,Random,0,QUALITY|rank_level|gpa|12,QUALITY,null,False,False,-5.727003253156865,18,79,80,18675348
+9,3,Random,1,VALUE|rank_delta|btm|24,VALUE,null,False,False,-5.798105355812113,18,79,80,18675348
+9,3,Random,2,MOM|rank_delta|ret|3,MOM,robust,True,True,7.185180155015411,38,79,80,18675348
+9,3,Random,3,VALUE|z_level|cfp|12,VALUE,robust,True,False,3.7811715448491006,60,79,80,18675348
+9,3,Random,4,MOM|z_mean|ret|3,MOM,null,False,False,-4.166073771785463,20,79,80,18675348
+9,3,Random,5,LOWVOL|z_neglevel|vol|24,LOWVOL,null,False,False,-4.768264659944793,18,79,80,18675348
+10,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,null,False,False,-4.007784416766125,24,81,82,18675349
+10,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,robust,True,True,4.449710545340192,18,81,82,18675349
+10,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,correlated-null,False,False,-4.1465919926121355,19,81,82,18675349
+10,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-4.003868416650242,28,81,82,18675349
+10,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,null,False,False,-4.163650572162076,21,81,82,18675349
+10,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,correlated-null,False,False,-4.3841557790703884,20,81,82,18675349
+10,0,Genetic programming,0,QUALITY|rank_level|gpa|3,QUALITY,null,False,False,-4.116963950466975,18,81,82,18675349
+10,0,Genetic programming,1,QUALITY|z_level|roe|24,QUALITY,null,False,False,-4.117313005526839,24,81,82,18675349
+10,0,Genetic programming,2,MOM|z_mean|ret|24,MOM,regime,False,False,-4.767440953144173,22,81,82,18675349
+10,0,Genetic programming,3,QUALITY|z_level|roe|6,QUALITY,null,False,False,-4.24949582186843,20,81,82,18675349
+10,0,Genetic programming,4,MOM|z_mean|ret|3,MOM,null,False,False,-4.8181684090507355,21,81,82,18675349
+10,0,Genetic programming,5,VALUE|rank_level|btm|3,VALUE,robust,True,True,6.231638167731493,30,81,82,18675349
+10,0,Random,0,MOM|z_mean|ret|12,MOM,null,False,False,-4.1401636963434925,32,81,82,18675349
+10,0,Random,1,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,null,False,False,-4.150670595550263,18,81,82,18675349
+10,0,Random,2,VALUE|rank_delta|btm|6,VALUE,robust,True,True,5.405747881324615,17,81,82,18675349
+10,0,Random,3,VALUE|rank_level|btm|3,VALUE,correlated-null,False,False,-4.080340926573521,21,81,82,18675349
+10,0,Random,4,MOM|rank_mean|ret|24,MOM,null,False,False,-4.8181684090507355,21,81,82,18675349
+10,0,Random,5,REVERSAL|z_negmean|ret|3,REVERSAL,correlated-null,False,False,-4.159612868317517,23,81,82,18675349
+10,1,Live LLM,0,VALUE|rank_level|btm|6,VALUE,correlated-null,False,False,-3.4907633365549238,60,83,84,18675350
+10,1,Live LLM,1,VALUE|rank_level|btm|12,VALUE,robust,True,True,6.86399423938114,28,83,84,18675350
+10,1,Live LLM,2,VALUE|rank_level|cfp|3,VALUE,regime,False,False,-4.956793462030461,18,83,84,18675350
+10,1,Live LLM,3,VALUE|rank_level|cfp|6,VALUE,regime,False,False,-0.10987592272266544,36,83,84,18675350
+10,1,Live LLM,4,VALUE|rank_level|cfp|12,VALUE,correlated-null,False,False,-4.965241789916199,18,83,84,18675350
+10,1,Live LLM,5,LOWVOL|neg_level|vol|6,LOWVOL,null,False,False,-4.132645030879175,23,83,84,18675350
+10,1,Genetic programming,0,QUALITY|rank_mean|roe|6,QUALITY,null,False,False,-4.511301410124763,53,83,84,18675350
+10,1,Genetic programming,1,VALUE|rank_delta|btm|6,VALUE,robust,True,True,6.86399423938114,28,83,84,18675350
+10,1,Genetic programming,2,QUALITY|rank_level|gpa|24,QUALITY,null,False,False,-4.339743408372394,27,83,84,18675350
+10,1,Genetic programming,3,VALUE|z_level|cfp|24,VALUE,regime,False,False,-0.5217298382619829,38,83,84,18675350
+10,1,Genetic programming,4,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,null,False,False,-4.05186903064995,24,83,84,18675350
+10,1,Genetic programming,5,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,null,False,False,-5.510119587478177,18,83,84,18675350
+10,1,Random,0,QUALITY|rank_mean|gpa|6,QUALITY,null,False,False,-4.41959000479406,53,83,84,18675350
+10,1,Random,1,QUALITY|z_level|gpa|24,QUALITY,regime,False,False,-4.225106106569605,23,83,84,18675350
+10,1,Random,2,QUALITY|rank_mean|gpa|24,QUALITY,null,False,False,-4.3055883290542365,22,83,84,18675350
+10,1,Random,3,REVERSAL|z_negmean|ret|24,REVERSAL,null,False,False,-4.753383351033411,18,83,84,18675350
+10,1,Random,4,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,null,False,False,-4.05186903064995,24,83,84,18675350
+10,1,Random,5,QUALITY|rank_level|gpa|24,QUALITY,null,False,False,-4.084576205041549,19,83,84,18675350
+10,2,Live LLM,0,VALUE|rank_level|btm|3,VALUE,null,False,False,-4.060268072660762,28,85,86,18675351
+10,2,Live LLM,1,VALUE|rank_level|cfp|24,VALUE,correlated-null,False,False,-4.8217721059091785,22,85,86,18675351
+10,2,Live LLM,2,MOM|rank_mean|ret|6,MOM,regime,False,False,-4.140344736929088,20,85,86,18675351
+10,2,Live LLM,3,MOM|z_mean|ret|3,MOM,null,False,False,-4.00471431493269,46,85,86,18675351
+10,2,Live LLM,4,REVERSAL|neg_mean|ret|6,REVERSAL,correlated-null,False,False,-4.5810200074811895,28,85,86,18675351
+10,2,Genetic programming,0,REVERSAL|neg_mean|ret|3,REVERSAL,null,False,False,-4.524945541810859,29,85,86,18675351
+10,2,Genetic programming,1,VALUE|rank_level|cfp|3,VALUE,correlated-null,False,False,-4.777049775754776,24,85,86,18675351
+10,2,Genetic programming,2,REVERSAL|z_negmean|ret|12,REVERSAL,correlated-null,False,False,-4.085919768895005,51,85,86,18675351
+10,2,Genetic programming,3,LOWVOL|z_neglevel|vol|6,LOWVOL,null,False,False,-4.905127098528354,18,85,86,18675351
+10,2,Genetic programming,4,VALUE|z_level|btm|12,VALUE,robust,True,True,6.862957193629555,26,85,86,18675351
+10,2,Genetic programming,5,REVERSAL|z_negmean|ret|6,REVERSAL,correlated-null,False,False,-4.025349372751712,18,85,86,18675351
+10,2,Random,0,QUALITY|rank_mean|roe|6,QUALITY,null,False,False,-4.058856012276432,33,85,86,18675351
+10,2,Random,1,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,null,False,False,-5.299701325128806,18,85,86,18675351
+10,2,Random,2,VALUE|z_level|btm|12,VALUE,robust,True,True,6.957307503011785,35,85,86,18675351
+10,2,Random,3,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,null,False,False,-4.246131456334018,29,85,86,18675351
+10,2,Random,4,MOM|rank_mean|ret|6,MOM,robust,True,True,7.246551008003678,32,85,86,18675351
+10,2,Random,5,LOWVOL|neg_mean|vol|12,LOWVOL,correlated-null,False,False,-4.259190503214455,18,85,86,18675351
+10,3,Live LLM,0,VALUE|z_level|btm|12,VALUE,robust,True,True,7.004124080936615,29,87,88,18675352
+10,3,Live LLM,1,MOM|z_mean|ret|6,MOM,null,False,False,-4.058774240125003,29,87,88,18675352
+10,3,Live LLM,2,VALUE|z_level|btm|24,VALUE,robust,True,True,7.0022315161956,41,87,88,18675352
+10,3,Live LLM,3,MOM|rank_mean|ret|12,MOM,correlated-null,False,False,-4.204093183242822,23,87,88,18675352
+10,3,Live LLM,4,LOWVOL|z_neglevel|vol|6,LOWVOL,null,False,False,-3.6701071723111798,26,87,88,18675352
+10,3,Live LLM,5,REVERSAL|neg_delta|ret|6,REVERSAL,robust,True,True,7.138350607202164,35,87,88,18675352
+10,3,Genetic programming,0,QUALITY|z_level|roe|12,QUALITY,null,False,False,-4.099053970018536,39,87,88,18675352
+10,3,Genetic programming,1,MOM|z_mean|ret|12,MOM,null,False,False,-5.296736869555218,18,87,88,18675352
+10,3,Genetic programming,2,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,null,False,False,-4.109964878582536,24,87,88,18675352
+10,3,Genetic programming,3,REVERSAL|neg_delta|ret|3,REVERSAL,null,False,False,-4.944262319836956,18,87,88,18675352
+10,3,Genetic programming,4,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,null,False,False,-4.311497715155381,19,87,88,18675352
+10,3,Genetic programming,5,VALUE|rank_delta|btm|12,VALUE,robust,True,True,6.9636086875571,25,87,88,18675352
+10,3,Random,0,MOM|rank_delta|ret|3,MOM,correlated-null,False,False,-4.8727671691757655,22,87,88,18675352
+10,3,Random,1,MOM|z_mean|ret|3,MOM,null,False,False,-4.155973604668429,32,87,88,18675352
+10,3,Random,2,LOWVOL|z_neglevel|vol|3,LOWVOL,null,False,False,-4.344680264221977,18,87,88,18675352
+10,3,Random,3,QUALITY|rank_mean|gpa|12,QUALITY,null,False,False,-4.0480177089363645,24,87,88,18675352
+10,3,Random,4,VALUE|rank_delta|btm|12,VALUE,null,False,False,-4.182998468465619,31,87,88,18675352
+10,3,Random,5,QUALITY|rank_level|roe|3,QUALITY,robust,True,True,7.0811891873853146,33,87,88,18675352
+11,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,null,False,False,-4.171094934655663,22,89,90,18675353
+11,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,null,False,False,-5.851087608740952,18,89,90,18675353
+11,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,regime,False,False,-7.1305700115211765,18,89,90,18675353
+11,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,correlated-null,False,False,-4.515144877944707,26,89,90,18675353
+11,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,null,False,False,-4.191691303927301,24,89,90,18675353
+11,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,null,False,False,-4.973128768885011,18,89,90,18675353
+11,0,Genetic programming,0,QUALITY|rank_level|roe|24,QUALITY,correlated-null,False,False,-4.071525283830909,23,89,90,18675353
+11,0,Genetic programming,1,LOWVOL|neg_mean|vol|12,LOWVOL,correlated-null,False,False,-3.766793616429941,21,89,90,18675353
+11,0,Genetic programming,2,REVERSAL|neg_delta|ret|6,REVERSAL,correlated-null,False,False,-2.9502398177923794,58,89,90,18675353
+11,0,Genetic programming,3,VALUE|rank_delta|cfp|24,VALUE,null,False,False,-4.156363224443911,35,89,90,18675353
+11,0,Genetic programming,4,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,null,False,False,-4.558827319219867,24,89,90,18675353
+11,0,Genetic programming,5,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,null,False,False,-2.808235172060959,31,89,90,18675353
+11,0,Random,0,QUALITY|rank_mean|gpa|12,QUALITY,correlated-null,False,False,-5.238145058328613,29,89,90,18675353
+11,0,Random,1,VALUE|rank_level|btm|3,VALUE,null,False,False,-4.743709146011386,18,89,90,18675353
+11,0,Random,2,LOWVOL|z_neglevel|vol|24,LOWVOL,robust,True,True,5.171913582553023,40,89,90,18675353
+11,0,Random,3,MOM|rank_mean|ret|12,MOM,null,False,False,-4.026131875025464,23,89,90,18675353
+11,0,Random,4,QUALITY|z_level|roe|3,QUALITY,null,False,False,-4.081476347357249,18,89,90,18675353
+11,0,Random,5,LOWVOL|z_neglevel|vol|12,LOWVOL,correlated-null,False,False,-4.205307414650921,18,89,90,18675353
+11,1,Live LLM,0,MOM|rank_mean|ret|6,MOM,regime,False,False,-5.1934360754122775,18,91,92,18675354
+11,1,Live LLM,1,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-4.024874898121203,21,91,92,18675354
+11,1,Live LLM,2,REVERSAL|neg_mean|ret|12,REVERSAL,correlated-null,False,False,-4.555183644576871,21,91,92,18675354
+11,1,Live LLM,3,REVERSAL|neg_delta|ret|12,REVERSAL,null,False,False,-4.1056369804973105,18,91,92,18675354
+11,1,Live LLM,4,LOWVOL|neg_level|vol|6,LOWVOL,null,False,False,-4.913642587947048,18,91,92,18675354
+11,1,Live LLM,5,VALUE|rank_level|btm|6,VALUE,null,False,False,-4.389469438119166,42,91,92,18675354
+11,1,Genetic programming,0,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,regime,False,False,-4.098727836982088,18,91,92,18675354
+11,1,Genetic programming,1,REVERSAL|neg_mean|ret|24,REVERSAL,null,False,False,-6.247891339066302,18,91,92,18675354
+11,1,Genetic programming,2,MOM|rank_delta|ret|12,MOM,correlated-null,False,False,-4.555183644576871,21,91,92,18675354
+11,1,Genetic programming,3,QUALITY|rank_mean|gpa|6,QUALITY,null,False,False,-4.148218130599984,20,91,92,18675354
+11,1,Genetic programming,4,LOWVOL|neg_level|vol|6,LOWVOL,null,False,False,-4.299243170297467,18,91,92,18675354
+11,1,Genetic programming,5,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,null,False,False,-4.467922313104048,52,91,92,18675354
+11,1,Random,0,VALUE|rank_delta|cfp|24,VALUE,regime,False,False,-6.529109101090026,18,91,92,18675354
+11,1,Random,1,REVERSAL|z_negmean|ret|12,REVERSAL,null,False,False,-4.384457344253864,19,91,92,18675354
+11,1,Random,2,VALUE|z_level|btm|12,VALUE,correlated-null,False,False,-4.555183644576871,21,91,92,18675354
+11,1,Random,3,REVERSAL|z_negmean|ret|3,REVERSAL,null,False,False,-5.238862825366725,18,91,92,18675354
+11,1,Random,4,QUALITY|z_level|roe|12,QUALITY,null,False,False,-4.211718866072811,32,91,92,18675354
+11,1,Random,5,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,null,False,False,-4.467922313104048,52,91,92,18675354
+11,2,Live LLM,0,REVERSAL|neg_delta|ret|6,REVERSAL,correlated-null,False,False,-4.746909665577556,18,93,94,18675355
+11,2,Live LLM,1,REVERSAL|neg_delta|ret|24,REVERSAL,null,False,False,-3.0313747412101457,36,93,94,18675355
+11,2,Live LLM,2,MOM|z_mean|ret|6,MOM,robust,True,True,7.57718419672963,35,93,94,18675355
+11,2,Live LLM,3,MOM|z_mean|ret|12,MOM,null,False,False,-4.32247628879284,22,93,94,18675355
+11,2,Live LLM,4,LOWVOL|z_neglevel|vol|6,LOWVOL,correlated-null,False,False,-4.292850215601747,33,93,94,18675355
+11,2,Live LLM,5,VALUE|rank_level|cfp|6,VALUE,correlated-null,False,False,-4.00096667112019,29,93,94,18675355
+11,2,Genetic programming,0,LOWVOL|neg_level|vol|24,LOWVOL,robust,True,True,7.746165522538277,40,93,94,18675355
+11,2,Genetic programming,1,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,null,False,False,-3.6301356828662006,40,93,94,18675355
+11,2,Genetic programming,2,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,robust,True,True,8.458464843281899,34,93,94,18675355
+11,2,Genetic programming,3,QUALITY|z_level|roe|6,QUALITY,null,False,False,-4.404388351259887,19,93,94,18675355
+11,2,Genetic programming,4,QUALITY|rank_level|roe|6,QUALITY,null,False,False,-4.305215320749433,23,93,94,18675355
+11,2,Genetic programming,5,REVERSAL|z_negmean|ret|12,REVERSAL,correlated-null,False,False,-4.6878157470711095,18,93,94,18675355
+11,2,Random,0,REVERSAL|neg_delta|ret|3,REVERSAL,correlated-null,False,False,-5.173115140204073,18,93,94,18675355
+11,2,Random,1,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,null,False,False,-3.8714895971319065,41,93,94,18675355
+11,2,Random,2,REVERSAL|neg_delta|ret|6,REVERSAL,robust,True,True,7.450349375994389,23,93,94,18675355
+11,2,Random,3,VALUE|z_level|btm|6,VALUE,null,False,False,-4.396016959804446,26,93,94,18675355
+11,2,Random,4,LOWVOL|neg_mean|vol|6,LOWVOL,correlated-null,False,False,-4.009346465319302,31,93,94,18675355
+11,2,Random,5,QUALITY|rank_mean|gpa|6,QUALITY,correlated-null,False,False,-5.485733276632412,18,93,94,18675355
+11,3,Live LLM,0,MOM|rank_mean|ret|12,MOM,null,False,False,-5.192610172191846,18,95,96,18675356
+11,3,Live LLM,1,MOM|z_mean|ret|24,MOM,null,False,False,-4.059584947731298,23,95,96,18675356
+11,3,Live LLM,2,REVERSAL|z_negmean|ret|6,REVERSAL,regime,False,False,-4.355022605288143,33,95,96,18675356
+11,3,Live LLM,3,LOWVOL|neg_level|vol|12,LOWVOL,robust,True,True,7.673671237494113,42,95,96,18675356
+11,3,Live LLM,4,REVERSAL|neg_delta|ret|3,REVERSAL,null,False,False,-4.354037044021566,27,95,96,18675356
+11,3,Genetic programming,0,QUALITY|z_level|gpa|12,QUALITY,null,False,False,-5.332524271851851,17,95,96,18675356
+11,3,Genetic programming,1,VALUE|rank_delta|btm|24,VALUE,null,False,False,-2.2027276345824727,22,95,96,18675356
+11,3,Genetic programming,2,VALUE|rank_delta|btm|12,VALUE,regime,False,False,-5.02865951796149,18,95,96,18675356
+11,3,Genetic programming,3,LOWVOL|z_neglevel|vol|3,LOWVOL,robust,True,True,7.345645944879795,41,95,96,18675356
+11,3,Genetic programming,4,QUALITY|z_level|roe|3,QUALITY,null,False,False,-4.883080850201537,36,95,96,18675356
+11,3,Genetic programming,5,MOM|rank_delta|ret|3,MOM,correlated-null,False,False,-2.311186296054385,58,95,96,18675356
+11,3,Random,0,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,null,False,False,-5.806002620762733,18,95,96,18675356
+11,3,Random,1,LOWVOL|neg_mean|vol|12,LOWVOL,correlated-null,False,False,-4.233136496419758,39,95,96,18675356
+11,3,Random,2,VALUE|rank_delta|cfp|3,VALUE,regime,False,False,-4.22404071049689,18,95,96,18675356
+11,3,Random,3,REVERSAL|neg_delta|ret|12,REVERSAL,correlated-null,False,False,-4.415477242163126,44,95,96,18675356
+11,3,Random,4,QUALITY|rank_level|gpa|24,QUALITY,null,False,False,-4.673887017283209,18,95,96,18675356
+11,3,Random,5,QUALITY|rank_level|gpa|3,QUALITY,robust,True,True,7.25103635571923,33,95,96,18675356
+12,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,robust,True,True,3.3474087358985023,17,97,98,18675357
+12,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,robust,True,True,4.385993934428636,17,97,98,18675357
+12,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,regime,False,False,-4.576027526422008,45,97,98,18675357
+12,0,Live LLM,3,REVERSAL|neg_mean|ret|24,REVERSAL,correlated-null,False,False,-4.6005415289775184,18,97,98,18675357
+12,0,Live LLM,4,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,robust,True,True,6.2042605846823955,21,97,98,18675357
+12,0,Live LLM,5,MOM|rank_mean|ret|12,MOM,null,False,False,-5.215690349404707,18,97,98,18675357
+12,0,Genetic programming,0,VALUE|rank_level|btm|6,VALUE,robust,True,True,3.4278199792513204,10,97,98,18675357
+12,0,Genetic programming,1,VALUE|rank_delta|btm|12,VALUE,robust,True,True,4.453619872433896,18,97,98,18675357
+12,0,Genetic programming,2,MOM|rank_delta|ret|12,MOM,regime,False,False,-2.591391879101513,60,97,98,18675357
+12,0,Genetic programming,3,MOM|z_mean|ret|6,MOM,correlated-null,False,False,-4.491148324016246,27,97,98,18675357
+12,0,Genetic programming,4,MOM|rank_mean|ret|24,MOM,regime,False,False,-4.451246415674148,24,97,98,18675357
+12,0,Genetic programming,5,VALUE|rank_delta|cfp|12,VALUE,correlated-null,False,False,-4.019375871620305,25,97,98,18675357
+12,0,Random,0,LOWVOL|neg_level|vol|24,LOWVOL,robust,True,True,3.6534219970087816,21,97,98,18675357
+12,0,Random,1,REVERSAL|neg_mean|ret|24,REVERSAL,correlated-null,False,False,-4.229367646958392,27,97,98,18675357
+12,0,Random,2,LOWVOL|neg_level|vol|12,LOWVOL,regime,False,False,-2.7028525580675096,60,97,98,18675357
+12,0,Random,3,LOWVOL|z_neglevel|vol|3,LOWVOL,correlated-null,False,False,-4.780165470297501,18,97,98,18675357
+12,0,Random,4,QUALITY|rank_level|gpa|12,QUALITY,regime,False,False,-4.658847311119895,32,97,98,18675357
+12,0,Random,5,MOM|rank_mean|ret|24,MOM,null,False,False,-5.269394508450297,18,97,98,18675357
+12,1,Live LLM,0,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,robust,True,True,5.376503799890484,26,99,100,18675358
+12,1,Live LLM,1,VALUE|rank_level|btm|12,VALUE,robust,True,False,0.3525579699944562,39,99,100,18675358
+12,1,Live LLM,2,VALUE|rank_level|cfp|3,VALUE,robust,True,True,5.6852734793027055,27,99,100,18675358
+12,1,Live LLM,3,LOWVOL|neg_level|vol|12,LOWVOL,robust,True,True,5.544376978052778,27,99,100,18675358
+12,1,Live LLM,4,MOM|z_mean|ret|6,MOM,null,False,False,-4.082692929812961,22,99,100,18675358
+12,1,Live LLM,5,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,null,False,False,-2.828333165505706,39,99,100,18675358
+12,1,Genetic programming,0,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,robust,True,True,5.376503799890484,26,99,100,18675358
+12,1,Genetic programming,1,VALUE|z_level|btm|6,VALUE,robust,True,False,0.643148087971193,37,99,100,18675358
+12,1,Genetic programming,2,MOM|z_mean|ret|12,MOM,correlated-null,False,False,-4.032760415606917,25,99,100,18675358
+12,1,Genetic programming,3,VALUE|z_level|cfp|6,VALUE,robust,True,True,5.9106130114643145,27,99,100,18675358
+12,1,Genetic programming,4,QUALITY|z_level|gpa|12,QUALITY,null,False,False,-4.099898688484373,48,99,100,18675358
+12,1,Genetic programming,5,QUALITY|rank_level|gpa|3,QUALITY,null,False,False,-3.0635398568055483,29,99,100,18675358
+12,1,Random,0,VALUE|rank_delta|cfp|12,VALUE,robust,True,True,5.674819566365532,26,99,100,18675358
+12,1,Random,1,MOM|rank_delta|ret|6,MOM,correlated-null,False,False,-4.377668467128781,29,99,100,18675358
+12,1,Random,2,QUALITY|z_level|roe|12,QUALITY,correlated-null,False,False,-4.511096095390922,45,99,100,18675358
+12,1,Random,3,MOM|rank_delta|ret|24,MOM,robust,True,True,6.379270124421092,39,99,100,18675358
+12,1,Random,4,QUALITY|z_level|roe|3,QUALITY,null,False,False,-3.3298318215560325,36,99,100,18675358
+12,1,Random,5,LOWVOL|neg_mean|vol|3,LOWVOL,null,False,False,-2.7051079138651812,17,99,100,18675358
+12,2,Live LLM,0,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-4.5112238326170395,18,101,102,18675359
+12,2,Live LLM,1,VALUE|rank_level|cfp|12,VALUE,correlated-null,False,False,-5.2054733617198385,18,101,102,18675359
+12,2,Live LLM,2,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,correlated-null,False,False,-4.441363938212389,27,101,102,18675359
+12,2,Live LLM,3,MOM|z_mean|ret|12,MOM,null,False,False,-4.259364185321885,18,101,102,18675359
+12,2,Live LLM,4,QUALITY|rank_level|roe|12,QUALITY,robust,True,True,6.003633911385116,28,101,102,18675359
+12,2,Live LLM,5,REVERSAL|neg_mean|ret|12,REVERSAL,correlated-null,False,False,-4.8149171939589515,18,101,102,18675359
+12,2,Genetic programming,0,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,correlated-null,False,False,-5.045776687663229,18,101,102,18675359
+12,2,Genetic programming,1,LOWVOL|neg_level|vol|6,LOWVOL,null,False,False,-4.395113638135429,26,101,102,18675359
+12,2,Genetic programming,2,QUALITY|rank_level|gpa|12,QUALITY,null,False,False,-4.3750191913138785,21,101,102,18675359
+12,2,Genetic programming,3,QUALITY|rank_mean|roe|12,QUALITY,null,False,False,-5.026460374352031,18,101,102,18675359
+12,2,Genetic programming,4,VALUE|rank_level|btm|24,VALUE,robust,True,True,6.135480626989489,35,101,102,18675359
+12,2,Genetic programming,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,regime,False,False,-4.438580140353568,30,101,102,18675359
+12,2,Random,0,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-2.780919686917495,26,101,102,18675359
+12,2,Random,1,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,correlated-null,False,False,-1.3062326865663976,27,101,102,18675359
+12,2,Random,2,VALUE|rank_delta|btm|12,VALUE,robust,True,True,6.174194402410967,37,101,102,18675359
+12,2,Random,3,VALUE|z_level|btm|6,VALUE,robust,True,True,6.45717160692254,47,101,102,18675359
+12,2,Random,4,MOM|rank_delta|ret|3,MOM,robust,True,True,7.05691282446781,38,101,102,18675359
+12,2,Random,5,QUALITY|z_level|gpa|3,QUALITY,correlated-null,False,False,-1.9597071287792989,17,101,102,18675359
+12,3,Live LLM,0,VALUE|rank_level|btm|3,VALUE,robust,True,True,6.48451478147426,36,103,104,18675360
+12,3,Live LLM,1,VALUE|rank_level|btm|6,VALUE,regime,False,False,-4.325837509472716,47,103,104,18675360
+12,3,Live LLM,2,VALUE|rank_level|cfp|6,VALUE,null,False,False,-3.2445178354070037,34,103,104,18675360
+12,3,Live LLM,3,VALUE|rank_level|cfp|24,VALUE,correlated-null,False,False,-2.2223151734441338,17,103,104,18675360
+12,3,Live LLM,4,LIQUIDITY|neg_level|turnover|3,LIQUIDITY,robust,True,True,6.114431219566234,46,103,104,18675360
+12,3,Live LLM,5,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,null,False,False,-3.5303004784724172,12,103,104,18675360
+12,3,Genetic programming,0,VALUE|rank_delta|cfp|24,VALUE,robust,True,True,6.48451478147426,36,103,104,18675360
+12,3,Genetic programming,1,VALUE|rank_level|cfp|3,VALUE,regime,False,False,-4.22226373851318,27,103,104,18675360
+12,3,Genetic programming,2,REVERSAL|neg_mean|ret|12,REVERSAL,null,False,False,-4.043682295661726,49,103,104,18675360
+12,3,Genetic programming,3,REVERSAL|z_negmean|ret|12,REVERSAL,null,False,False,-1.9987647325436213,18,103,104,18675360
+12,3,Genetic programming,4,REVERSAL|neg_mean|ret|24,REVERSAL,correlated-null,False,False,-4.01017996985753,29,103,104,18675360
+12,3,Genetic programming,5,VALUE|rank_delta|cfp|6,VALUE,correlated-null,False,False,-4.562813877410044,19,103,104,18675360
+12,3,Random,0,LOWVOL|z_neglevel|vol|12,LOWVOL,correlated-null,False,False,-2.1616323085567126,42,103,104,18675360
+12,3,Random,1,VALUE|rank_level|btm|12,VALUE,regime,False,False,-4.22226373851318,27,103,104,18675360
+12,3,Random,2,VALUE|z_level|cfp|24,VALUE,null,False,False,-4.087426034298468,22,103,104,18675360
+12,3,Random,3,REVERSAL|neg_delta|ret|12,REVERSAL,null,False,False,-4.39082414322634,29,103,104,18675360
+12,3,Random,4,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,robust,True,True,6.409367997496655,49,103,104,18675360
+12,3,Random,5,MOM|z_mean|ret|24,MOM,null,False,False,-4.393422880008929,18,103,104,18675360
+13,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,null,False,False,-2.586005580435509,10,105,106,18675361
+13,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,robust,True,True,4.506064779131102,30,105,106,18675361
+13,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,correlated-null,False,False,-2.8508218869173683,59,105,106,18675361
+13,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-4.449442679554078,54,105,106,18675361
+13,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,regime,False,False,-4.04592361737028,20,105,106,18675361
+13,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,null,False,False,-4.421288928636694,19,105,106,18675361
+13,0,Genetic programming,0,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,null,False,False,-2.602160451115735,28,105,106,18675361
+13,0,Genetic programming,1,REVERSAL|z_negmean|ret|3,REVERSAL,regime,False,False,-4.327542260585468,26,105,106,18675361
+13,0,Genetic programming,2,VALUE|rank_delta|btm|3,VALUE,robust,True,True,6.196317113583021,36,105,106,18675361
+13,0,Genetic programming,3,VALUE|rank_level|cfp|6,VALUE,robust,True,True,5.978355271001102,26,105,106,18675361
+13,0,Genetic programming,4,QUALITY|rank_mean|gpa|3,QUALITY,correlated-null,False,False,-4.004721395974682,23,105,106,18675361
+13,0,Genetic programming,5,VALUE|z_level|btm|12,VALUE,correlated-null,False,False,-2.4121688032672917,51,105,106,18675361
+13,0,Random,0,REVERSAL|neg_delta|ret|6,REVERSAL,correlated-null,False,False,-0.8191624947803549,26,105,106,18675361
+13,0,Random,1,VALUE|z_level|cfp|3,VALUE,robust,True,True,4.506064779131102,30,105,106,18675361
+13,0,Random,2,VALUE|rank_level|cfp|6,VALUE,robust,True,True,6.196317113583021,36,105,106,18675361
+13,0,Random,3,MOM|rank_delta|ret|6,MOM,null,False,False,-4.595690575244478,31,105,106,18675361
+13,0,Random,4,QUALITY|rank_mean|roe|3,QUALITY,correlated-null,False,False,-4.080135837390304,19,105,106,18675361
+13,0,Random,5,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,null,False,False,-4.512405968067505,39,105,106,18675361
+13,1,Live LLM,0,VALUE|rank_level|btm|6,VALUE,correlated-null,False,False,-4.863690477053533,39,107,108,18675362
+13,1,Live LLM,1,VALUE|rank_level|btm|12,VALUE,null,False,False,-4.906471504516673,20,107,108,18675362
+13,1,Live LLM,2,VALUE|rank_level|cfp|3,VALUE,correlated-null,False,False,-4.197258337627686,23,107,108,18675362
+13,1,Live LLM,3,MOM|rank_mean|ret|6,MOM,robust,True,True,6.219107893839025,28,107,108,18675362
+13,1,Live LLM,4,MOM|rank_mean|ret|12,MOM,null,False,False,-4.025283364449268,20,107,108,18675362
+13,1,Live LLM,5,REVERSAL|neg_mean|ret|6,REVERSAL,regime,False,False,-5.152444822575898,18,107,108,18675362
+13,1,Genetic programming,0,VALUE|z_level|cfp|12,VALUE,correlated-null,False,False,-4.382472404375992,19,107,108,18675362
+13,1,Genetic programming,1,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-5.811173276933938,18,107,108,18675362
+13,1,Genetic programming,2,VALUE|rank_level|btm|6,VALUE,correlated-null,False,False,-4.183008325001538,28,107,108,18675362
+13,1,Genetic programming,3,VALUE|rank_level|btm|24,VALUE,robust,True,True,5.924237675076639,29,107,108,18675362
+13,1,Genetic programming,4,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,null,False,False,-4.333329768562034,41,107,108,18675362
+13,1,Genetic programming,5,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,correlated-null,False,False,-4.387739512054416,18,107,108,18675362
+13,1,Random,0,LOWVOL|neg_mean|vol|12,LOWVOL,null,False,False,-3.188639169025638,17,107,108,18675362
+13,1,Random,1,QUALITY|rank_level|gpa|3,QUALITY,null,False,False,-4.5227624387774075,28,107,108,18675362
+13,1,Random,2,QUALITY|z_level|roe|6,QUALITY,null,False,False,-4.162694938023335,28,107,108,18675362
+13,1,Random,3,VALUE|rank_delta|btm|24,VALUE,robust,True,True,5.924237675076639,29,107,108,18675362
+13,1,Random,4,QUALITY|z_level|gpa|12,QUALITY,null,False,False,-4.146271696314169,36,107,108,18675362
+13,1,Random,5,VALUE|z_level|btm|6,VALUE,robust,True,True,6.166006942122939,51,107,108,18675362
+13,2,Live LLM,0,MOM|z_mean|ret|6,MOM,correlated-null,False,False,-4.3520839007011745,20,109,110,18675363
+13,2,Live LLM,1,VALUE|rank_level|cfp|6,VALUE,regime,False,False,-4.392349007906189,23,109,110,18675363
+13,2,Live LLM,2,VALUE|rank_level|cfp|12,VALUE,null,False,False,-4.727827947700188,18,109,110,18675363
+13,2,Live LLM,3,VALUE|rank_level|cfp|24,VALUE,robust,True,True,6.617141088278205,27,109,110,18675363
+13,2,Live LLM,4,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-6.050204851991048,18,109,110,18675363
+13,2,Live LLM,5,REVERSAL|neg_mean|ret|12,REVERSAL,robust,True,True,7.123169738847997,52,109,110,18675363
+13,2,Genetic programming,0,VALUE|rank_level|cfp|24,VALUE,robust,True,True,6.225766481048161,35,109,110,18675363
+13,2,Genetic programming,1,LOWVOL|z_neglevel|vol|6,LOWVOL,null,False,False,-1.5846050345605331,19,109,110,18675363
+13,2,Genetic programming,2,VALUE|rank_delta|cfp|24,VALUE,null,False,False,-4.7160323464842,20,109,110,18675363
+13,2,Genetic programming,3,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,regime,False,False,-4.373411298597018,19,109,110,18675363
+13,2,Genetic programming,4,VALUE|rank_delta|btm|24,VALUE,robust,True,True,6.4715226794349325,40,109,110,18675363
+13,2,Genetic programming,5,MOM|rank_mean|ret|6,MOM,robust,True,True,6.453361082609958,48,109,110,18675363
+13,2,Random,0,QUALITY|rank_mean|gpa|6,QUALITY,correlated-null,False,False,-4.401346317784637,19,109,110,18675363
+13,2,Random,1,LOWVOL|neg_mean|vol|24,LOWVOL,null,False,False,-4.036903080963058,20,109,110,18675363
+13,2,Random,2,QUALITY|rank_mean|gpa|3,QUALITY,null,False,False,-4.4446934829185505,18,109,110,18675363
+13,2,Random,3,REVERSAL|neg_delta|ret|24,REVERSAL,robust,True,True,6.098937434434286,24,109,110,18675363
+13,2,Random,4,REVERSAL|neg_mean|ret|3,REVERSAL,regime,False,False,-7.785268300134633,18,109,110,18675363
+13,2,Random,5,QUALITY|z_level|roe|12,QUALITY,robust,True,True,6.30009323674369,52,109,110,18675363
+13,3,Live LLM,0,REVERSAL|neg_delta|ret|6,REVERSAL,null,False,False,-4.033901655038408,32,111,112,18675364
+13,3,Live LLM,1,REVERSAL|neg_delta|ret|12,REVERSAL,robust,True,True,6.604039046751652,25,111,112,18675364
+13,3,Live LLM,2,MOM|z_mean|ret|24,MOM,regime,False,False,-4.142719407826613,33,111,112,18675364
+13,3,Live LLM,3,VALUE|z_level|btm|12,VALUE,robust,True,True,6.8938465738243835,25,111,112,18675364
+13,3,Live LLM,4,REVERSAL|neg_mean|ret|3,REVERSAL,robust,True,True,6.602381253774794,33,111,112,18675364
+13,3,Live LLM,5,VALUE|z_level|btm|6,VALUE,correlated-null,False,False,-4.526718478829164,19,111,112,18675364
+13,3,Genetic programming,0,VALUE|z_level|btm|3,VALUE,correlated-null,False,False,-4.257589446707259,43,111,112,18675364
+13,3,Genetic programming,1,LOWVOL|neg_mean|vol|24,LOWVOL,robust,True,True,6.3509523048659,28,111,112,18675364
+13,3,Genetic programming,2,QUALITY|z_level|gpa|24,QUALITY,regime,False,False,-4.458111181908094,23,111,112,18675364
+13,3,Genetic programming,3,MOM|rank_delta|ret|6,MOM,correlated-null,False,False,-5.56302100167487,18,111,112,18675364
+13,3,Genetic programming,4,LOWVOL|neg_level|vol|6,LOWVOL,correlated-null,False,False,-4.442502892531874,18,111,112,18675364
+13,3,Genetic programming,5,VALUE|z_level|btm|24,VALUE,correlated-null,False,False,-4.054051527842439,38,111,112,18675364
+13,3,Random,0,VALUE|rank_delta|cfp|3,VALUE,correlated-null,False,False,-4.385803431165163,19,111,112,18675364
+13,3,Random,1,QUALITY|z_level|gpa|24,QUALITY,robust,True,True,6.951090210530935,33,111,112,18675364
+13,3,Random,2,REVERSAL|z_negmean|ret|3,REVERSAL,robust,True,True,6.5313100223310965,34,111,112,18675364
+13,3,Random,3,QUALITY|rank_mean|roe|6,QUALITY,correlated-null,False,False,-5.56302100167487,18,111,112,18675364
+13,3,Random,4,LOWVOL|z_neglevel|vol|3,LOWVOL,correlated-null,False,False,-4.11974010099328,22,111,112,18675364
+13,3,Random,5,VALUE|rank_delta|btm|3,VALUE,correlated-null,False,False,-4.054051527842439,38,111,112,18675364
+14,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,null,False,False,-4.163000980541687,19,113,114,18675365
+14,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,robust,True,True,4.444809054280996,18,113,114,18675365
+14,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,correlated-null,False,False,-5.075200172200959,26,113,114,18675365
+14,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-4.1340631755040755,18,113,114,18675365
+14,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,regime,False,False,-4.55459237549806,26,113,114,18675365
+14,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,correlated-null,False,False,-4.106865861050773,40,113,114,18675365
+14,0,Genetic programming,0,VALUE|rank_level|btm|24,VALUE,correlated-null,False,False,-4.082930917713871,21,113,114,18675365
+14,0,Genetic programming,1,VALUE|rank_level|btm|6,VALUE,robust,True,True,4.444809054280996,18,113,114,18675365
+14,0,Genetic programming,2,REVERSAL|z_negmean|ret|3,REVERSAL,correlated-null,False,False,-5.079231634011738,22,113,114,18675365
+14,0,Genetic programming,3,MOM|z_mean|ret|3,MOM,null,False,False,-4.0713351699690445,21,113,114,18675365
+14,0,Genetic programming,4,VALUE|rank_delta|cfp|12,VALUE,robust,True,True,6.118469704659713,30,113,114,18675365
+14,0,Genetic programming,5,REVERSAL|neg_mean|ret|6,REVERSAL,correlated-null,False,False,-4.495118422417503,40,113,114,18675365
+14,0,Random,0,QUALITY|rank_mean|gpa|3,QUALITY,null,False,False,-4.144697188064715,21,113,114,18675365
+14,0,Random,1,VALUE|rank_level|btm|12,VALUE,robust,True,True,4.444809054280996,18,113,114,18675365
+14,0,Random,2,LOWVOL|z_neglevel|vol|6,LOWVOL,regime,False,False,-4.3369467231509615,38,113,114,18675365
+14,0,Random,3,MOM|rank_mean|ret|3,MOM,null,False,False,-4.542581682996517,36,113,114,18675365
+14,0,Random,4,LOWVOL|neg_mean|vol|6,LOWVOL,robust,True,True,6.443420430460204,28,113,114,18675365
+14,0,Random,5,REVERSAL|neg_mean|ret|3,REVERSAL,correlated-null,False,False,-4.806737851455877,34,113,114,18675365
+14,1,Live LLM,0,VALUE|rank_level|btm|6,VALUE,correlated-null,False,False,-4.311602150796564,49,115,116,18675366
+14,1,Live LLM,1,VALUE|rank_level|btm|12,VALUE,regime,False,False,-4.154385849823152,30,115,116,18675366
+14,1,Live LLM,2,VALUE|rank_level|cfp|3,VALUE,robust,True,True,6.54017577728328,41,115,116,18675366
+14,1,Live LLM,3,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,null,False,False,-4.142956430638117,19,115,116,18675366
+14,1,Live LLM,4,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,null,False,False,-4.503500340008177,18,115,116,18675366
+14,1,Live LLM,5,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,null,False,False,-4.370615402321963,18,115,116,18675366
+14,1,Genetic programming,0,QUALITY|z_level|roe|24,QUALITY,null,False,False,-4.122166539673167,26,115,116,18675366
+14,1,Genetic programming,1,VALUE|rank_delta|btm|24,VALUE,regime,False,False,-4.154385849823152,30,115,116,18675366
+14,1,Genetic programming,2,VALUE|z_level|cfp|24,VALUE,robust,True,True,5.707747371252588,38,115,116,18675366
+14,1,Genetic programming,3,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,null,False,False,-3.0479604744287547,27,115,116,18675366
+14,1,Genetic programming,4,QUALITY|rank_mean|roe|24,QUALITY,null,False,False,-4.279260101181501,18,115,116,18675366
+14,1,Genetic programming,5,VALUE|z_level|cfp|3,VALUE,regime,False,False,-4.187161363745449,39,115,116,18675366
+14,1,Random,0,VALUE|z_level|btm|24,VALUE,correlated-null,False,False,-4.08418404924715,50,115,116,18675366
+14,1,Random,1,VALUE|rank_level|cfp|24,VALUE,regime,False,False,-4.350617603952189,31,115,116,18675366
+14,1,Random,2,VALUE|rank_level|cfp|12,VALUE,robust,True,True,5.707747371252588,38,115,116,18675366
+14,1,Random,3,VALUE|z_level|btm|6,VALUE,regime,False,False,-4.145960659464684,23,115,116,18675366
+14,1,Random,4,REVERSAL|z_negmean|ret|24,REVERSAL,null,False,False,-4.268729098463156,18,115,116,18675366
+14,1,Random,5,LIQUIDITY|neg_level|turnover|3,LIQUIDITY,null,False,False,-1.632591069616119,25,115,116,18675366
+14,2,Live LLM,0,VALUE|rank_level|cfp|6,VALUE,robust,True,False,3.3903321011039536,50,117,118,18675367
+14,2,Live LLM,1,VALUE|rank_level|cfp|12,VALUE,correlated-null,False,False,-4.531805016002314,48,117,118,18675367
+14,2,Live LLM,2,VALUE|rank_level|cfp|24,VALUE,regime,False,False,-5.6603991530584254,8,117,118,18675367
+14,2,Live LLM,3,REVERSAL|neg_mean|ret|6,REVERSAL,regime,False,False,-4.406748090437878,36,117,118,18675367
+14,2,Live LLM,4,REVERSAL|neg_mean|ret|12,REVERSAL,regime,False,False,-5.180847047476892,18,117,118,18675367
+14,2,Genetic programming,0,LOWVOL|neg_level|vol|24,LOWVOL,robust,True,True,6.048092285238823,40,117,118,18675367
+14,2,Genetic programming,1,QUALITY|rank_level|roe|12,QUALITY,null,False,False,-4.049826244568931,19,117,118,18675367
+14,2,Genetic programming,2,MOM|rank_mean|ret|6,MOM,null,False,False,-2.0349619790571523,12,117,118,18675367
+14,2,Genetic programming,3,QUALITY|z_level|gpa|12,QUALITY,regime,False,False,-4.72065419085437,39,117,118,18675367
+14,2,Genetic programming,4,VALUE|z_level|cfp|6,VALUE,robust,True,True,6.470534902351406,57,117,118,18675367
+14,2,Genetic programming,5,VALUE|rank_delta|cfp|24,VALUE,robust,True,False,2.8824190285543834,25,117,118,18675367
+14,2,Random,0,MOM|rank_delta|ret|6,MOM,robust,True,True,6.013834517182388,32,117,118,18675367
+14,2,Random,1,LOWVOL|z_neglevel|vol|24,LOWVOL,null,False,False,-4.146987154658356,19,117,118,18675367
+14,2,Random,2,QUALITY|rank_level|gpa|24,QUALITY,null,False,False,-3.1587279148142415,13,117,118,18675367
+14,2,Random,3,MOM|rank_delta|ret|3,MOM,regime,False,False,-4.258422657529915,38,117,118,18675367
+14,2,Random,4,VALUE|z_level|btm|3,VALUE,robust,True,True,6.470534902351406,57,117,118,18675367
+14,2,Random,5,VALUE|rank_delta|btm|12,VALUE,robust,True,False,4.695827585175058,33,117,118,18675367
+14,3,Live LLM,0,VALUE|z_level|btm|6,VALUE,correlated-null,False,False,-4.666340641418866,26,119,120,18675368
+14,3,Live LLM,1,VALUE|z_level|btm|12,VALUE,correlated-null,False,False,-4.025661652367946,20,119,120,18675368
+14,3,Live LLM,2,LOWVOL|neg_level|vol|6,LOWVOL,robust,True,True,6.967797703807901,40,119,120,18675368
+14,3,Live LLM,3,LOWVOL|neg_level|vol|12,LOWVOL,null,False,False,-4.255024338011018,28,119,120,18675368
+14,3,Live LLM,4,MOM|rank_mean|ret|6,MOM,correlated-null,False,False,-4.167194586807989,31,119,120,18675368
+14,3,Live LLM,5,MOM|z_mean|ret|12,MOM,null,False,False,-4.381460448275253,19,119,120,18675368
+14,3,Genetic programming,0,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,null,False,False,-4.764499116810383,18,119,120,18675368
+14,3,Genetic programming,1,MOM|z_mean|ret|6,MOM,null,False,False,-5.683731486201405,18,119,120,18675368
+14,3,Genetic programming,2,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,robust,True,True,6.535536501559056,38,119,120,18675368
+14,3,Genetic programming,3,QUALITY|z_level|roe|12,QUALITY,null,False,False,-4.296984456959059,29,119,120,18675368
+14,3,Genetic programming,4,LOWVOL|neg_mean|vol|12,LOWVOL,robust,True,True,6.631799212160669,35,119,120,18675368
+14,3,Genetic programming,5,QUALITY|rank_level|roe|3,QUALITY,null,False,False,-4.568122400580025,18,119,120,18675368
+14,3,Random,0,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,null,False,False,-5.959568331811099,18,119,120,18675368
+14,3,Random,1,VALUE|rank_delta|btm|3,VALUE,correlated-null,False,False,-4.174751412661511,21,119,120,18675368
+14,3,Random,2,MOM|rank_mean|ret|24,MOM,robust,True,True,6.833201168270854,48,119,120,18675368
+14,3,Random,3,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,null,False,False,-4.652663937631317,51,119,120,18675368
+14,3,Random,4,MOM|z_mean|ret|3,MOM,correlated-null,False,False,-4.167194586807989,31,119,120,18675368
+14,3,Random,5,VALUE|rank_delta|cfp|6,VALUE,regime,False,False,-4.7873049129588,19,119,120,18675368
+15,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,null,False,False,-4.986586048383627,19,121,122,18675369
+15,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,null,False,False,-4.164457184568163,24,121,122,18675369
+15,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,robust,True,True,5.495165895759532,34,121,122,18675369
+15,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-4.113516342782788,20,121,122,18675369
+15,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,correlated-null,False,False,-4.16930085769097,39,121,122,18675369
+15,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,null,False,False,-4.085630192157884,32,121,122,18675369
+15,0,Genetic programming,0,LOWVOL|z_neglevel|vol|24,LOWVOL,correlated-null,False,False,-4.021540431976802,40,121,122,18675369
+15,0,Genetic programming,1,LOWVOL|neg_mean|vol|6,LOWVOL,null,False,False,-4.405892111567075,18,121,122,18675369
+15,0,Genetic programming,2,MOM|z_mean|ret|3,MOM,robust,True,True,5.129847457857219,19,121,122,18675369
+15,0,Genetic programming,3,LOWVOL|neg_level|vol|3,LOWVOL,null,False,False,-4.165569927696562,18,121,122,18675369
+15,0,Genetic programming,4,MOM|z_mean|ret|24,MOM,null,False,False,-4.323408351820801,28,121,122,18675369
+15,0,Genetic programming,5,VALUE|z_level|btm|24,VALUE,null,False,False,-4.090005641390442,26,121,122,18675369
+15,0,Random,0,MOM|rank_mean|ret|12,MOM,null,False,False,-4.976329128763938,29,121,122,18675369
+15,0,Random,1,MOM|rank_mean|ret|6,MOM,null,False,False,-4.091816459453346,24,121,122,18675369
+15,0,Random,2,REVERSAL|neg_delta|ret|24,REVERSAL,robust,True,True,5.1234888981859195,20,121,122,18675369
+15,0,Random,3,VALUE|rank_delta|btm|3,VALUE,null,False,False,-4.621898103605965,24,121,122,18675369
+15,0,Random,4,QUALITY|rank_mean|roe|24,QUALITY,null,False,False,-4.097433925728161,18,121,122,18675369
+15,0,Random,5,QUALITY|z_level|roe|24,QUALITY,null,False,False,-4.002239987656396,23,121,122,18675369
+15,1,Live LLM,0,QUALITY|rank_level|roe|12,QUALITY,null,False,False,-4.037280484787959,23,123,124,18675370
+15,1,Live LLM,1,QUALITY|rank_level|gpa|3,QUALITY,correlated-null,False,False,-4.22003465667781,20,123,124,18675370
+15,1,Live LLM,2,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-4.117658316155449,18,123,124,18675370
+15,1,Live LLM,3,QUALITY|rank_level|roe|3,QUALITY,null,False,False,-4.229458359621162,27,123,124,18675370
+15,1,Live LLM,4,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,regime,False,False,-4.083527474332321,21,123,124,18675370
+15,1,Live LLM,5,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,null,False,False,-4.701698947574964,30,123,124,18675370
+15,1,Genetic programming,0,VALUE|z_level|cfp|24,VALUE,null,False,False,-4.017281735986911,41,123,124,18675370
+15,1,Genetic programming,1,MOM|z_mean|ret|12,MOM,correlated-null,False,False,-4.649156724877833,20,123,124,18675370
+15,1,Genetic programming,2,QUALITY|z_level|gpa|12,QUALITY,correlated-null,False,False,-4.661069896800905,18,123,124,18675370
+15,1,Genetic programming,3,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-4.042603727040968,26,123,124,18675370
+15,1,Genetic programming,4,VALUE|z_level|btm|3,VALUE,regime,False,False,-4.799678205466725,18,123,124,18675370
+15,1,Genetic programming,5,MOM|rank_delta|ret|24,MOM,null,False,False,-4.189289166985208,19,123,124,18675370
+15,1,Random,0,QUALITY|z_level|roe|3,QUALITY,null,False,False,-4.037280484787959,23,123,124,18675370
+15,1,Random,1,MOM|rank_mean|ret|3,MOM,correlated-null,False,False,-4.036659253169166,18,123,124,18675370
+15,1,Random,2,VALUE|rank_delta|cfp|12,VALUE,correlated-null,False,False,-6.224851992479094,18,123,124,18675370
+15,1,Random,3,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-4.092448358342421,20,123,124,18675370
+15,1,Random,4,REVERSAL|z_negmean|ret|6,REVERSAL,robust,True,True,7.106240563823564,39,123,124,18675370
+15,1,Random,5,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,null,False,False,-4.238246249662565,29,123,124,18675370
+15,2,Live LLM,0,QUALITY|rank_level|gpa|24,QUALITY,null,False,False,-4.37793030400985,20,125,126,18675371
+15,2,Live LLM,1,QUALITY|z_level|roe|3,QUALITY,null,False,False,-4.307809440332974,18,125,126,18675371
+15,2,Live LLM,2,QUALITY|z_level|roe|6,QUALITY,null,False,False,-4.596446463763626,27,125,126,18675371
+15,2,Live LLM,3,QUALITY|z_level|roe|12,QUALITY,correlated-null,False,False,-4.572794117043293,28,125,126,18675371
+15,2,Live LLM,4,QUALITY|rank_level|gpa|12,QUALITY,null,False,False,-4.962881566918873,18,125,126,18675371
+15,2,Live LLM,5,QUALITY|rank_level|gpa|6,QUALITY,robust,True,True,7.191890501264383,45,125,126,18675371
+15,2,Genetic programming,0,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,null,False,False,-4.246889691969427,32,125,126,18675371
+15,2,Genetic programming,1,VALUE|rank_level|btm|3,VALUE,null,False,False,-3.486183682181127,18,125,126,18675371
+15,2,Genetic programming,2,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,null,False,False,-4.218801620601295,24,125,126,18675371
+15,2,Genetic programming,3,LOWVOL|neg_level|vol|24,LOWVOL,robust,True,True,6.996595505309051,51,125,126,18675371
+15,2,Genetic programming,4,VALUE|rank_level|btm|24,VALUE,null,False,False,-5.054202934473362,17,125,126,18675371
+15,2,Genetic programming,5,MOM|rank_delta|ret|6,MOM,robust,True,True,7.1399995210072005,48,125,126,18675371
+15,2,Random,0,VALUE|rank_level|btm|12,VALUE,null,False,False,-4.287860118988449,18,125,126,18675371
+15,2,Random,1,REVERSAL|z_negmean|ret|3,REVERSAL,robust,True,False,5.851649968792588,60,125,126,18675371
+15,2,Random,2,REVERSAL|neg_mean|ret|3,REVERSAL,correlated-null,False,False,-4.0860437384727994,18,125,126,18675371
+15,2,Random,3,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,correlated-null,False,False,-5.540374857400367,18,125,126,18675371
+15,2,Random,4,QUALITY|rank_level|roe|6,QUALITY,null,False,False,-4.131933594093186,18,125,126,18675371
+15,2,Random,5,REVERSAL|neg_delta|ret|12,REVERSAL,robust,True,False,6.3889912301422,60,125,126,18675371
+15,3,Live LLM,0,QUALITY|z_level|gpa|6,QUALITY,null,False,False,-4.528516168569974,39,127,128,18675372
+15,3,Live LLM,1,QUALITY|z_level|gpa|12,QUALITY,null,False,False,-4.151815918483807,19,127,128,18675372
+15,3,Live LLM,2,QUALITY|z_level|roe|24,QUALITY,null,False,False,-4.604181081986153,19,127,128,18675372
+15,3,Live LLM,3,LOWVOL|z_neglevel|vol|3,LOWVOL,correlated-null,False,False,-4.539155074870656,19,127,128,18675372
+15,3,Live LLM,4,LOWVOL|z_neglevel|vol|6,LOWVOL,null,False,False,-4.137938191431004,23,127,128,18675372
+15,3,Live LLM,5,REVERSAL|neg_mean|ret|12,REVERSAL,correlated-null,False,False,-4.053045317847683,19,127,128,18675372
+15,3,Genetic programming,0,LOWVOL|neg_mean|vol|3,LOWVOL,null,False,False,-4.430707846290343,29,127,128,18675372
+15,3,Genetic programming,1,LOWVOL|neg_mean|vol|12,LOWVOL,correlated-null,False,False,0.72511806905033,60,127,128,18675372
+15,3,Genetic programming,2,REVERSAL|neg_mean|ret|12,REVERSAL,correlated-null,False,False,-4.1665391526069,25,127,128,18675372
+15,3,Genetic programming,3,VALUE|rank_delta|btm|24,VALUE,null,False,False,-4.26712895027758,29,127,128,18675372
+15,3,Genetic programming,4,MOM|rank_mean|ret|24,MOM,null,False,False,-4.3688657202007555,31,127,128,18675372
+15,3,Genetic programming,5,MOM|rank_mean|ret|6,MOM,null,False,False,-5.272756421212749,17,127,128,18675372
+15,3,Random,0,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,null,False,False,-4.354491911602274,31,127,128,18675372
+15,3,Random,1,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,null,False,False,-4.450179277252927,18,127,128,18675372
+15,3,Random,2,QUALITY|rank_level|roe|12,QUALITY,null,False,False,-4.604181081986153,19,127,128,18675372
+15,3,Random,3,LOWVOL|neg_mean|vol|3,LOWVOL,correlated-null,False,False,-4.539155074870656,19,127,128,18675372
+15,3,Random,4,VALUE|rank_delta|cfp|3,VALUE,null,False,False,-4.268343078771922,29,127,128,18675372
+15,3,Random,5,REVERSAL|z_negmean|ret|12,REVERSAL,correlated-null,False,False,-4.053045317847683,19,127,128,18675372
+16,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,robust,True,True,3.8115472690556285,20,129,130,18675373
+16,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,correlated-null,False,False,-4.447182168620427,18,129,130,18675373
+16,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,correlated-null,False,False,-4.3372085821544015,19,129,130,18675373
+16,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,regime,False,False,-4.342281152364357,20,129,130,18675373
+16,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,correlated-null,False,False,-4.170692744575863,38,129,130,18675373
+16,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,regime,False,False,-5.638704198980007,18,129,130,18675373
+16,0,Genetic programming,0,VALUE|rank_delta|cfp|24,VALUE,null,False,False,-4.232295995129401,20,129,130,18675373
+16,0,Genetic programming,1,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,regime,False,False,-4.840607906457271,26,129,130,18675373
+16,0,Genetic programming,2,VALUE|z_level|cfp|3,VALUE,correlated-null,False,False,-4.058523927456887,18,129,130,18675373
+16,0,Genetic programming,3,VALUE|rank_delta|btm|6,VALUE,regime,False,False,-4.334587995270039,20,129,130,18675373
+16,0,Genetic programming,4,VALUE|z_level|cfp|6,VALUE,correlated-null,False,False,-4.170692744575863,38,129,130,18675373
+16,0,Genetic programming,5,LOWVOL|z_neglevel|vol|24,LOWVOL,correlated-null,False,False,-4.07526881728086,20,129,130,18675373
+16,0,Random,0,QUALITY|z_level|roe|12,QUALITY,null,False,False,-6.006732216310789,18,129,130,18675373
+16,0,Random,1,QUALITY|rank_mean|roe|24,QUALITY,correlated-null,False,False,-4.318973632108118,20,129,130,18675373
+16,0,Random,2,LOWVOL|neg_level|vol|6,LOWVOL,correlated-null,False,False,-4.209312563808713,19,129,130,18675373
+16,0,Random,3,VALUE|z_level|btm|12,VALUE,regime,False,False,-4.089606672190346,25,129,130,18675373
+16,0,Random,4,REVERSAL|neg_delta|ret|6,REVERSAL,correlated-null,False,False,-4.170692744575863,38,129,130,18675373
+16,0,Random,5,LOWVOL|neg_mean|vol|24,LOWVOL,correlated-null,False,False,-4.639535654720025,19,129,130,18675373
+16,1,Live LLM,0,MOM|rank_mean|ret|6,MOM,correlated-null,False,False,-1.356625763871409,52,131,132,18675374
+16,1,Live LLM,1,REVERSAL|neg_mean|ret|6,REVERSAL,robust,True,True,5.934210109563026,38,131,132,18675374
+16,1,Live LLM,2,REVERSAL|neg_mean|ret|12,REVERSAL,null,False,False,-1.9404171102664713,13,131,132,18675374
+16,1,Live LLM,3,REVERSAL|neg_delta|ret|3,REVERSAL,correlated-null,False,False,-4.004557392781264,42,131,132,18675374
+16,1,Live LLM,4,QUALITY|rank_level|roe|6,QUALITY,null,False,False,-4.009546480938055,21,131,132,18675374
+16,1,Live LLM,5,VALUE|rank_level|btm|6,VALUE,regime,False,False,-1.3771028931346847,26,131,132,18675374
+16,1,Genetic programming,0,REVERSAL|z_negmean|ret|6,REVERSAL,null,False,False,-5.897072258027862,18,131,132,18675374
+16,1,Genetic programming,1,MOM|rank_delta|ret|3,MOM,robust,True,True,7.102758582224369,32,131,132,18675374
+16,1,Genetic programming,2,QUALITY|z_level|roe|24,QUALITY,null,False,False,-4.090943779288431,24,131,132,18675374
+16,1,Genetic programming,3,REVERSAL|neg_mean|ret|24,REVERSAL,correlated-null,False,False,-4.377250088228941,37,131,132,18675374
+16,1,Genetic programming,4,MOM|rank_delta|ret|24,MOM,robust,True,True,7.074709670477538,34,131,132,18675374
+16,1,Genetic programming,5,QUALITY|z_level|gpa|3,QUALITY,regime,False,False,-4.932570337644599,34,131,132,18675374
+16,1,Random,0,REVERSAL|z_negmean|ret|24,REVERSAL,null,False,False,-6.867384541637774,18,131,132,18675374
+16,1,Random,1,QUALITY|z_level|roe|24,QUALITY,robust,True,True,6.666917457045316,39,131,132,18675374
+16,1,Random,2,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,null,False,False,-4.008859764345068,22,131,132,18675374
+16,1,Random,3,QUALITY|rank_mean|gpa|12,QUALITY,correlated-null,False,False,-4.742501448809745,42,131,132,18675374
+16,1,Random,4,VALUE|rank_delta|cfp|24,VALUE,null,False,False,-3.4936548137963648,27,131,132,18675374
+16,1,Random,5,VALUE|rank_level|btm|6,VALUE,regime,False,False,-4.149432590796538,32,131,132,18675374
+16,2,Live LLM,0,MOM|rank_mean|ret|3,MOM,regime,False,False,-4.045566987263696,33,133,134,18675375
+16,2,Live LLM,1,MOM|z_mean|ret|6,MOM,robust,True,True,6.363029662012459,50,133,134,18675375
+16,2,Live LLM,2,REVERSAL|neg_delta|ret|12,REVERSAL,correlated-null,False,False,-3.1503959785007027,18,133,134,18675375
+16,2,Live LLM,3,REVERSAL|neg_delta|ret|24,REVERSAL,null,False,False,-2.1671415674540926,13,133,134,18675375
+16,2,Live LLM,4,VALUE|rank_level|cfp|12,VALUE,regime,False,False,-4.3006001413500305,46,133,134,18675375
+16,2,Genetic programming,0,VALUE|rank_level|btm|3,VALUE,null,False,False,-0.6102447177467694,22,133,134,18675375
+16,2,Genetic programming,1,QUALITY|rank_mean|gpa|12,QUALITY,correlated-null,False,False,-1.6174990546292878,17,133,134,18675375
+16,2,Genetic programming,2,LOWVOL|neg_mean|vol|6,LOWVOL,correlated-null,False,False,-4.522149281092757,32,133,134,18675375
+16,2,Genetic programming,3,VALUE|rank_level|btm|6,VALUE,null,False,False,-4.153006301365884,31,133,134,18675375
+16,2,Genetic programming,4,VALUE|rank_level|btm|24,VALUE,regime,False,False,-4.265278054539866,42,133,134,18675375
+16,2,Genetic programming,5,VALUE|rank_delta|btm|24,VALUE,regime,False,False,-4.2672405973382,48,133,134,18675375
+16,2,Random,0,QUALITY|rank_mean|gpa|6,QUALITY,null,False,False,-4.106040202691991,23,133,134,18675375
+16,2,Random,1,REVERSAL|neg_mean|ret|6,REVERSAL,correlated-null,False,False,-4.51536220306739,18,133,134,18675375
+16,2,Random,2,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-4.346855638795762,29,133,134,18675375
+16,2,Random,3,REVERSAL|neg_delta|ret|24,REVERSAL,null,False,False,-4.281381046304358,33,133,134,18675375
+16,2,Random,4,MOM|z_mean|ret|24,MOM,robust,True,True,7.046009748579884,44,133,134,18675375
+16,2,Random,5,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,robust,True,True,7.353807735725519,28,133,134,18675375
+16,3,Live LLM,0,MOM|z_mean|ret|24,MOM,regime,False,False,-5.077670979405776,18,135,136,18675376
+16,3,Live LLM,1,REVERSAL|z_negmean|ret|6,REVERSAL,null,False,False,-5.6524723687284455,18,135,136,18675376
+16,3,Live LLM,2,REVERSAL|z_negmean|ret|3,REVERSAL,null,False,False,-4.0246887510389,28,135,136,18675376
+16,3,Live LLM,3,VALUE|rank_level|cfp|6,VALUE,correlated-null,False,False,-4.44634904934603,28,135,136,18675376
+16,3,Live LLM,4,QUALITY|rank_level|gpa|6,QUALITY,null,False,False,-4.637370726471557,34,135,136,18675376
+16,3,Live LLM,5,REVERSAL|neg_delta|ret|6,REVERSAL,null,False,False,-4.02241704158109,18,135,136,18675376
+16,3,Genetic programming,0,VALUE|rank_delta|cfp|3,VALUE,null,False,False,-5.176625681256315,18,135,136,18675376
+16,3,Genetic programming,1,MOM|z_mean|ret|24,MOM,correlated-null,False,False,-4.5156829753024486,25,135,136,18675376
+16,3,Genetic programming,2,QUALITY|z_level|roe|6,QUALITY,null,False,False,-4.138889999308552,24,135,136,18675376
+16,3,Genetic programming,3,MOM|z_mean|ret|3,MOM,robust,True,True,7.779182119929911,28,135,136,18675376
+16,3,Genetic programming,4,QUALITY|rank_mean|roe|24,QUALITY,null,False,False,-4.548339563559182,28,135,136,18675376
+16,3,Genetic programming,5,QUALITY|rank_level|roe|3,QUALITY,null,False,False,-4.045956999544849,21,135,136,18675376
+16,3,Random,0,QUALITY|rank_level|gpa|24,QUALITY,null,False,False,-5.131717213367475,26,135,136,18675376
+16,3,Random,1,QUALITY|rank_level|gpa|6,QUALITY,null,False,False,-5.9202165499678445,18,135,136,18675376
+16,3,Random,2,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,null,False,False,-4.145172346117427,26,135,136,18675376
+16,3,Random,3,QUALITY|rank_level|roe|3,QUALITY,correlated-null,False,False,-4.088168766733864,35,135,136,18675376
+16,3,Random,4,VALUE|rank_level|btm|12,VALUE,null,False,False,-4.273476966271566,33,135,136,18675376
+16,3,Random,5,VALUE|rank_level|cfp|3,VALUE,null,False,False,-4.7610506848036,18,135,136,18675376
+17,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,null,False,False,-4.9970556070087015,18,137,138,18675377
+17,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,correlated-null,False,False,-5.551243805813289,18,137,138,18675377
+17,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-4.116051528117977,28,137,138,18675377
+17,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,regime,False,False,-4.241440757698256,19,137,138,18675377
+17,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,null,False,False,-4.062779080814327,20,137,138,18675377
+17,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,correlated-null,False,False,-5.140903063366975,48,137,138,18675377
+17,0,Genetic programming,0,VALUE|rank_level|cfp|3,VALUE,null,False,False,-4.155521480762824,20,137,138,18675377
+17,0,Genetic programming,1,REVERSAL|z_negmean|ret|12,REVERSAL,null,False,False,-6.103190948715078,18,137,138,18675377
+17,0,Genetic programming,2,VALUE|rank_level|btm|6,VALUE,null,False,False,-4.093719065364732,36,137,138,18675377
+17,0,Genetic programming,3,VALUE|rank_delta|cfp|12,VALUE,robust,True,True,5.991473685858422,31,137,138,18675377
+17,0,Genetic programming,4,MOM|rank_mean|ret|12,MOM,correlated-null,False,False,-2.8801278410829836,27,137,138,18675377
+17,0,Genetic programming,5,QUALITY|rank_mean|gpa|24,QUALITY,correlated-null,False,False,-5.140903063366975,48,137,138,18675377
+17,0,Random,0,MOM|rank_mean|ret|24,MOM,null,False,False,-4.28850391852295,26,137,138,18675377
+17,0,Random,1,REVERSAL|neg_mean|ret|24,REVERSAL,null,False,False,-5.3395338441187885,18,137,138,18675377
+17,0,Random,2,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-4.140995202976468,29,137,138,18675377
+17,0,Random,3,MOM|z_mean|ret|24,MOM,robust,True,True,5.479480679823822,29,137,138,18675377
+17,0,Random,4,VALUE|z_level|btm|12,VALUE,correlated-null,False,False,-2.3567751447966225,32,137,138,18675377
+17,0,Random,5,LOWVOL|z_neglevel|vol|24,LOWVOL,correlated-null,False,False,-5.140903063366975,48,137,138,18675377
+17,1,Live LLM,0,REVERSAL|neg_mean|ret|6,REVERSAL,correlated-null,False,False,-5.005436022664071,18,139,140,18675378
+17,1,Live LLM,1,QUALITY|rank_level|roe|12,QUALITY,regime,False,False,-4.37413970447892,46,139,140,18675378
+17,1,Live LLM,2,QUALITY|rank_level|gpa|12,QUALITY,null,False,False,-2.448286824358596,22,139,140,18675378
+17,1,Live LLM,3,LOWVOL|neg_level|vol|12,LOWVOL,regime,False,False,-1.8992446755506294,58,139,140,18675378
+17,1,Live LLM,4,MOM|rank_mean|ret|12,MOM,regime,False,False,-2.9042559965652113,12,139,140,18675378
+17,1,Live LLM,5,VALUE|rank_level|btm|12,VALUE,robust,True,True,7.5709826041246,36,139,140,18675378
+17,1,Genetic programming,0,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,correlated-null,False,False,-4.215985600545434,27,139,140,18675378
+17,1,Genetic programming,1,VALUE|rank_level|btm|12,VALUE,robust,True,True,5.994500231845033,23,139,140,18675378
+17,1,Genetic programming,2,VALUE|rank_delta|btm|3,VALUE,null,False,False,-4.730251728814727,20,139,140,18675378
+17,1,Genetic programming,3,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,regime,False,False,0.945012538188774,60,139,140,18675378
+17,1,Genetic programming,4,LOWVOL|neg_mean|vol|24,LOWVOL,null,False,False,-4.988025928598175,35,139,140,18675378
+17,1,Genetic programming,5,LOWVOL|neg_level|vol|24,LOWVOL,regime,False,False,-4.127021571610005,25,139,140,18675378
+17,1,Random,0,QUALITY|rank_mean|gpa|12,QUALITY,correlated-null,False,False,-4.312045240546904,24,139,140,18675378
+17,1,Random,1,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,regime,False,False,-4.43136969049289,32,139,140,18675378
+17,1,Random,2,LOWVOL|z_neglevel|vol|12,LOWVOL,null,False,False,-4.146198418588565,31,139,140,18675378
+17,1,Random,3,VALUE|rank_level|cfp|6,VALUE,robust,True,True,6.707399018029404,22,139,140,18675378
+17,1,Random,4,LOWVOL|neg_level|vol|6,LOWVOL,null,False,False,-4.871687222458261,31,139,140,18675378
+17,1,Random,5,MOM|rank_delta|ret|3,MOM,robust,True,True,6.850685608666471,30,139,140,18675378
+17,2,Live LLM,0,VALUE|rank_level|btm|3,VALUE,null,False,False,-4.395880834227092,28,141,142,18675379
+17,2,Live LLM,1,VALUE|rank_level|cfp|6,VALUE,robust,True,True,7.05647272995296,36,141,142,18675379
+17,2,Live LLM,2,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-4.432651932366899,33,141,142,18675379
+17,2,Live LLM,3,MOM|rank_mean|ret|6,MOM,robust,True,True,7.116643139649244,24,141,142,18675379
+17,2,Genetic programming,0,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,null,False,False,-4.56662104632909,18,141,142,18675379
+17,2,Genetic programming,1,VALUE|z_level|cfp|24,VALUE,robust,True,True,6.673703646814687,32,141,142,18675379
+17,2,Genetic programming,2,MOM|rank_mean|ret|6,MOM,robust,True,True,6.556529547419031,25,141,142,18675379
+17,2,Genetic programming,3,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,robust,True,True,6.728100639625344,21,141,142,18675379
+17,2,Genetic programming,4,QUALITY|rank_mean|gpa|12,QUALITY,null,False,False,-4.059237992037017,31,141,142,18675379
+17,2,Genetic programming,5,VALUE|rank_level|cfp|6,VALUE,robust,True,True,6.886541889059718,30,141,142,18675379
+17,2,Random,0,VALUE|z_level|cfp|6,VALUE,null,False,False,-3.761682594634053,14,141,142,18675379
+17,2,Random,1,QUALITY|rank_level|gpa|24,QUALITY,regime,False,False,-4.57589930090935,56,141,142,18675379
+17,2,Random,2,LOWVOL|neg_mean|vol|12,LOWVOL,correlated-null,False,False,-4.585093259404516,48,141,142,18675379
+17,2,Random,3,QUALITY|rank_mean|roe|3,QUALITY,robust,True,True,6.308592999621084,22,141,142,18675379
+17,2,Random,4,VALUE|z_level|cfp|3,VALUE,correlated-null,False,False,-4.157640926172805,18,141,142,18675379
+17,2,Random,5,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,correlated-null,False,False,-2.7979294771447463,34,141,142,18675379
+17,3,Live LLM,0,VALUE|rank_level|cfp|24,VALUE,null,False,False,-2.6374974245150953,12,143,144,18675380
+17,3,Live LLM,1,VALUE|rank_level|cfp|12,VALUE,robust,True,True,6.573387225597734,45,143,144,18675380
+17,3,Live LLM,2,VALUE|rank_level|cfp|3,VALUE,robust,True,False,4.861972649892343,51,143,144,18675380
+17,3,Live LLM,3,MOM|z_mean|ret|12,MOM,robust,True,True,6.8814898697874725,24,143,144,18675380
+17,3,Live LLM,4,MOM|z_mean|ret|6,MOM,regime,False,False,-4.699435247102475,28,143,144,18675380
+17,3,Genetic programming,0,VALUE|z_level|btm|3,VALUE,null,False,False,-3.68822223288846,18,143,144,18675380
+17,3,Genetic programming,1,QUALITY|rank_mean|roe|6,QUALITY,correlated-null,False,False,-4.035814452663664,47,143,144,18675380
+17,3,Genetic programming,2,VALUE|rank_delta|btm|12,VALUE,robust,True,True,6.599953562315802,53,143,144,18675380
+17,3,Genetic programming,3,VALUE|rank_delta|btm|24,VALUE,regime,False,False,-2.7479220557164052,17,143,144,18675380
+17,3,Genetic programming,4,LOWVOL|neg_mean|vol|12,LOWVOL,null,False,False,-4.1511229118684545,33,143,144,18675380
+17,3,Genetic programming,5,VALUE|rank_level|btm|24,VALUE,null,False,False,-4.018570291852758,24,143,144,18675380
+17,3,Random,0,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-5.759641837816493,18,143,144,18675380
+17,3,Random,1,REVERSAL|z_negmean|ret|24,REVERSAL,correlated-null,False,False,-4.035814452663664,47,143,144,18675380
+17,3,Random,2,MOM|rank_delta|ret|6,MOM,robust,True,True,6.938691139691549,53,143,144,18675380
+17,3,Random,3,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,correlated-null,False,False,-3.0064608013131613,17,143,144,18675380
+17,3,Random,4,VALUE|rank_level|btm|12,VALUE,correlated-null,False,False,-2.373081926706068,31,143,144,18675380
+17,3,Random,5,VALUE|rank_level|btm|6,VALUE,null,False,False,-4.801715558891625,25,143,144,18675380
+18,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,null,False,False,-4.017316017689656,32,145,146,18675381
+18,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,correlated-null,False,False,-4.081775073893456,18,145,146,18675381
+18,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,correlated-null,False,False,-4.436697847079626,29,145,146,18675381
+18,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-4.020316737462811,18,145,146,18675381
+18,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,robust,True,True,5.847752332896406,23,145,146,18675381
+18,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,correlated-null,False,False,-4.115598972708203,40,145,146,18675381
+18,0,Genetic programming,0,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-4.419544917803728,18,145,146,18675381
+18,0,Genetic programming,1,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,robust,True,True,4.959170273672228,17,145,146,18675381
+18,0,Genetic programming,2,LOWVOL|z_neglevel|vol|3,LOWVOL,correlated-null,False,False,-4.095785096303148,28,145,146,18675381
+18,0,Genetic programming,3,VALUE|rank_level|btm|12,VALUE,null,False,False,-4.355049717289097,18,145,146,18675381
+18,0,Genetic programming,4,QUALITY|rank_level|gpa|24,QUALITY,correlated-null,False,False,-4.054838930876314,35,145,146,18675381
+18,0,Genetic programming,5,LOWVOL|neg_mean|vol|12,LOWVOL,null,False,False,-4.026091039270593,38,145,146,18675381
+18,0,Random,0,VALUE|rank_level|cfp|24,VALUE,null,False,False,-4.153214888518717,31,145,146,18675381
+18,0,Random,1,VALUE|z_level|btm|3,VALUE,correlated-null,False,False,-4.794832115853281,18,145,146,18675381
+18,0,Random,2,LOWVOL|neg_mean|vol|24,LOWVOL,correlated-null,False,False,-4.23949196973007,38,145,146,18675381
+18,0,Random,3,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,correlated-null,False,False,-5.6391259614722244,18,145,146,18675381
+18,0,Random,4,MOM|rank_delta|ret|24,MOM,correlated-null,False,False,-4.225807319828869,18,145,146,18675381
+18,0,Random,5,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,correlated-null,False,False,-4.115598972708203,40,145,146,18675381
+18,1,Live LLM,0,REVERSAL|neg_mean|ret|6,REVERSAL,regime,False,False,-4.783960974408454,35,147,148,18675382
+18,1,Live LLM,1,REVERSAL|neg_mean|ret|12,REVERSAL,robust,True,True,6.400141804355109,28,147,148,18675382
+18,1,Live LLM,2,REVERSAL|neg_delta|ret|3,REVERSAL,correlated-null,False,False,-4.070368573906985,41,147,148,18675382
+18,1,Live LLM,3,MOM|rank_mean|ret|6,MOM,regime,False,False,-4.56275372284593,18,147,148,18675382
+18,1,Live LLM,4,MOM|rank_mean|ret|12,MOM,null,False,False,-4.074982511832813,26,147,148,18675382
+18,1,Live LLM,5,REVERSAL|neg_mean|ret|3,REVERSAL,null,False,False,-4.113067130749165,22,147,148,18675382
+18,1,Genetic programming,0,MOM|rank_delta|ret|12,MOM,correlated-null,False,False,-0.3218200630810768,52,147,148,18675382
+18,1,Genetic programming,1,QUALITY|z_level|gpa|3,QUALITY,robust,True,True,6.484334319245914,28,147,148,18675382
+18,1,Genetic programming,2,REVERSAL|neg_mean|ret|3,REVERSAL,correlated-null,False,False,-4.511814426748902,24,147,148,18675382
+18,1,Genetic programming,3,VALUE|rank_delta|btm|3,VALUE,regime,False,False,-4.776291061884978,18,147,148,18675382
+18,1,Genetic programming,4,MOM|rank_delta|ret|24,MOM,null,False,False,-4.805173557669491,16,147,148,18675382
+18,1,Genetic programming,5,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,correlated-null,False,False,-4.577286360696329,54,147,148,18675382
+18,1,Random,0,VALUE|z_level|cfp|6,VALUE,correlated-null,False,False,-4.16759911480783,32,147,148,18675382
+18,1,Random,1,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,robust,True,True,7.663402979636199,32,147,148,18675382
+18,1,Random,2,MOM|rank_delta|ret|3,MOM,null,False,False,-4.237895866062166,28,147,148,18675382
+18,1,Random,3,MOM|rank_delta|ret|6,MOM,regime,False,False,-5.986296552018914,18,147,148,18675382
+18,1,Random,4,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-4.028729304158069,18,147,148,18675382
+18,1,Random,5,VALUE|rank_delta|cfp|24,VALUE,null,False,False,-4.369668000958152,28,147,148,18675382
+18,2,Live LLM,0,REVERSAL|neg_delta|ret|6,REVERSAL,null,False,False,-4.26737330594859,23,149,150,18675383
+18,2,Live LLM,1,REVERSAL|neg_delta|ret|12,REVERSAL,null,False,False,-6.2152455992338105,18,149,150,18675383
+18,2,Live LLM,2,REVERSAL|neg_delta|ret|24,REVERSAL,robust,True,True,6.71164437424967,38,149,150,18675383
+18,2,Live LLM,3,REVERSAL|z_negmean|ret|3,REVERSAL,robust,True,True,6.884361992835602,27,149,150,18675383
+18,2,Live LLM,4,LOWVOL|neg_level|vol|3,LOWVOL,regime,False,False,-4.866454955216936,26,149,150,18675383
+18,2,Live LLM,5,LOWVOL|neg_level|vol|6,LOWVOL,null,False,False,-4.146866106704277,22,149,150,18675383
+18,2,Genetic programming,0,LOWVOL|neg_level|vol|6,LOWVOL,null,False,False,-5.134949329307278,18,149,150,18675383
+18,2,Genetic programming,1,MOM|rank_delta|ret|3,MOM,null,False,False,-3.380830422737171,28,149,150,18675383
+18,2,Genetic programming,2,REVERSAL|neg_mean|ret|12,REVERSAL,robust,True,True,6.71164437424967,38,149,150,18675383
+18,2,Genetic programming,3,MOM|z_mean|ret|3,MOM,regime,False,False,-4.013183041384545,40,149,150,18675383
+18,2,Genetic programming,4,LOWVOL|neg_mean|vol|3,LOWVOL,regime,False,False,-4.866454955216936,26,149,150,18675383
+18,2,Genetic programming,5,LOWVOL|neg_level|vol|12,LOWVOL,null,False,False,-4.146866106704277,22,149,150,18675383
+18,2,Random,0,QUALITY|z_level|roe|6,QUALITY,null,False,False,-4.186537035111105,49,149,150,18675383
+18,2,Random,1,VALUE|rank_level|cfp|6,VALUE,null,False,False,-3.9858314309461225,24,149,150,18675383
+18,2,Random,2,QUALITY|rank_mean|roe|3,QUALITY,regime,False,False,-4.312054222635295,19,149,150,18675383
+18,2,Random,3,QUALITY|rank_level|roe|3,QUALITY,regime,False,False,-4.026917528018715,40,149,150,18675383
+18,2,Random,4,VALUE|z_level|btm|12,VALUE,regime,False,False,-4.362202770820537,28,149,150,18675383
+18,2,Random,5,VALUE|rank_level|btm|3,VALUE,null,False,False,-2.8133254529859064,32,149,150,18675383
+18,3,Live LLM,0,REVERSAL|z_negmean|ret|6,REVERSAL,null,False,False,-2.7953448816006947,16,151,152,18675384
+18,3,Live LLM,1,REVERSAL|z_negmean|ret|12,REVERSAL,correlated-null,False,False,-4.3064150398417596,18,151,152,18675384
+18,3,Live LLM,2,REVERSAL|z_negmean|ret|24,REVERSAL,null,False,False,-4.3785254815712165,19,151,152,18675384
+18,3,Live LLM,3,VALUE|rank_level|btm|3,VALUE,correlated-null,False,False,-4.071065767435514,56,151,152,18675384
+18,3,Live LLM,4,VALUE|rank_level|btm|6,VALUE,correlated-null,False,False,-0.7894445569286979,47,151,152,18675384
+18,3,Live LLM,5,VALUE|rank_level|btm|12,VALUE,null,False,False,-4.056916805969282,36,151,152,18675384
+18,3,Genetic programming,0,QUALITY|z_level|roe|3,QUALITY,null,False,False,-1.963072565894724,6,151,152,18675384
+18,3,Genetic programming,1,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,robust,True,True,6.7137082523406235,49,151,152,18675384
+18,3,Genetic programming,2,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,correlated-null,False,False,-3.111697603429302,24,151,152,18675384
+18,3,Genetic programming,3,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,robust,True,False,4.887907023732562,58,151,152,18675384
+18,3,Genetic programming,4,VALUE|rank_level|cfp|24,VALUE,correlated-null,False,False,0.6371789204684568,49,151,152,18675384
+18,3,Genetic programming,5,QUALITY|rank_mean|roe|3,QUALITY,null,False,False,-1.7459318557782164,6,151,152,18675384
+18,3,Random,0,QUALITY|z_level|gpa|12,QUALITY,null,False,False,-4.359692783972956,21,151,152,18675384
+18,3,Random,1,QUALITY|rank_level|roe|6,QUALITY,null,False,False,-4.4618224304989855,19,151,152,18675384
+18,3,Random,2,VALUE|rank_level|cfp|12,VALUE,null,False,False,-4.054892869954468,18,151,152,18675384
+18,3,Random,3,MOM|rank_mean|ret|12,MOM,correlated-null,False,False,-4.071065767435514,56,151,152,18675384
+18,3,Random,4,MOM|z_mean|ret|24,MOM,correlated-null,False,False,-1.2094546451574841,49,151,152,18675384
+18,3,Random,5,LOWVOL|z_neglevel|vol|6,LOWVOL,null,False,False,-2.149597301286979,29,151,152,18675384
+19,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,null,False,False,-4.464190847118601,21,153,154,18675385
+19,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,null,False,False,-1.5429519932529239,58,153,154,18675385
+19,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-4.000564595799034,43,153,154,18675385
+19,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-3.1179004066038107,20,153,154,18675385
+19,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,regime,False,False,-4.1082202263832395,26,153,154,18675385
+19,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,null,False,False,-4.462238250362302,24,153,154,18675385
+19,0,Genetic programming,0,QUALITY|rank_mean|gpa|3,QUALITY,null,False,False,-4.378620608686951,25,153,154,18675385
+19,0,Genetic programming,1,LOWVOL|neg_mean|vol|3,LOWVOL,null,False,False,-4.233037012893531,32,153,154,18675385
+19,0,Genetic programming,2,QUALITY|z_level|roe|12,QUALITY,null,False,False,-4.0514184725301465,21,153,154,18675385
+19,0,Genetic programming,3,VALUE|rank_level|cfp|6,VALUE,correlated-null,False,False,-4.21226232673984,22,153,154,18675385
+19,0,Genetic programming,4,LOWVOL|neg_level|vol|24,LOWVOL,robust,True,True,6.137204936546423,40,153,154,18675385
+19,0,Genetic programming,5,LOWVOL|neg_mean|vol|12,LOWVOL,null,False,False,-5.33871986500346,18,153,154,18675385
+19,0,Random,0,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-4.557729902029266,35,153,154,18675385
+19,0,Random,1,QUALITY|rank_level|gpa|24,QUALITY,null,False,False,-4.137877129300307,42,153,154,18675385
+19,0,Random,2,VALUE|rank_delta|btm|6,VALUE,correlated-null,False,False,-4.312697944164021,18,153,154,18675385
+19,0,Random,3,VALUE|rank_delta|cfp|6,VALUE,correlated-null,False,False,-4.21226232673984,22,153,154,18675385
+19,0,Random,4,VALUE|rank_level|btm|24,VALUE,robust,True,True,6.021126447278099,27,153,154,18675385
+19,0,Random,5,LOWVOL|neg_mean|vol|12,LOWVOL,null,False,False,-4.208304831775232,23,153,154,18675385
+19,1,Live LLM,0,VALUE|rank_level|btm|6,VALUE,robust,True,False,4.608553804570253,19,155,156,18675386
+19,1,Live LLM,1,VALUE|rank_level|cfp|3,VALUE,robust,True,False,4.49673800822644,26,155,156,18675386
+19,1,Live LLM,2,LOWVOL|neg_level|vol|6,LOWVOL,robust,True,True,6.8230784515094465,50,155,156,18675386
+19,1,Live LLM,3,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-4.842037202875397,26,155,156,18675386
+19,1,Live LLM,4,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-4.3035985396114285,32,155,156,18675386
+19,1,Live LLM,5,MOM|rank_mean|ret|6,MOM,robust,True,True,7.219869538766092,35,155,156,18675386
+19,1,Genetic programming,0,MOM|z_mean|ret|6,MOM,correlated-null,False,False,1.2652810812622322,19,155,156,18675386
+19,1,Genetic programming,1,REVERSAL|neg_delta|ret|12,REVERSAL,correlated-null,False,False,-2.3701653399192892,18,155,156,18675386
+19,1,Genetic programming,2,LOWVOL|neg_level|vol|6,LOWVOL,robust,True,True,6.370983580268928,45,155,156,18675386
+19,1,Genetic programming,3,REVERSAL|z_negmean|ret|6,REVERSAL,correlated-null,False,False,-4.12115606092656,26,155,156,18675386
+19,1,Genetic programming,4,VALUE|rank_delta|btm|3,VALUE,correlated-null,False,False,-1.6064462105976351,49,155,156,18675386
+19,1,Genetic programming,5,MOM|rank_mean|ret|24,MOM,robust,True,True,7.219869538766092,35,155,156,18675386
+19,1,Random,0,QUALITY|rank_level|roe|3,QUALITY,correlated-null,False,False,0.3621722194915076,28,155,156,18675386
+19,1,Random,1,QUALITY|rank_mean|roe|3,QUALITY,correlated-null,False,False,-4.141209353300524,22,155,156,18675386
+19,1,Random,2,QUALITY|z_level|roe|3,QUALITY,correlated-null,False,False,-4.414816185087434,57,155,156,18675386
+19,1,Random,3,MOM|z_mean|ret|6,MOM,correlated-null,False,False,-4.469812398422398,24,155,156,18675386
+19,1,Random,4,QUALITY|z_level|roe|12,QUALITY,null,False,False,-4.1249471940794376,34,155,156,18675386
+19,1,Random,5,REVERSAL|z_negmean|ret|24,REVERSAL,robust,True,True,6.676414916727342,25,155,156,18675386
+19,2,Live LLM,0,VALUE|rank_level|btm|12,VALUE,robust,True,False,0.9933677721470949,26,157,158,18675387
+19,2,Live LLM,1,VALUE|rank_level|cfp|6,VALUE,robust,True,True,6.387660106637593,28,157,158,18675387
+19,2,Live LLM,2,VALUE|rank_level|cfp|12,VALUE,robust,True,True,6.593444551748773,22,157,158,18675387
+19,2,Live LLM,3,LOWVOL|neg_level|vol|3,LOWVOL,robust,True,True,7.098591333673075,37,157,158,18675387
+19,2,Live LLM,4,LOWVOL|neg_level|vol|12,LOWVOL,robust,True,True,6.855471829802324,28,157,158,18675387
+19,2,Live LLM,5,LOWVOL|z_neglevel|vol|6,LOWVOL,robust,True,False,5.771753431698754,40,157,158,18675387
+19,2,Genetic programming,0,LOWVOL|z_neglevel|vol|12,LOWVOL,correlated-null,False,False,-4.356866116163095,18,157,158,18675387
+19,2,Genetic programming,1,MOM|rank_mean|ret|12,MOM,regime,False,False,-1.8461302711384737,58,157,158,18675387
+19,2,Genetic programming,2,LOWVOL|z_neglevel|vol|24,LOWVOL,correlated-null,False,False,-4.188559190281947,22,157,158,18675387
+19,2,Genetic programming,3,REVERSAL|neg_delta|ret|3,REVERSAL,correlated-null,False,False,-2.305344390519573,27,157,158,18675387
+19,2,Genetic programming,4,QUALITY|rank_level|roe|6,QUALITY,regime,False,False,-5.269781549091669,15,157,158,18675387
+19,2,Genetic programming,5,VALUE|z_level|cfp|12,VALUE,robust,True,True,6.631785373979778,52,157,158,18675387
+19,2,Random,0,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,null,False,False,-4.639725527758479,17,157,158,18675387
+19,2,Random,1,MOM|rank_mean|ret|24,MOM,regime,False,False,-0.11257093568224158,60,157,158,18675387
+19,2,Random,2,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,null,False,False,-4.447356377428438,22,157,158,18675387
+19,2,Random,3,REVERSAL|neg_delta|ret|6,REVERSAL,correlated-null,False,False,-4.036536801586258,18,157,158,18675387
+19,2,Random,4,VALUE|rank_delta|btm|24,VALUE,robust,True,True,6.895538302688952,39,157,158,18675387
+19,2,Random,5,QUALITY|rank_mean|roe|24,QUALITY,regime,False,False,-4.149896645432996,36,157,158,18675387
+19,3,Live LLM,0,LOWVOL|z_neglevel|vol|24,LOWVOL,null,False,False,-3.8005712328412917,21,159,160,18675388
+19,3,Live LLM,1,VALUE|rank_level|cfp|24,VALUE,robust,True,True,7.059926086200511,28,159,160,18675388
+19,3,Live LLM,2,VALUE|z_level|btm|6,VALUE,regime,False,False,-4.235458657122359,45,159,160,18675388
+19,3,Live LLM,3,MOM|z_mean|ret|6,MOM,correlated-null,False,False,-1.7758911441072784,38,159,160,18675388
+19,3,Live LLM,4,LOWVOL|neg_mean|vol|3,LOWVOL,null,False,False,-4.063206005314574,35,159,160,18675388
+19,3,Live LLM,5,VALUE|rank_level|btm|3,VALUE,robust,True,True,6.364256459604563,22,159,160,18675388
+19,3,Genetic programming,0,VALUE|rank_delta|cfp|6,VALUE,correlated-null,False,False,-4.712258612115186,18,159,160,18675388
+19,3,Genetic programming,1,VALUE|z_level|btm|24,VALUE,robust,True,True,7.059926086200511,28,159,160,18675388
+19,3,Genetic programming,2,LOWVOL|neg_mean|vol|24,LOWVOL,correlated-null,False,False,-4.07911768388209,18,159,160,18675388
+19,3,Genetic programming,3,VALUE|rank_level|btm|3,VALUE,robust,True,True,6.648735812679881,41,159,160,18675388
+19,3,Genetic programming,4,VALUE|z_level|btm|12,VALUE,correlated-null,False,False,-4.361177307768008,21,159,160,18675388
+19,3,Genetic programming,5,QUALITY|z_level|gpa|24,QUALITY,correlated-null,False,False,-4.829320394866969,29,159,160,18675388
+19,3,Random,0,MOM|z_mean|ret|12,MOM,null,False,False,-4.3860443860673355,51,159,160,18675388
+19,3,Random,1,LOWVOL|neg_mean|vol|3,LOWVOL,regime,False,False,-2.005732036177173,21,159,160,18675388
+19,3,Random,2,REVERSAL|z_negmean|ret|12,REVERSAL,null,False,False,-4.157361301304464,32,159,160,18675388
+19,3,Random,3,QUALITY|z_level|gpa|3,QUALITY,correlated-null,False,False,-1.7089784604714893,34,159,160,18675388
+19,3,Random,4,MOM|rank_delta|ret|12,MOM,null,False,False,-4.329432738081209,28,159,160,18675388
+19,3,Random,5,VALUE|rank_level|cfp|6,VALUE,robust,True,True,6.892166941566788,23,159,160,18675388
+20,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,null,False,False,-4.123821193547933,23,161,162,18675389
+20,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,regime,False,False,-4.085385937904487,38,161,162,18675389
+20,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,robust,True,True,5.159876556927444,28,161,162,18675389
+20,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-4.308661717600362,28,161,162,18675389
+20,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,regime,False,False,-4.309062975891486,18,161,162,18675389
+20,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,null,False,False,-4.169410380556219,21,161,162,18675389
+20,0,Genetic programming,0,VALUE|rank_delta|cfp|12,VALUE,null,False,False,-4.753694925517139,18,161,162,18675389
+20,0,Genetic programming,1,LOWVOL|neg_level|vol|6,LOWVOL,robust,True,True,5.028798862664314,32,161,162,18675389
+20,0,Genetic programming,2,QUALITY|z_level|roe|6,QUALITY,robust,True,True,5.159876556927444,28,161,162,18675389
+20,0,Genetic programming,3,LOWVOL|neg_mean|vol|12,LOWVOL,null,False,False,-4.010866531559579,23,161,162,18675389
+20,0,Genetic programming,4,REVERSAL|z_negmean|ret|6,REVERSAL,regime,False,False,-4.169360982985433,19,161,162,18675389
+20,0,Genetic programming,5,LIQUIDITY|neg_level|turnover|3,LIQUIDITY,null,False,False,-4.077187866295132,18,161,162,18675389
+20,0,Random,0,QUALITY|rank_mean|roe|6,QUALITY,null,False,False,-5.211104196400786,18,161,162,18675389
+20,0,Random,1,VALUE|rank_delta|cfp|6,VALUE,regime,False,False,-4.085385937904487,38,161,162,18675389
+20,0,Random,2,MOM|rank_delta|ret|12,MOM,regime,False,False,-1.0864761311955773,38,161,162,18675389
+20,0,Random,3,MOM|z_mean|ret|6,MOM,null,False,False,-4.19863756136975,28,161,162,18675389
+20,0,Random,4,QUALITY|rank_level|roe|24,QUALITY,robust,True,True,6.317950382040451,42,161,162,18675389
+20,0,Random,5,REVERSAL|neg_delta|ret|24,REVERSAL,null,False,False,-4.052684364758621,28,161,162,18675389
+20,1,Live LLM,0,QUALITY|rank_level|roe|12,QUALITY,robust,True,True,5.701555191163441,36,163,164,18675390
+20,1,Live LLM,1,QUALITY|rank_level|gpa|3,QUALITY,robust,True,True,6.224551563084036,57,163,164,18675390
+20,1,Live LLM,2,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-3.23046571862321,37,163,164,18675390
+20,1,Live LLM,3,VALUE|rank_level|btm|12,VALUE,null,False,False,-3.569753964065383,18,163,164,18675390
+20,1,Live LLM,4,VALUE|rank_level|cfp|3,VALUE,correlated-null,False,False,-4.231090632066035,37,163,164,18675390
+20,1,Live LLM,5,MOM|rank_mean|ret|12,MOM,null,False,False,-2.402503133497982,7,163,164,18675390
+20,1,Genetic programming,0,QUALITY|rank_level|gpa|24,QUALITY,robust,True,True,5.357550533738956,35,163,164,18675390
+20,1,Genetic programming,1,LIQUIDITY|neg_mean|turnover|24,LIQUIDITY,correlated-null,False,False,-6.2583817764813245,18,163,164,18675390
+20,1,Genetic programming,2,QUALITY|rank_mean|roe|6,QUALITY,correlated-null,False,False,-3.2497122983977564,38,163,164,18675390
+20,1,Genetic programming,3,LOWVOL|z_neglevel|vol|12,LOWVOL,null,False,False,-4.545800054867598,42,163,164,18675390
+20,1,Genetic programming,4,REVERSAL|neg_mean|ret|6,REVERSAL,correlated-null,False,False,-4.231090632066035,37,163,164,18675390
+20,1,Genetic programming,5,MOM|rank_delta|ret|24,MOM,null,False,False,-2.406421104664602,22,163,164,18675390
+20,1,Random,0,LOWVOL|neg_mean|vol|12,LOWVOL,robust,True,True,5.693856642109671,31,163,164,18675390
+20,1,Random,1,VALUE|z_level|btm|12,VALUE,correlated-null,False,False,-6.161777488747663,18,163,164,18675390
+20,1,Random,2,QUALITY|z_level|gpa|3,QUALITY,correlated-null,False,False,-4.372989476896035,51,163,164,18675390
+20,1,Random,3,VALUE|rank_delta|btm|3,VALUE,null,False,False,-4.106436121074431,25,163,164,18675390
+20,1,Random,4,VALUE|rank_level|btm|3,VALUE,correlated-null,False,False,-4.05567639521345,21,163,164,18675390
+20,1,Random,5,REVERSAL|z_negmean|ret|24,REVERSAL,null,False,False,-4.765565075746991,18,163,164,18675390
+20,2,Live LLM,0,QUALITY|rank_level|gpa|12,QUALITY,regime,False,False,-2.433668379483386,32,165,166,18675391
+20,2,Live LLM,1,QUALITY|rank_level|gpa|24,QUALITY,robust,True,True,6.569019215772934,37,165,166,18675391
+20,2,Live LLM,2,VALUE|rank_level|cfp|12,VALUE,regime,False,False,-2.624724830734841,15,165,166,18675391
+20,2,Live LLM,3,VALUE|rank_level|cfp|24,VALUE,regime,False,False,-1.579105453783727,58,165,166,18675391
+20,2,Live LLM,4,QUALITY|rank_level|roe|3,QUALITY,robust,True,True,6.5337811262622445,32,165,166,18675391
+20,2,Live LLM,5,QUALITY|rank_level|gpa|6,QUALITY,regime,False,False,-4.472915669389363,18,165,166,18675391
+20,2,Genetic programming,0,MOM|rank_delta|ret|3,MOM,null,False,False,-4.569969821433852,19,165,166,18675391
+20,2,Genetic programming,1,REVERSAL|neg_mean|ret|12,REVERSAL,regime,False,False,-1.050073080825844,34,165,166,18675391
+20,2,Genetic programming,2,QUALITY|rank_mean|roe|24,QUALITY,robust,True,True,6.931066893082116,38,165,166,18675391
+20,2,Genetic programming,3,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,regime,False,False,-0.2714195377500021,58,165,166,18675391
+20,2,Genetic programming,4,QUALITY|rank_level|roe|3,QUALITY,robust,True,True,6.5337811262622445,32,165,166,18675391
+20,2,Genetic programming,5,MOM|z_mean|ret|6,MOM,null,False,False,-3.8449279548616726,11,165,166,18675391
+20,2,Random,0,VALUE|rank_delta|btm|6,VALUE,null,False,False,-4.18205885897413,20,165,166,18675391
+20,2,Random,1,REVERSAL|z_negmean|ret|3,REVERSAL,regime,False,False,-4.838947372221855,18,165,166,18675391
+20,2,Random,2,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,regime,False,False,-4.25439016812808,23,165,166,18675391
+20,2,Random,3,REVERSAL|neg_delta|ret|6,REVERSAL,regime,False,False,-2.061033217570494,60,165,166,18675391
+20,2,Random,4,QUALITY|rank_mean|roe|3,QUALITY,robust,True,True,7.020405098103753,34,165,166,18675391
+20,2,Random,5,QUALITY|rank_level|roe|12,QUALITY,regime,False,False,-4.896689410416003,23,165,166,18675391
+20,3,Live LLM,0,QUALITY|z_level|roe|24,QUALITY,robust,True,True,6.308382983368423,38,167,168,18675392
+20,3,Live LLM,1,VALUE|rank_level|cfp|6,VALUE,correlated-null,False,False,-5.949923488411032,18,167,168,18675392
+20,3,Live LLM,2,QUALITY|z_level|roe|12,QUALITY,robust,True,True,6.5116654844425685,23,167,168,18675392
+20,3,Live LLM,3,VALUE|z_level|btm|3,VALUE,null,False,False,-4.3038950854226,33,167,168,18675392
+20,3,Live LLM,4,MOM|z_mean|ret|6,MOM,correlated-null,False,False,-1.3429034419387837,30,167,168,18675392
+20,3,Live LLM,5,QUALITY|z_level|roe|6,QUALITY,robust,True,True,6.81497356536612,29,167,168,18675392
+20,3,Genetic programming,0,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,regime,False,False,-4.1323420063151515,32,167,168,18675392
+20,3,Genetic programming,1,QUALITY|rank_mean|roe|3,QUALITY,robust,True,True,6.989637439790453,30,167,168,18675392
+20,3,Genetic programming,2,REVERSAL|neg_mean|ret|24,REVERSAL,correlated-null,False,False,-4.1206282076963365,30,167,168,18675392
+20,3,Genetic programming,3,MOM|rank_delta|ret|6,MOM,null,False,False,-3.950605963979905,13,167,168,18675392
+20,3,Genetic programming,4,QUALITY|rank_mean|gpa|24,QUALITY,robust,True,True,6.6241063073976205,29,167,168,18675392
+20,3,Genetic programming,5,LOWVOL|neg_mean|vol|3,LOWVOL,regime,False,False,1.2152802753107745,58,167,168,18675392
+20,3,Random,0,REVERSAL|neg_mean|ret|24,REVERSAL,regime,False,False,-4.9144082959695385,23,167,168,18675392
+20,3,Random,1,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,correlated-null,False,False,-3.5852765119230545,20,167,168,18675392
+20,3,Random,2,VALUE|z_level|btm|24,VALUE,correlated-null,False,False,-4.200243507072462,43,167,168,18675392
+20,3,Random,3,LOWVOL|z_neglevel|vol|24,LOWVOL,null,False,False,-5.8645105509539315,18,167,168,18675392
+20,3,Random,4,QUALITY|z_level|roe|3,QUALITY,robust,True,True,7.224631392393544,30,167,168,18675392
+20,3,Random,5,MOM|rank_delta|ret|24,MOM,correlated-null,False,False,-4.279512100996934,50,167,168,18675392
+21,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,null,False,False,-4.893435942501778,18,169,170,18675393
+21,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,null,False,False,-5.105918083933821,18,169,170,18675393
+21,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-6.031117477150396,18,169,170,18675393
+21,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,correlated-null,False,False,-4.085661331116175,35,169,170,18675393
+21,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,correlated-null,False,False,-4.973541855562665,18,169,170,18675393
+21,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,null,False,False,-4.273169661012307,25,169,170,18675393
+21,0,Genetic programming,0,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,correlated-null,False,False,-3.6188091186429565,29,169,170,18675393
+21,0,Genetic programming,1,VALUE|z_level|btm|12,VALUE,null,False,False,-4.254417889793162,20,169,170,18675393
+21,0,Genetic programming,2,MOM|rank_delta|ret|12,MOM,null,False,False,-4.140275938566824,32,169,170,18675393
+21,0,Genetic programming,3,LOWVOL|neg_mean|vol|3,LOWVOL,correlated-null,False,False,-4.085661331116175,35,169,170,18675393
+21,0,Genetic programming,4,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,robust,True,True,6.288717940022128,44,169,170,18675393
+21,0,Genetic programming,5,REVERSAL|neg_delta|ret|6,REVERSAL,null,False,False,-4.174287953701585,19,169,170,18675393
+21,0,Random,0,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,correlated-null,False,False,-4.023912622530694,22,169,170,18675393
+21,0,Random,1,VALUE|rank_delta|btm|12,VALUE,null,False,False,-4.8602227055276686,25,169,170,18675393
+21,0,Random,2,LOWVOL|neg_mean|vol|12,LOWVOL,null,False,False,-4.065120823097488,26,169,170,18675393
+21,0,Random,3,VALUE|rank_delta|cfp|24,VALUE,null,False,False,-5.794615988049037,18,169,170,18675393
+21,0,Random,4,VALUE|rank_level|cfp|24,VALUE,correlated-null,False,False,-6.139882606410524,18,169,170,18675393
+21,0,Random,5,LOWVOL|neg_level|vol|3,LOWVOL,null,False,False,-4.549726355959257,28,169,170,18675393
+21,1,Live LLM,0,LOWVOL|neg_level|vol|6,LOWVOL,robust,True,True,6.6280626835468714,31,171,172,18675394
+21,1,Live LLM,1,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,regime,False,False,-5.954982771228677,18,171,172,18675394
+21,1,Live LLM,2,MOM|rank_mean|ret|6,MOM,correlated-null,False,False,-4.781513931047064,18,171,172,18675394
+21,1,Live LLM,3,REVERSAL|neg_mean|ret|6,REVERSAL,correlated-null,False,False,-4.662229386756461,19,171,172,18675394
+21,1,Live LLM,4,VALUE|rank_level|btm|6,VALUE,robust,True,True,7.8632798061233835,47,171,172,18675394
+21,1,Live LLM,5,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-4.029285698485426,23,171,172,18675394
+21,1,Genetic programming,0,QUALITY|z_level|roe|6,QUALITY,robust,True,True,6.143256013320423,24,171,172,18675394
+21,1,Genetic programming,1,MOM|rank_mean|ret|12,MOM,null,False,False,-5.364299840478202,18,171,172,18675394
+21,1,Genetic programming,2,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,robust,True,True,6.202379125952324,36,171,172,18675394
+21,1,Genetic programming,3,QUALITY|rank_mean|roe|3,QUALITY,correlated-null,False,False,-4.3740717759671615,18,171,172,18675394
+21,1,Genetic programming,4,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,robust,True,True,6.659480200115647,43,171,172,18675394
+21,1,Genetic programming,5,QUALITY|rank_mean|roe|6,QUALITY,correlated-null,False,False,-5.0973371770048495,18,171,172,18675394
+21,1,Random,0,QUALITY|rank_level|roe|6,QUALITY,robust,True,True,6.438060408374221,28,171,172,18675394
+21,1,Random,1,REVERSAL|neg_delta|ret|12,REVERSAL,null,False,False,-5.116034982987425,18,171,172,18675394
+21,1,Random,2,QUALITY|rank_level|roe|24,QUALITY,correlated-null,False,False,-4.020963026016382,30,171,172,18675394
+21,1,Random,3,MOM|rank_mean|ret|6,MOM,correlated-null,False,False,-4.517909578675148,18,171,172,18675394
+21,1,Random,4,LOWVOL|neg_level|vol|6,LOWVOL,robust,True,True,7.280411758748116,36,171,172,18675394
+21,1,Random,5,LOWVOL|neg_level|vol|12,LOWVOL,robust,True,True,7.198672365175788,45,171,172,18675394
+21,2,Live LLM,0,VALUE|rank_level|btm|3,VALUE,correlated-null,False,False,-4.070576950393776,29,173,174,18675395
+21,2,Live LLM,1,VALUE|rank_level|cfp|6,VALUE,null,False,False,-4.125514300147489,18,173,174,18675395
+21,2,Live LLM,2,LOWVOL|neg_level|vol|3,LOWVOL,correlated-null,False,False,-4.36114335577462,19,173,174,18675395
+21,2,Live LLM,3,LOWVOL|z_neglevel|vol|6,LOWVOL,robust,True,True,7.770418819339083,45,173,174,18675395
+21,2,Live LLM,4,REVERSAL|neg_mean|ret|3,REVERSAL,correlated-null,False,False,-4.3246645717166725,22,173,174,18675395
+21,2,Live LLM,5,REVERSAL|neg_delta|ret|6,REVERSAL,correlated-null,False,False,-4.606741869935164,18,173,174,18675395
+21,2,Genetic programming,0,REVERSAL|neg_delta|ret|24,REVERSAL,correlated-null,False,False,-4.176842971175364,25,173,174,18675395
+21,2,Genetic programming,1,VALUE|rank_level|btm|6,VALUE,null,False,False,-4.171514509055822,31,173,174,18675395
+21,2,Genetic programming,2,LOWVOL|z_neglevel|vol|3,LOWVOL,correlated-null,False,False,-4.194150446110016,23,173,174,18675395
+21,2,Genetic programming,3,QUALITY|z_level|roe|3,QUALITY,correlated-null,False,False,-4.472552570598931,19,173,174,18675395
+21,2,Genetic programming,4,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,robust,True,True,6.505838781199388,32,173,174,18675395
+21,2,Genetic programming,5,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,robust,True,True,6.294269797196559,28,173,174,18675395
+21,2,Random,0,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,robust,True,True,5.992606352030025,22,173,174,18675395
+21,2,Random,1,QUALITY|z_level|roe|24,QUALITY,null,False,False,-4.443572846692197,28,173,174,18675395
+21,2,Random,2,REVERSAL|neg_mean|ret|6,REVERSAL,correlated-null,False,False,-4.04912888742822,26,173,174,18675395
+21,2,Random,3,MOM|rank_delta|ret|3,MOM,correlated-null,False,False,-4.5019295698098665,26,173,174,18675395
+21,2,Random,4,MOM|z_mean|ret|3,MOM,correlated-null,False,False,-4.0818366433048805,28,173,174,18675395
+21,2,Random,5,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,robust,True,True,6.5062846688518725,27,173,174,18675395
+21,3,Live LLM,0,LOWVOL|z_neglevel|vol|24,LOWVOL,correlated-null,False,False,-4.274857379915073,29,175,176,18675396
+21,3,Live LLM,1,VALUE|rank_level|cfp|24,VALUE,correlated-null,False,False,-4.073734895398832,27,175,176,18675396
+21,3,Live LLM,2,REVERSAL|neg_delta|ret|24,REVERSAL,null,False,False,-4.246925093366171,22,175,176,18675396
+21,3,Live LLM,3,MOM|z_mean|ret|6,MOM,correlated-null,False,False,-4.174942266352565,18,175,176,18675396
+21,3,Live LLM,4,LOWVOL|neg_level|vol|12,LOWVOL,robust,True,True,6.928604280204571,29,175,176,18675396
+21,3,Live LLM,5,VALUE|rank_level|cfp|12,VALUE,null,False,False,-4.022475191807541,19,175,176,18675396
+21,3,Genetic programming,0,MOM|rank_mean|ret|6,MOM,null,False,False,-4.89152565429368,27,175,176,18675396
+21,3,Genetic programming,1,REVERSAL|neg_mean|ret|24,REVERSAL,correlated-null,False,False,-4.427581662661701,29,175,176,18675396
+21,3,Genetic programming,2,QUALITY|rank_level|roe|12,QUALITY,null,False,False,-4.228683177326122,30,175,176,18675396
+21,3,Genetic programming,3,LOWVOL|neg_mean|vol|6,LOWVOL,regime,False,False,-4.5306001571031915,18,175,176,18675396
+21,3,Genetic programming,4,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,robust,True,True,6.461778660310104,44,175,176,18675396
+21,3,Genetic programming,5,VALUE|z_level|btm|6,VALUE,null,False,False,-4.85187092075792,18,175,176,18675396
+21,3,Random,0,MOM|z_mean|ret|24,MOM,null,False,False,-4.712795170641718,22,175,176,18675396
+21,3,Random,1,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,robust,True,True,6.794970135653511,23,175,176,18675396
+21,3,Random,2,VALUE|z_level|btm|12,VALUE,null,False,False,-4.139379903996321,18,175,176,18675396
+21,3,Random,3,LOWVOL|z_neglevel|vol|6,LOWVOL,regime,False,False,-6.48408604606272,18,175,176,18675396
+21,3,Random,4,MOM|rank_mean|ret|24,MOM,regime,False,False,-4.099973064891195,47,175,176,18675396
+21,3,Random,5,QUALITY|z_level|roe|3,QUALITY,null,False,False,-5.320911458240085,18,175,176,18675396
+22,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,regime,False,False,-4.062920884074402,18,177,178,18675397
+22,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,null,False,False,-4.26460349747515,27,177,178,18675397
+22,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,null,False,False,-2.904285553459897,52,177,178,18675397
+22,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,correlated-null,False,False,-4.260195025792426,18,177,178,18675397
+22,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,null,False,False,-4.748275933744394,27,177,178,18675397
+22,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,regime,False,False,-4.213999986237047,22,177,178,18675397
+22,0,Genetic programming,0,LOWVOL|neg_mean|vol|12,LOWVOL,regime,False,False,-5.014329903858663,23,177,178,18675397
+22,0,Genetic programming,1,MOM|z_mean|ret|6,MOM,null,False,False,-4.420436315109239,31,177,178,18675397
+22,0,Genetic programming,2,VALUE|z_level|btm|24,VALUE,null,False,False,-4.388917804489491,24,177,178,18675397
+22,0,Genetic programming,3,QUALITY|rank_level|roe|6,QUALITY,robust,True,True,6.499849701576485,19,177,178,18675397
+22,0,Genetic programming,4,LOWVOL|neg_level|vol|3,LOWVOL,null,False,False,-4.380825934008521,19,177,178,18675397
+22,0,Genetic programming,5,LOWVOL|z_neglevel|vol|24,LOWVOL,null,False,False,-4.134714840707767,27,177,178,18675397
+22,0,Random,0,QUALITY|z_level|gpa|6,QUALITY,robust,True,True,3.7061463208462717,10,177,178,18675397
+22,0,Random,1,LOWVOL|neg_mean|vol|24,LOWVOL,null,False,False,-5.810105908709442,18,177,178,18675397
+22,0,Random,2,QUALITY|z_level|gpa|24,QUALITY,null,False,False,-3.555385610452654,54,177,178,18675397
+22,0,Random,3,REVERSAL|neg_delta|ret|24,REVERSAL,correlated-null,False,False,-4.211044728304879,20,177,178,18675397
+22,0,Random,4,QUALITY|z_level|roe|12,QUALITY,null,False,False,-4.021755414216591,25,177,178,18675397
+22,0,Random,5,VALUE|rank_level|btm|24,VALUE,null,False,False,-4.167669881109777,38,177,178,18675397
+22,1,Live LLM,0,QUALITY|rank_level|roe|6,QUALITY,correlated-null,False,False,-4.230829268888363,24,179,180,18675398
+22,1,Live LLM,1,MOM|rank_mean|ret|6,MOM,null,False,False,-4.05011508502201,18,179,180,18675398
+22,1,Live LLM,2,VALUE|rank_level|btm|6,VALUE,regime,False,False,-4.109885307410157,18,179,180,18675398
+22,1,Live LLM,3,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-4.417136209096836,36,179,180,18675398
+22,1,Live LLM,4,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,correlated-null,False,False,-4.746364703290889,23,179,180,18675398
+22,1,Live LLM,5,QUALITY|rank_level|gpa|3,QUALITY,robust,True,True,7.578421521446594,32,179,180,18675398
+22,1,Genetic programming,0,QUALITY|z_level|gpa|24,QUALITY,correlated-null,False,False,-4.142540792657365,24,179,180,18675398
+22,1,Genetic programming,1,LOWVOL|neg_mean|vol|24,LOWVOL,null,False,False,-4.019447942486323,22,179,180,18675398
+22,1,Genetic programming,2,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,robust,True,True,6.061236137900548,28,179,180,18675398
+22,1,Genetic programming,3,QUALITY|rank_mean|roe|24,QUALITY,null,False,False,-4.215234442679391,33,179,180,18675398
+22,1,Genetic programming,4,REVERSAL|z_negmean|ret|12,REVERSAL,null,False,False,-4.18419209996938,25,179,180,18675398
+22,1,Genetic programming,5,QUALITY|rank_level|roe|24,QUALITY,robust,True,True,6.541041032069538,29,179,180,18675398
+22,1,Random,0,LOWVOL|neg_level|vol|12,LOWVOL,null,False,False,-4.097171163377498,21,179,180,18675398
+22,1,Random,1,QUALITY|rank_mean|roe|6,QUALITY,null,False,False,-4.2200512285448,34,179,180,18675398
+22,1,Random,2,QUALITY|rank_level|gpa|6,QUALITY,robust,True,True,6.207074601473151,30,179,180,18675398
+22,1,Random,3,VALUE|rank_level|btm|3,VALUE,null,False,False,-4.10363096794881,20,179,180,18675398
+22,1,Random,4,MOM|z_mean|ret|6,MOM,null,False,False,-4.026284038101772,25,179,180,18675398
+22,1,Random,5,MOM|rank_mean|ret|24,MOM,regime,False,False,-4.301485845073234,20,179,180,18675398
+22,2,Live LLM,0,QUALITY|rank_level|gpa|6,QUALITY,correlated-null,False,False,-4.254491081760977,31,181,182,18675399
+22,2,Live LLM,1,QUALITY|rank_level|gpa|12,QUALITY,robust,True,False,6.430957176764863,60,181,182,18675399
+22,2,Live LLM,2,QUALITY|rank_level|roe|3,QUALITY,correlated-null,False,False,-4.15371364015972,18,181,182,18675399
+22,2,Live LLM,3,QUALITY|rank_level|roe|12,QUALITY,regime,False,False,-4.650415459297297,18,181,182,18675399
+22,2,Genetic programming,0,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-4.1289031102175855,36,181,182,18675399
+22,2,Genetic programming,1,QUALITY|rank_level|roe|3,QUALITY,robust,True,True,6.430957176764863,60,181,182,18675399
+22,2,Genetic programming,2,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,regime,False,False,-5.961154780555108,18,181,182,18675399
+22,2,Genetic programming,3,QUALITY|z_level|roe|3,QUALITY,regime,False,False,-4.21871876093058,22,181,182,18675399
+22,2,Genetic programming,4,REVERSAL|neg_mean|ret|6,REVERSAL,correlated-null,False,False,-4.08440190388416,20,181,182,18675399
+22,2,Genetic programming,5,LOWVOL|neg_level|vol|12,LOWVOL,null,False,False,-4.642924997979858,18,181,182,18675399
+22,2,Random,0,REVERSAL|neg_delta|ret|6,REVERSAL,null,False,False,-4.20445285448011,18,181,182,18675399
+22,2,Random,1,VALUE|z_level|cfp|3,VALUE,regime,False,False,-6.374583349622285,18,181,182,18675399
+22,2,Random,2,LOWVOL|neg_mean|vol|12,LOWVOL,null,False,False,-4.509323352358182,21,181,182,18675399
+22,2,Random,3,QUALITY|rank_level|roe|24,QUALITY,regime,False,False,-5.077399561662078,18,181,182,18675399
+22,2,Random,4,QUALITY|rank_level|roe|6,QUALITY,robust,True,True,6.801677592239009,59,181,182,18675399
+22,2,Random,5,REVERSAL|z_negmean|ret|12,REVERSAL,null,False,False,-4.835915047714952,18,181,182,18675399
+22,3,Live LLM,0,QUALITY|z_level|roe|6,QUALITY,robust,True,True,7.776814288970099,56,183,184,18675400
+22,3,Live LLM,1,QUALITY|z_level|roe|12,QUALITY,regime,False,False,-4.712151074616276,18,183,184,18675400
+22,3,Live LLM,2,MOM|z_mean|ret|6,MOM,correlated-null,False,False,-5.8700567223958195,18,183,184,18675400
+22,3,Live LLM,3,VALUE|rank_level|cfp|6,VALUE,null,False,False,-5.973540385425863,18,183,184,18675400
+22,3,Live LLM,4,REVERSAL|neg_delta|ret|6,REVERSAL,regime,False,False,-5.277071210240368,18,183,184,18675400
+22,3,Genetic programming,0,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,robust,True,True,6.50979907441622,45,183,184,18675400
+22,3,Genetic programming,1,QUALITY|rank_level|gpa|6,QUALITY,regime,False,False,-6.196767307346612,18,183,184,18675400
+22,3,Genetic programming,2,MOM|rank_mean|ret|3,MOM,correlated-null,False,False,-4.373859178317761,22,183,184,18675400
+22,3,Genetic programming,3,REVERSAL|neg_delta|ret|24,REVERSAL,null,False,False,-4.537350135787352,18,183,184,18675400
+22,3,Genetic programming,4,QUALITY|rank_mean|gpa|3,QUALITY,robust,True,True,6.641300200192738,45,183,184,18675400
+22,3,Genetic programming,5,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,null,False,False,-4.146998124439372,18,183,184,18675400
+22,3,Random,0,VALUE|z_level|cfp|24,VALUE,robust,True,True,6.89691113080643,49,183,184,18675400
+22,3,Random,1,REVERSAL|z_negmean|ret|6,REVERSAL,correlated-null,False,False,-4.2060114037760155,29,183,184,18675400
+22,3,Random,2,REVERSAL|neg_mean|ret|6,REVERSAL,correlated-null,False,False,-5.374688967425658,18,183,184,18675400
+22,3,Random,3,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,null,False,False,-4.164680676009333,24,183,184,18675400
+22,3,Random,4,LIQUIDITY|z_neglevel|turnover|6,LIQUIDITY,robust,True,True,7.420464972781772,42,183,184,18675400
+22,3,Random,5,MOM|rank_mean|ret|3,MOM,null,False,False,-4.9469460526780455,18,183,184,18675400
+23,0,Live LLM,0,MOM|rank_mean|ret|24,MOM,robust,True,True,3.633739850558738,16,185,186,18675401
+23,0,Live LLM,1,VALUE|rank_level|btm|24,VALUE,null,False,False,-4.240926192160246,26,185,186,18675401
+23,0,Live LLM,2,QUALITY|rank_level|roe|24,QUALITY,correlated-null,False,False,-4.5925017104524954,19,185,186,18675401
+23,0,Live LLM,3,LOWVOL|neg_level|vol|24,LOWVOL,null,False,False,-6.355578083852851,18,185,186,18675401
+23,0,Live LLM,4,REVERSAL|neg_mean|ret|24,REVERSAL,robust,True,True,6.027890364619543,23,185,186,18675401
+23,0,Live LLM,5,LIQUIDITY|neg_level|turnover|24,LIQUIDITY,robust,True,True,6.284377902935028,34,185,186,18675401
+23,0,Genetic programming,0,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,robust,True,True,3.481424455618807,18,185,186,18675401
+23,0,Genetic programming,1,VALUE|z_level|cfp|3,VALUE,null,False,False,-4.202469573554378,18,185,186,18675401
+23,0,Genetic programming,2,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,null,False,False,-4.712509315170365,37,185,186,18675401
+23,0,Genetic programming,3,VALUE|z_level|cfp|6,VALUE,null,False,False,-4.614808567863515,18,185,186,18675401
+23,0,Genetic programming,4,VALUE|rank_delta|btm|12,VALUE,robust,True,True,6.168539101860249,24,185,186,18675401
+23,0,Genetic programming,5,QUALITY|rank_mean|gpa|6,QUALITY,robust,True,True,6.086781216956688,42,185,186,18675401
+23,0,Random,0,MOM|rank_delta|ret|12,MOM,robust,True,True,3.633739850558738,16,185,186,18675401
+23,0,Random,1,VALUE|z_level|btm|24,VALUE,null,False,False,-4.202469573554378,18,185,186,18675401
+23,0,Random,2,VALUE|rank_delta|cfp|24,VALUE,null,False,False,-4.4932637368012305,32,185,186,18675401
+23,0,Random,3,VALUE|z_level|cfp|3,VALUE,null,False,False,-4.614808567863515,18,185,186,18675401
+23,0,Random,4,VALUE|rank_level|cfp|3,VALUE,robust,True,True,6.168539101860249,24,185,186,18675401
+23,0,Random,5,QUALITY|z_level|gpa|12,QUALITY,robust,True,True,6.086781216956688,42,185,186,18675401
+23,1,Live LLM,0,LIQUIDITY|neg_level|turnover|6,LIQUIDITY,null,False,False,-4.059226212264901,26,187,188,18675402
+23,1,Live LLM,1,REVERSAL|neg_mean|ret|6,REVERSAL,null,False,False,-4.363954068570339,19,187,188,18675402
+23,1,Live LLM,2,MOM|rank_mean|ret|6,MOM,null,False,False,-4.063886873941926,24,187,188,18675402
+23,1,Live LLM,3,VALUE|rank_level|btm|6,VALUE,correlated-null,False,False,-4.186322066984377,23,187,188,18675402
+23,1,Live LLM,4,QUALITY|rank_level|roe|6,QUALITY,null,False,False,-4.200997350898947,21,187,188,18675402
+23,1,Live LLM,5,REVERSAL|neg_mean|ret|12,REVERSAL,correlated-null,False,False,-4.146357745567561,46,187,188,18675402
+23,1,Genetic programming,0,LIQUIDITY|z_neglevel|turnover|12,LIQUIDITY,null,False,False,-4.819995786452979,18,187,188,18675402
+23,1,Genetic programming,1,LOWVOL|neg_level|vol|12,LOWVOL,null,False,False,-5.449056786718076,18,187,188,18675402
+23,1,Genetic programming,2,VALUE|z_level|btm|3,VALUE,null,False,False,-4.0247610693946685,37,187,188,18675402
+23,1,Genetic programming,3,REVERSAL|neg_mean|ret|6,REVERSAL,correlated-null,False,False,-4.261721695792993,18,187,188,18675402
+23,1,Genetic programming,4,REVERSAL|neg_delta|ret|12,REVERSAL,null,False,False,-4.87606714941129,20,187,188,18675402
+23,1,Genetic programming,5,LOWVOL|neg_level|vol|3,LOWVOL,correlated-null,False,False,-4.0820373607313565,44,187,188,18675402
+23,1,Random,0,LIQUIDITY|neg_level|turnover|3,LIQUIDITY,null,False,False,-4.461925049290338,23,187,188,18675402
+23,1,Random,1,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,null,False,False,-4.421397151101992,19,187,188,18675402
+23,1,Random,2,QUALITY|z_level|gpa|6,QUALITY,null,False,False,-4.015952914208697,18,187,188,18675402
+23,1,Random,3,VALUE|z_level|btm|6,VALUE,correlated-null,False,False,-4.872596379923128,19,187,188,18675402
+23,1,Random,4,LIQUIDITY|neg_mean|turnover|12,LIQUIDITY,null,False,False,-4.217442467989073,28,187,188,18675402
+23,1,Random,5,LOWVOL|neg_mean|vol|12,LOWVOL,correlated-null,False,False,-4.146357745567561,46,187,188,18675402
+23,2,Live LLM,0,LIQUIDITY|neg_level|turnover|3,LIQUIDITY,null,False,False,-2.7080488413331256,19,189,190,18675403
+23,2,Live LLM,1,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,correlated-null,False,False,-2.512262500359822,50,189,190,18675403
+23,2,Live LLM,2,REVERSAL|neg_delta|ret|6,REVERSAL,correlated-null,False,False,-1.7510279360749132,7,189,190,18675403
+23,2,Live LLM,3,REVERSAL|neg_delta|ret|12,REVERSAL,correlated-null,False,False,-4.152864052713103,36,189,190,18675403
+23,2,Live LLM,4,MOM|z_mean|ret|6,MOM,regime,False,False,-4.326943450521982,48,189,190,18675403
+23,2,Genetic programming,0,VALUE|rank_delta|cfp|6,VALUE,null,False,False,-1.6551743320184964,10,189,190,18675403
+23,2,Genetic programming,1,VALUE|rank_level|btm|24,VALUE,correlated-null,False,False,-1.5434874602538413,11,189,190,18675403
+23,2,Genetic programming,2,QUALITY|rank_level|roe|12,QUALITY,regime,False,False,-1.7886665976643819,55,189,190,18675403
+23,2,Genetic programming,3,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,correlated-null,False,False,-4.113740752453285,35,189,190,18675403
+23,2,Genetic programming,4,VALUE|rank_level|btm|12,VALUE,null,False,False,-4.036895713679344,57,189,190,18675403
+23,2,Genetic programming,5,QUALITY|z_level|gpa|12,QUALITY,regime,False,False,-4.009033633103834,24,189,190,18675403
+23,2,Random,0,LIQUIDITY|neg_mean|turnover|6,LIQUIDITY,null,False,False,-4.054650051966448,25,189,190,18675403
+23,2,Random,1,QUALITY|z_level|gpa|3,QUALITY,regime,False,False,-4.1778268020572495,36,189,190,18675403
+23,2,Random,2,LOWVOL|z_neglevel|vol|24,LOWVOL,correlated-null,False,False,-4.159506126316021,19,189,190,18675403
+23,2,Random,3,QUALITY|rank_mean|roe|12,QUALITY,robust,True,True,6.790645057598677,26,189,190,18675403
+23,2,Random,4,QUALITY|rank_mean|gpa|3,QUALITY,correlated-null,False,False,-4.609706998218685,18,189,190,18675403
+23,2,Random,5,QUALITY|rank_mean|roe|3,QUALITY,regime,False,False,-4.635125589717832,27,189,190,18675403
+23,3,Live LLM,0,LIQUIDITY|z_neglevel|turnover|24,LIQUIDITY,null,False,False,-5.501006453128101,18,191,192,18675404
+23,3,Live LLM,1,MOM|z_mean|ret|12,MOM,robust,True,True,6.771660711405392,35,191,192,18675404
+23,3,Live LLM,2,REVERSAL|z_negmean|ret|3,REVERSAL,regime,False,False,-3.0376408358245808,33,191,192,18675404
+23,3,Live LLM,3,VALUE|rank_level|cfp|6,VALUE,regime,False,False,-4.133166075336315,37,191,192,18675404
+23,3,Live LLM,4,QUALITY|rank_level|gpa|6,QUALITY,null,False,False,-4.011742906666101,28,191,192,18675404
+23,3,Live LLM,5,REVERSAL|neg_delta|ret|24,REVERSAL,null,False,False,-4.331702725338283,18,191,192,18675404
+23,3,Genetic programming,0,LIQUIDITY|z_neglevel|turnover|3,LIQUIDITY,null,False,False,-4.455021234624875,29,191,192,18675404
+23,3,Genetic programming,1,LIQUIDITY|neg_level|turnover|12,LIQUIDITY,regime,False,False,-4.411969177304572,18,191,192,18675404
+23,3,Genetic programming,2,QUALITY|rank_level|gpa|3,QUALITY,robust,True,True,6.917514180937685,35,191,192,18675404
+23,3,Genetic programming,3,LIQUIDITY|neg_mean|turnover|3,LIQUIDITY,regime,False,False,-4.449645138829091,25,191,192,18675404
+23,3,Genetic programming,4,VALUE|rank_level|btm|6,VALUE,null,False,False,-4.016684775167187,22,191,192,18675404
+23,3,Genetic programming,5,VALUE|rank_delta|btm|3,VALUE,null,False,False,-4.140008703895467,21,191,192,18675404
+23,3,Random,0,QUALITY|rank_mean|roe|24,QUALITY,correlated-null,False,False,-4.2400154669912204,19,191,192,18675404
+23,3,Random,1,VALUE|rank_level|cfp|6,VALUE,regime,False,False,-4.023444343473254,28,191,192,18675404
+23,3,Random,2,REVERSAL|z_negmean|ret|24,REVERSAL,regime,False,False,-2.840549820686456,38,191,192,18675404
+23,3,Random,3,VALUE|rank_delta|btm|12,VALUE,regime,False,False,-4.133166075336315,37,191,192,18675404
+23,3,Random,4,LOWVOL|neg_mean|vol|3,LOWVOL,null,False,False,-2.9584566750668975,34,191,192,18675404
+23,3,Random,5,REVERSAL|neg_delta|ret|12,REVERSAL,null,False,False,-4.180995288934363,19,191,192,18675404

@@ -1,0 +1,10 @@
+{
+  "alpha_weight_sum_is_one": true,
+  "decoys_received_zero_evaluations": true,
+  "all_evidence_candidates_legal": true,
+  "all_evidence_strictly_post_registration": true,
+  "bounded_net_utility_within_unit_interval": true,
+  "every_discovery_crosses_joint_boundary": true,
+  "uniform_and_evidence_ucb_costs_match": true,
+  "all_required_checks_pass": true
+}

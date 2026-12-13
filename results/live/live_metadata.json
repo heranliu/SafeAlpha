@@ -1,0 +1,33 @@
+{
+  "config": {
+    "episodes": 24,
+    "waves": 4,
+    "proposals_per_wave": 6,
+    "alpha": 0.1,
+    "max_blocks": 60,
+    "initial_blocks": 6,
+    "average_budget": 32,
+    "delta": 0.45,
+    "global_rho": 0.15,
+    "family_rho": 0.25,
+    "correlated_null_rho": 0.7,
+    "regime_rate": 0.12,
+    "correlated_null_rate": 0.25,
+    "futility_after": 18,
+    "futility_loge": -4.0,
+    "base_seed": 8675309,
+    "temperature": 0.1,
+    "top_p": 0.9,
+    "max_tokens": 150
+  },
+  "model_id": "mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "checkpoint_revision": "7f0dc925e0d0afb0322d96f9255cfddf2ba5636e",
+  "live_model_executed": true,
+  "future_rng_instantiated_after_registration": true,
+  "proposer_model_loaded_once": true,
+  "runtime_seconds": 225.52011609077454,
+  "python": "3.12.7",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "numpy": "2.5.1",
+  "pandas": "3.0.5"
+}

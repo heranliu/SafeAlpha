@@ -1,0 +1,174 @@
+\clearpage
+\section{Prospective Autonomous-Agent Benchmark}\loc{b14}
+
+\subsection{Commit--Reveal World}\loc{b15}
+
+\loc{b16a}Each episode defines a fresh nonce world whose family labels and future innovations are sampled independently of the language model. A world has four proposal waves.
+
+\loc{b16b}At the start of wave $r$, the language-model proposer receives:
+\begin{itemize}
+\item the wave number and the requested number of formulas;
+\item the number tested, mean evidence score, and discovery count for each formula family in completed waves; and
+\item a menu of unused DSL expressions, interleaved by family in the first wave and grouped by decreasing family mean evidence score thereafter.
+\end{itemize}
+
+\loc{b17}The proposer returns a batch of four-field formulas. Registration checks each record against the grammar and removes duplicate normalized DSL strings within each proposer and episode. After all three batches are registered, the simulator draws candidate types and Gaussian global, family, and residual shocks. For correlated nulls, a common shock across gates replaces the family shock. Those draws supply all formal evidence used before the next proposal wave. The language model adapts to released validation feedback. Each corresponding innovation is sampled after registration.
+
+\loc{b18}Each expression specifies a family, operator, field, and window. The grammar contains six families: MOM, VALUE, QUALITY, LOWVOL, REVERSAL, and LIQUIDITY. Each family determines the legal operators and fields and the probability of a robust signal in the current world. Registered candidates can be robust, regime-specific, correlated-null, or pure-null. The truth label belongs to the registered all-gates claim.
+
+\subsection{Live Proposers}\loc{b19}
+
+\loc{b20}The language-model proposer runs Llama-3.2-3B-Instruct with the full feedback packet and a prompt to select from the current menu of legal DSL lines. The parser extracts complete four-field expressions. Registration checks them against the full grammar. The GP proposer uses fitness from completed ledger prefixes to select parents by tournament, then recombines and mutates their expressions. Random search draws uniformly from unused expressions in the same legal grammar. All three proposers receive identical episode worlds, candidate budgets, alpha routing, evidence updates, and stopping rules.
+
+\loc{b21}The primary measurements are schema validity, audit pass rate, unique-formula rate, family-mixture change after feedback, run-level FDP, power over planted robust candidates, median discovery delay, and candidate--block evaluations. FDP and power use known nonce-world labels. Adaptation is the final-wave minus first-wave share assigned to the world's two highest-yield hidden families.
+
+\begin{panel}{Prospective autonomous-agent benchmark. Parse is the fraction of requested formulas extracted by the parser; Novelty is the nonduplicate fraction after audit; Adapt. is the first-to-final-wave gain in top-two hidden-family share. Statistical decisions use the same governed evidence layer for every proposer.}\loc{table1}
+\saTableOne
+\end{panel}
+
+\loc{b22}The live Llama registers 23.25 candidates per world and releases 4.67 true discoveries with 642.4 evaluations. Its top-two-family concentration rises from 0.333 to 0.568; the paired-world mean gain is 0.235 with 95\% interval $[0.117,0.353]$. GP registers 24 candidates, releases 5.17 true discoveries, and gains $0.090$ $[0.002,0.178]$ in concentration with 671.3 evaluations. Random search releases 4.08 true discoveries with 658.8 evaluations and has zero mean concentration change. Run-level FDP is zero for all three proposers; their power values are 0.927, 0.974, and 0.957.
+
+\clearpage
+\section{Paired Ground-Truth Benchmark}\loc{b23}
+
+\subsection{Data-Generating Process}\loc{b24}
+
+\loc{b25}The core benchmark has $m=60$ candidates, $K=3$ falsification gates, 80 potential future blocks, ten candidate families, and 1,000 paired replicates. Candidate $i$ belongs to one of five classes:
+\begin{itemize}
+\item pure null: zero mean at all gates;
+\item correlated null: zero gate means with a candidate-common shock;
+\item robust: gate means $(0.62,0.56,0.50)$;
+\item regime: gate means $(0.62,0.42,-0.12)$; and
+\item look-ahead decoy: a true null that receives a $+0.82$ shift in the contaminated condition.
+\end{itemize}
+
+\loc{b26}The class probabilities are $0.50,0.25,0.12,0.08,0.05$. A global shock has variance share 0.18, a family shock has share 0.30, and residual noise has the remaining share. Correlated nulls replace the family component with a candidate-common gate shock of share 0.68. Innovations are independent across blocks and dependent across candidates within a block. The paired clean and contaminated conditions share every candidate, class, family, and innovation array.
+
+\loc{b27a}For each gate, SafeAlpha uses the Gaussian e-process
+\[
+\log E_{ik,n}=\sum_{b\le n}A_{i,b}\left(0.4X_{ik,b}-\frac{0.4^2}{2}\right).\tag{B1}
+\]
+The formal e-value is $\min_{k\le3} E_{ik,n}$.
+
+\loc{b27b}Every audited candidate receives eight warm-up blocks. Subsequent allocations use the weakest-gate log-e growth plus $0.38/\sqrt{1+n_i}$. The average budget is 42 blocks per eligible candidate. Futility begins after 20 evaluations at joint $\log E<-4$.
+
+\subsection{Matched Comparisons}\loc{b28}
+
+\loc{b29a}Every method in a replicate receives the same candidate order and future arrays. Uniform e-LOND evaluates each audited candidate on the first 42 blocks. Fresh BH and BY form one-sided Gaussian $p$-values at block 42 and use the maximum gate $p$-value for the conjunction alternative. Fresh e-BH uses terminal composite e-values at blocks 42 or 80.
+
+\loc{b29b}The audit variants remove premarked decoys before evaluation. The no-audit variants leave those formulas eligible.
+
+\begin{panel}{Clean paired benchmark, 1,000 repetitions. FDR averages run-level FDP; power is the discovered fraction of planted robust candidates.}\loc{table2}
+\saTableTwo
+\end{panel}
+
+\loc{b30}The paired SafeAlpha-minus-uniform power difference is 0.5022, with a normal 95\% interval $[0.4861,0.5183]$. The paired evaluation difference is $-280$, with interval $[-291,-269]$. The comparison pairs complete replicates before forming intervals.
+
+\clearpage
+\subsection{Auditor, Futility, and Budget Ablations}\loc{b31}
+
+\begin{panel}{Contaminated paired stream. The audit changes eligibility before formal evidence begins.}\loc{table3}
+\saTableThree
+\end{panel}
+
+\loc{b32}At budget 42, futility saves 289 evaluations and increases mean power by 0.0125 because the released capacity moves to candidates with growing evidence. At budget 80 it saves 2,354 evaluations with identical displayed power. All activation and futility decisions precede the affected reveal.
+
+\begin{panel}{Power and candidate--block cost across registered budgets.}\loc{table4}
+\saTableFour
+\end{panel}
+
+\subsection{Candidate-Scale Routing}\loc{b33}
+
+\loc{b34}The original telescoping sequence is $\Gamma_i=1/[i(i+1)]$. The open-ended log-tail sequence is
+\[
+\Gamma_i=\log(2)\left\{\frac{1}{\log(i+1)}-\frac{1}{\log(i+2)}\right\},\tag{B2}
+\]
+and the capped sequence is $\Gamma_i=1/(iH_M)$. Scale runs retain the same candidate-class probabilities and 42-block average budget.
+
+\begin{panel}{SafeAlpha scale benchmark. Empirical FDR is zero in every displayed cell; repetitions are 200 at 1,000 candidates and 80 at 5,000.}\loc{table5}
+\saTableFive
+\end{panel}
+
+\clearpage
+\section{Four-Market Chronological Replay}\loc{b35}
+
+\subsection{Data, Waves, and Router}\loc{b36}
+
+\loc{b37}The input panels are monthly value-weighted returns for the 25 size--book-to-market portfolios in North America, Europe, Japan, and Asia Pacific excluding Japan from the Kenneth French Data Library (French 2026; Fama and French 1993). Their common range is July 1990--May 2026. A formula score at month $t$ uses observations through $t-1$; the score is compared with month-$t$ returns only after allocation.
+
+\loc{b38a}Forty legal formulas are registered in January 1992, 1997, 2002, 2007, and 2012. The two noncausal decoys in the candidate bank are quarantined with zero weight. Wave masses are $(.30,.25,.20,.15,.10)$. \loc{b38b}Within a wave, the router applies a softmax with temperature eight to a proposal-time score combining finite RankIC from a trailing calendar window capped at 60 months, an expanding pre-registration turnover proxy, and complexity. The January 1992 wave has an 18-month calendar prefix from July 1990 through December 1991, yielding 6--15 finite RankIC observations across its eight formulas after burn-in. The four later waves use full 60-month calendar windows and average the finite RankIC observations within each window. All weights sum to one across the single ledger. \loc{b38c}The evidence-UCB and uniform schedulers each receive up to 14 allocations per month and record 4,148 valid candidate--month updates through December 2018.
+
+\subsection{Joint Predictive--Economic Claim}\loc{b39}
+
+\loc{b40}For candidate $i$, let $X_{i,t}^{\rm IC}$ be the equal-region mean of four Spearman RankIC values. Let $r_{i,t}^{\rm net}$ be the equal-region mean return of top-five minus bottom-five portfolios after ten basis points times one-way turnover. The bounded economic score is
+\[
+X_{i,t}^{\rm net}=\operatorname{clip}\left(\frac{r_{i,t}^{\rm net}}{0.05},-1,1\right).\tag{B3}
+\]
+The two e-processes update as
+\[
+\begin{aligned}E_{i,t}^{\rm IC}&=E_{i,t-1}^{\rm IC}(1+0.35X_{i,t}^{\rm IC}),\\E_{i,t}^{\rm net}&=E_{i,t-1}^{\rm net}(1+0.50X_{i,t}^{\rm net}).\end{aligned}\tag{B4}
+\]
+
+\loc{b41}The formal alternative requires positive conditional mean for both components, and the terminal evidence is their minimum. Portfolio holdings and the resulting turnover cost are updated only on a predictably allocated block. Skipped observations never enter the process.
+
+\begin{panel}{Released market claims. The decision uses the smaller component log-evidence and the proposal-order e-LOND boundary in the last column.}\loc{table6}
+\saTableSix
+\end{panel}
+
+\loc{b42a}With the same registered formulas, routed weights, and number of valid updates, the uniform scheduler releases zero candidates and evidence-UCB releases six. Turnover costs depend on the holdings at each candidate's previous update. \loc{b42b}Five hundred permutations of commit order within sealed waves release 5.412 candidates on average, with range 5--7 and mean Jaccard similarity 0.878 to the primary set.
+
+\clearpage
+\subsection{Locked 2019--2026 Audit}\loc{b43}
+
+\loc{b44}The six-formula set is frozen at the end of 2018. Each month and region averages standardized formula ranks, holds the top five portfolios at $+0.2$ each, and holds the bottom five at $-0.2$ each. Net return subtracts ten basis points times one-way turnover. Residual IC removes additive size-quintile and book-to-market-quintile fixed effects. Newey--West intervals in the main figure use six lags.
+
+\begin{panel}{Locked 89-month regional audit. Returns and ICIR are annualized; Turn. is mean monthly one-way turnover.}\loc{table7}
+\saTableSeven
+\end{panel}
+
+\loc{b45}The equal-region net portfolio earns 7.77\% annualized return, Sharpe 1.047, 74.17\% cumulative return, and $-9.12\%$ maximum drawdown over 89 months.
+
+\section{Artifact and Verification Map}\loc{b46}
+
+\subsection{Experiment Files}\loc{b47}
+
+\loc{b48}The repository maps the experiments to their saved results:
+\begin{itemize}
+\item \nolinkurl{code/experiments/revision_benchmarks.py} generates the paired, budget, contamination, and scale studies;
+\item \nolinkurl{results/paired/revision_runs.csv} contains 30,240 run-level rows;
+\item \nolinkurl{revision_summary.csv} and \nolinkurl{revision_paired_differences.csv} in the same directory report the main simulation results;
+\item \nolinkurl{code/experiments/live_llm_agent.py} executes the prospective language-model, GP, and random proposal loops archived in \nolinkurl{results/live/};
+\item \nolinkurl{code/experiments/market_replay_revision.py} generates the unified market ledger, joint e-process, scheduler comparison, and locked audit;
+\item \nolinkurl{results/market/market_candidates.csv} stores formula, proposal date, routing weight, component log e-values, online level, and decision;
+\item \nolinkurl{results/market/market_evidence_paths.csv} records valid updates to both components; and
+\item \nolinkurl{figures/figure1.svg} is the editable source for Figure 1, and \nolinkurl{code/figures/redraw.py} redraws Figures 2 and 3 from the saved results.
+\end{itemize}
+
+\loc{b49}The paired validation file checks the exact 30,240-row count, clean--contaminated pairing, metric bounds, audited FDR, contamination attack, and presence of both scale regimes. The market validation checks the unit alpha mass, zero decoy evaluations, post-registration timing, bounded utility, joint-boundary crossings, and equal counts of valid updates for the two schedulers. Every required check is true.
+
+\clearpage
+\subsection{Data Integrity}\loc{b50}
+
+\loc{b51}The four May 2026 French-library source files have SHA-256 prefixes:
+\begin{itemize}
+\item North America: \nolinkurl{08839319ea97fd73};
+\item Europe: \nolinkurl{d53dd4e9e940a405};
+\item Japan: \nolinkurl{2533d60028a03dfc}; and
+\item Asia Pacific excluding Japan: \nolinkurl{49befae4e0ed37c5}.
+\end{itemize}
+
+\loc{b52}The common date range, vintage, and complete digests appear in \nolinkurl{data/DATA_MANIFEST.md}. The archive URLs are constructed in \nolinkurl{code/experiments/download_data.py}. Legal formulas use lagged returns, fixed portfolio characteristics, or both. The market replay quarantines both decoys. The paired simulation varies whether the auditor excludes premarked decoys.
+
+\subsection{Execution Environment}\loc{b53}
+
+\loc{b54}All experiments ran on an Apple M1 Pro with a 10-core CPU and 16 GB unified memory under macOS 26.5.2 on arm64. The paired and market experiments use Python 3.12.13, NumPy 2.5.1, pandas 3.0.5, and SciPy 1.18.0. The live proposer uses Python 3.12.7, MLX-LM 0.31.3, and revision \nolinkurl{7f0dc925e0d0} of the Llama-3.2-3B-Instruct 4-bit checkpoint. The original figure scripts used Matplotlib 3.11.1 and the AAAI newtx TeX Gyre TermesX typeface. The public redraw script uses the plotting environment in \nolinkurl{requirements.txt}.
+
+\section*{References}\loc{b55}
+
+\hangindent=1.35em \loc{b56}Fama, E. F.; and French, K. R. 1993. Common Risk Factors in the Returns on Stocks and Bonds. Journal of Financial Economics, 33(1): 3--56.
+
+\hangindent=1.35em \loc{b57}Fischer, L.; Xu, Z.; and Ramdas, A. 2026. An Online Generalization of the (e-)Benjamini--Hochberg Procedure. Version 5, 26 February 2026, arXiv:2407.20683.
+
+\hangindent=1.35em \loc{b58}French, K. R. 2026. Data Library: 25 Portfolios Formed on Size and Book-to-Market. Dartmouth College. North America, Europe, Japan, and Asia Pacific excluding Japan; May 2026 vintage.
+
+\hangindent=1.35em \loc{b59}Xu, Z.; Fischer, L.; and Ramdas, A. 2026. Improving Online FDR Procedures via Online Analogs of e-Closure and Compound E-values. Version 3; camera-ready for UAI 2026, arXiv:2603.24792.

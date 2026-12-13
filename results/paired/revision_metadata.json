@@ -1,0 +1,54 @@
+{
+  "config": {
+    "alpha": 0.1,
+    "candidates": 60,
+    "gates": 3,
+    "max_blocks": 80,
+    "initial_blocks": 8,
+    "average_budget": 42,
+    "delta": 0.4,
+    "families": 10,
+    "global_rho": 0.18,
+    "family_rho": 0.3,
+    "correlated_null_rho": 0.68,
+    "robust_rate": 0.12,
+    "regime_rate": 0.08,
+    "decoy_rate": 0.05,
+    "correlated_null_rate": 0.25,
+    "contamination_shift": 0.82,
+    "futility_after": 20,
+    "futility_loge": -4.0
+  },
+  "plan": {
+    "core_repetitions": 1000,
+    "budget_repetitions": 500,
+    "scale_1000_repetitions": 200,
+    "scale_5000_repetitions": 80,
+    "base_seed": 314159,
+    "jobs": 1
+  },
+  "budgets": [
+    16,
+    24,
+    32,
+    42,
+    56,
+    80
+  ],
+  "runtime_seconds": 26.15676212310791,
+  "python": "3.12.13",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "cpu_count_visible": 10,
+  "numpy": "2.5.1",
+  "pandas": "3.0.5",
+  "scipy": "1.18.0",
+  "method_definitions": {
+    "SafeAlpha allocation + audit": "predictable evidence-growth allocation, threshold/futility stopping, decoy quarantine, FIFO e-LOND",
+    "Uniform e-LOND + audit": "same average fresh-block budget for every audited candidate, fixed stop, FIFO e-LOND",
+    "Fresh BH/BY": "one use of the first B post-registration blocks; intersection-union p=max gate p; BH or dependence-robust BY",
+    "Fresh e-BH": "one use of stopped robust e=min gate e; batch e-BH",
+    "no-audit variants": "same test/allocation with contaminated decoys left eligible",
+    "capped-harmonic gamma": "gamma_i=1/(i H_M) for a preregistered epoch cap M",
+    "log-tail gamma": "gamma_i=log(2)[1/log(i+1)-1/log(i+2)], an infinite-horizon sequence with total mass one"
+  }
+}

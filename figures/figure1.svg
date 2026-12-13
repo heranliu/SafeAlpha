@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="548" viewBox="0 0 1140 548" role="img" aria-labelledby="title description">
+ <title id="title">SafeAlpha architecture with a detail of concurrent evaluation and ordered release</title>
+ <desc id="description">Proposal agents submit factor claims. Registration audits what was visible, fixes the test and assigns an error-budget weight. Before each eligible block is revealed the scheduler chooses candidates and stakes. Their e-processes update after reveal. Weighted e-LOND uses the stopped evidence and registered weights to review claims in registration order. Revealed outcomes inform new proposals. A magnification follows illustrative claims A and B over six blocks. B stops first but is reviewed second.</desc>
+ <defs>
+  <style>
+   text{font-family:"Times New Roman",Times,serif;fill:#222c37}
+   .panel{font-family:"Times New Roman",Times,serif;font-size:26px;font-weight:bold}
+   .group{font-family:"Times New Roman",Times,serif;font-size:23.0px;font-weight:bold}
+   .name{font-size:21.7px;font-weight:bold}
+   .label{font-size:20.7px}
+   .labelb{font-size:20.7px;font-weight:bold}
+   .math{font-family:"Times New Roman",Times,serif;font-style:italic}
+   .blue{fill:#355484}.violet{fill:#664697}.green{fill:#196c60}.amber{fill:#82501f}
+   .muted{fill:#485666}
+   .flow{fill:none;stroke:#374955;stroke-width:2.1;marker-end:url(#arrow)}
+   .weight-wire{fill:none;stroke:#795995;stroke-width:1.9;marker-end:url(#weight-arrow)}
+   .feedback-wire{fill:none;stroke:#455F93;stroke-width:1.8;marker-end:url(#feedback-arrow)}
+   .wait-wire{fill:none;stroke:#8E5516;stroke-width:2;stroke-dasharray:6 4;marker-end:url(#wait-arrow)}
+   .zoom-lead{fill:none;stroke:#6b9691;stroke-width:1.35;stroke-dasharray:5 4}
+   .tick{fill:none;stroke:#cfdbdc;stroke-width:1.23;stroke-dasharray:3 5}
+   .line{stroke:#4D7679;stroke-width:2;fill:none}
+   .boundary{stroke:#795995;stroke-width:2.8}
+   .update{fill:#186D62;stroke:#1b625b;stroke-width:1.2}
+   .skip{fill:white;stroke:#526971;stroke-width:2}
+   .stop{fill:white;stroke:#205a55;stroke-width:1.8}
+   path[stroke]:not([stroke-width]),circle[stroke]:not([stroke-width]),rect[stroke]:not([stroke-width]){stroke-width:1.25}
+   .labelb,.label,.name{font-family:"Times New Roman",Times,serif}
+   .green{fill:#135e51}
+  </style>
+  <marker id="arrow" viewBox="0 0 9 8" refX="8" refY="4" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8Z" fill="#374955"/></marker>
+  <marker id="weight-arrow" viewBox="0 0 9 8" refX="8" refY="4" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8Z" fill="#795995"/></marker>
+  <marker id="feedback-arrow" viewBox="0 0 9 8" refX="8" refY="4" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8Z" fill="#455F93"/></marker>
+  <marker id="wait-arrow" viewBox="0 0 9 8" refX="8" refY="4" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8Z" fill="#8E5516"/></marker>
+ </defs>
+ <rect width="1140" height="548" fill="#fff"/>
+
+ <g id="overall-framework">
+  <text x="18" y="31" class="panel">(a) SafeAlpha architecture</text>
+  <text x="1121" y="28" text-anchor="end" class="label muted">Search-wide guarantee (Theorem 1): <tspan class="labelb">SupFDR ≤ α</tspan></text>
+
+  <g id="feedback-connection">
+   <path d="M1008 81V57Q1008 52 1003 52H116Q111 52 111 57V79" class="feedback-wire"/>
+   <rect x="331" y="39" width="496" height="27" fill="#fff"/>
+   <text x="579" y="59" text-anchor="middle" class="label blue">Revealed evidence and decisions guide later proposals</text>
+  </g>
+
+  <g id="proposal">
+   <rect x="18" y="82" width="178" height="164" rx="6" fill="#edf3fc" stroke="#6a8bbe" stroke-width="1.5"/>
+   <path d="M19 122H195" stroke="#bfcee4"/>
+   <text x="107" y="109" text-anchor="middle" class="group blue" style="font-size:22.2px">Proposal agents</text>
+   <g id="formula-sheets" fill="#fff" stroke="#5b7eaf" stroke-width="1.5">
+    <rect x="65" y="135" width="60" height="36" rx="2" fill="#d7e3fc"/>
+    <rect x="72" y="140" width="60" height="36" rx="2" fill="#e7efff"/>
+    <rect x="79" y="145" width="60" height="36" rx="2"/>
+    <text x="109" y="171" text-anchor="middle" class="math blue" font-size="24" stroke="none">f(x)</text>
+   </g>
+   <text x="107" y="207" text-anchor="middle" class="labelb">Propose or revise</text>
+   <text x="107" y="231" text-anchor="middle" class="label">a factor formula</text>
+  </g>
+  <path d="M197 164H211" class="flow"/>
+
+  <g id="registration">
+   <rect x="213" y="82" width="258" height="164" rx="6" fill="#f5effa" stroke="#a383b9" stroke-width="1.5"/>
+   <path d="M214 122H470" stroke="#d8c7e2"/>
+   <text x="342" y="109" text-anchor="middle" class="group violet">Claim registration</text>
+   <text x="222" y="143" class="labelb violet">Exposure audit</text>
+   <text x="222" y="164" class="label">Set the evidence boundary <tspan class="math">τ<tspan dy="5" font-size="20.6">i</tspan><tspan dy="-5">​</tspan></tspan>.</text>
+   <text x="222" y="188" class="label">Freeze the claim and test.</text>
+   <path d="M222 196H460" stroke="#d8c7e2"/>
+   <text x="222" y="215" class="labelb violet">Alpha router</text>
+   <text x="222" y="236.5" class="label">Fix error-budget weight <tspan class="math">Γ<tspan dy="5" font-size="20.6">i</tspan><tspan dy="-5">​</tspan></tspan>.</text>
+  </g>
+  <path d="M472 164H487" class="flow"/>
+
+  <g id="blockwise-evaluation">
+   <rect x="490" y="82" width="354" height="164" rx="6" fill="#ebf6f0" stroke="#6aa98e" stroke-width="1.5"/>
+   <path d="M491 122H843" stroke="#bedccc"/>
+   <text x="667" y="109" text-anchor="middle" class="group green">Blockwise evaluation</text>
+   <text x="577" y="149" text-anchor="middle" class="labelb green">Before reveal</text>
+   <text x="754" y="149" text-anchor="middle" class="labelb green">After reveal</text>
+   <g id="selected-candidate-motif" transform="translate(9,0)">
+    <rect x="542" y="160" width="12" height="12" rx="2" fill="#22685C"/>
+    <rect x="562" y="160" width="12" height="12" rx="2" fill="#fff" stroke="#70928a"/>
+    <rect x="582" y="160" width="12" height="12" rx="2" fill="#22685C"/>
+   </g>
+   <path d="M625 168H692" class="flow"/>
+   <path d="M720 180h58 M721 169l8 5 10-7 9 6 12-11 6 3 11-8" fill="none" stroke="#22685C" stroke-width="2"/>
+   <text x="577" y="201" text-anchor="middle" class="label">Scheduler commits</text>
+   <text x="577" y="225" text-anchor="middle" class="label">selection and stakes</text>
+   <text x="754" y="201" text-anchor="middle" class="label">Eligible data update</text>
+   <text x="754" y="225" text-anchor="middle" class="label">active e-processes</text>
+  </g>
+  <path d="M845 164H871" class="flow"/>
+
+  <g id="ordered-release">
+   <rect x="874" y="82" width="248" height="164" rx="6" fill="#fff4df" stroke="#c99a53" stroke-width="1.5"/>
+   <path d="M875 122H1121" stroke="#ead1ac"/>
+   <text x="998" y="109" text-anchor="middle" class="group amber">Ordered release</text>
+   <text x="998" y="151" text-anchor="middle" class="name amber">Weighted e-LOND</text>
+   <text x="998" y="177" text-anchor="middle" class="label">Review stopped claims</text>
+   <text x="998" y="200" text-anchor="middle" class="label">in registration order.</text>
+   <path d="M890 210H1106" stroke="#ead1ac"/>
+   <text x="998" y="234" text-anchor="middle" class="labelb amber">Discovery list</text>
+  </g>
+
+  <g id="shared-weight-connection">
+   <path d="M340 247V272Q340 277 346 277H1127Q1132 277 1132 271V157Q1132 151 1125 151H1122" class="weight-wire"/>
+   <rect x="437" y="263" width="525" height="29" fill="white"/>
+   <text x="699.5" y="284" text-anchor="middle" class="label violet">One budget across proposers, scopes and waves: <tspan class="math">∑<tspan dy="5" font-size="20.6">i</tspan><tspan dy="-5">​</tspan> Γ<tspan dy="5" font-size="20.6">i</tspan><tspan dy="-5">​</tspan> ≤ 1</tspan></text>
+  </g>
+ </g>
+
+ <g id="zoom-connectors">
+  <path d="M492 251v5h626v-5" class="zoom-lead"/>
+  <path d="M493 258L350 272.2 M330 274.2L21 305 M1118 258L1118.6 271 M1119.1 283L1120 305" class="zoom-lead"/>
+ </g>
+
+ <g id="timeline-detail">
+  <rect x="18" y="304" width="1104" height="228" rx="5" fill="#fcfefe" stroke="#729993" stroke-width="1.3" stroke-dasharray="6 4"/>
+  <text x="33" y="333" class="group">(b) Evaluation and release of two example claims</text>
+  <g id="detail-key" class="label" transform="translate(-11 0)">
+   <circle cx="698" cy="328" r="5.5" class="update"/><text x="710" y="333">Update</text>
+   <circle cx="800" cy="328" r="5.5" class="skip"/><text x="812" y="333">Skip</text>
+   <circle cx="875" cy="328" r="8" class="stop"/><circle cx="875" cy="328" r="3.5" class="update"/>
+   <text x="891" y="333">Stop after update</text>
+  </g>
+  <rect x="218" y="346" width="622" height="26" rx="2" fill="#edf5f3"/>
+  <rect x="865" y="346" width="238" height="26" rx="2" fill="#fbedd4"/>
+  <text x="28" y="365" class="labelb">Calendar block</text>
+  <g text-anchor="middle" class="labelb">
+   <text x="274" y="365">1</text><text x="378" y="365">2</text><text x="482" y="365">3</text>
+   <text x="586" y="365">4</text><text x="690" y="365">5</text><text x="794" y="365">6</text>
+   <text x="985" y="365" class="amber">Review queue</text>
+  </g>
+  <rect x="462" y="373" width="40" height="131" fill="#e5f2ee"/>
+  <path d="M274 373V502 M378 373V502 M482 373V502 M586 373V502 M690 373V502 M794 373V502" class="tick"/>
+  <g id="claim-a">
+   <text x="28" y="404" class="name">Claim A</text><text x="28" y="427" class="label muted">3-month lookback</text>
+   <path d="M226 401H794" class="line"/><path d="M226 390v22" class="boundary"/>
+   <text x="216" y="405" text-anchor="end" class="math violet" font-size="23">τ<tspan font-size="20.6" dy="5">A</tspan></text>
+   <circle cx="274" cy="401" r="5.8" class="update"/><circle cx="378" cy="401" r="5.8" class="update"/>
+   <circle cx="482" cy="401" r="5.8" class="skip"/><circle cx="586" cy="401" r="5.8" class="update"/>
+   <circle cx="690" cy="401" r="5.8" class="skip"/>
+   <circle cx="794" cy="401" r="9.5" class="stop"/><circle cx="794" cy="401" r="4.3" class="update"/>
+   <path d="M808 401H896" class="flow"/>
+  </g>
+  <g id="revised-proposal">
+   <path d="M378 410v10q0 6 7 9l42 19q8 4 8 12v5" class="feedback-wire"/>
+   <rect x="132" y="432" width="239" height="25" fill="#fcfefe"/>
+   <text x="367" y="451" text-anchor="end" class="label blue">Feedback prompts revision</text>
+  </g>
+  <g id="claim-b">
+   <text x="28" y="478" class="name">Claim B</text><text x="28" y="501" class="label muted">6-month lookback</text>
+   <rect x="221" y="465" width="214" height="26" fill="#f3eff7"/>
+   <text x="328" y="484" text-anchor="middle" class="label muted">Not yet registered</text>
+   <path d="M435 478H586" class="line"/><path d="M435 466v24" class="boundary"/>
+   <text x="435" y="514" text-anchor="middle" class="math violet" font-size="23">τ<tspan dy="5" font-size="20.6">B</tspan></text>
+   <circle cx="482" cy="478" r="5.8" class="update"/>
+   <circle cx="586" cy="478" r="9.5" class="stop"/><circle cx="586" cy="478" r="4.3" class="update"/>
+   <path d="M600 478H896" class="wait-wire"/>
+   <text x="735" y="466" text-anchor="middle" class="label amber">B waits for A</text>
+  </g>
+  <g id="decisions">
+   <circle cx="920" cy="401" r="12.9" fill="#f9e6c4" stroke="#ab7737"/>
+   <circle cx="920" cy="478" r="12.9" fill="#f9e6c4" stroke="#ab7737"/>
+   <text x="920" y="407" text-anchor="middle" class="labelb amber">1</text>
+   <text x="920" y="484" text-anchor="middle" class="labelb amber">2</text>
+   <text x="945" y="407" class="labelb">Decide A</text><text x="945" y="484" class="labelb">Decide B</text>
+   <path d="M920 416V461" class="flow"/>
+  </g>
+ </g>
+</svg>

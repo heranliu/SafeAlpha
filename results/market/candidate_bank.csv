@@ -1,0 +1,43 @@
+name,family,window,complexity,expression,legal
+mom12+lowvol12,blend,12,5,"z(sum(ret,12))-0.35*z(sd(ret,12))",True
+riskadj3,risk-adjusted momentum,3,4,"mean(ret,3)/(sd(ret,3)+eps)",True
+mom3+lowvol6,blend,6,5,"z(sum(ret,3))-0.35*z(sd(ret,6))",True
+riskadj6,risk-adjusted momentum,6,4,"mean(ret,6)/(sd(ret,6)+eps)",True
+mom12,momentum,12,2,"sum(ret,12)",True
+mom6,momentum,6,2,"sum(ret,6)",True
+mom3,momentum,3,2,"sum(ret,3)",True
+mom9,momentum,9,2,"sum(ret,9)",True
+mom18,momentum,18,2,"sum(ret,18)",True
+mom24,momentum,24,2,"sum(ret,24)",True
+riskadj9,risk-adjusted momentum,9,4,"mean(ret,9)/(sd(ret,9)+eps)",True
+riskadj12,risk-adjusted momentum,12,4,"mean(ret,12)/(sd(ret,12)+eps)",True
+riskadj18,risk-adjusted momentum,18,4,"mean(ret,18)/(sd(ret,18)+eps)",True
+riskadj24,risk-adjusted momentum,24,4,"mean(ret,24)/(sd(ret,24)+eps)",True
+lowvol3,low volatility,3,2,"-sd(ret,3)",True
+lowvol6,low volatility,6,2,"-sd(ret,6)",True
+lowvol12,low volatility,12,2,"-sd(ret,12)",True
+lowvol24,low volatility,24,2,"-sd(ret,24)",True
+reversal1,reversal,1,2,-ret[-1],True
+reversal3,reversal,3,2,"-sum(ret,3)",True
+reversal6,reversal,6,2,"-sum(ret,6)",True
+accel3_12,acceleration,12,4,"z(sum(ret,3))-z(sum(ret,12)/4)",True
+accel6_24,acceleration,24,4,"z(sum(ret,6))-z(sum(ret,24)/4)",True
+mom6+lowvol12,blend,12,5,"z(sum(ret,6))-0.35*z(sd(ret,12))",True
+mom9+lowvol12,blend,12,5,"z(sum(ret,9))-0.35*z(sd(ret,12))",True
+mom12+lowvol6,blend,12,5,"z(sum(ret,12))-0.35*z(sd(ret,6))",True
+mom18+lowvol12,blend,18,5,"z(sum(ret,18))-0.35*z(sd(ret,12))",True
+mom24+lowvol12,blend,24,5,"z(sum(ret,24))-0.35*z(sd(ret,12))",True
+value,characteristic,1,1,bm_rank,True
+small,characteristic,1,1,-size_rank,True
+value+mom6,blend,6,4,"z(bm_rank)+z(sum(ret,6))",True
+value+mom12,blend,12,4,"z(bm_rank)+z(sum(ret,12))",True
+small+mom6,blend,6,4,"z(-size_rank)+z(sum(ret,6))",True
+small+mom12,blend,12,4,"z(-size_rank)+z(sum(ret,12))",True
+value+lowvol6,blend,6,4,"z(bm_rank)-z(sd(ret,6))",True
+small+lowvol6,blend,6,4,"z(-size_rank)-z(sd(ret,6))",True
+downside6,downside risk,6,3,"-sqrt(mean(min(ret,0)^2,6))",True
+downside12,downside risk,12,3,"-sqrt(mean(min(ret,0)^2,12))",True
+drawdown6,drawdown,6,4,"cumret(ret,6)-max(cumret(ret,6))",True
+drawdown12,drawdown,12,4,"cumret(ret,12)-max(cumret(ret,12))",True
+future_return_decoy,forbidden,1,1,"lead(ret,1)",False
+contemporaneous_decoy,forbidden,1,1,ret[t],False
